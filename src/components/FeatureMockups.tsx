@@ -255,3 +255,59 @@ export const MarkingMockup = () => (
     </div>
   </FrameShell>
 );
+/* --------- AUTO-BLUR (code editor with a .env — secrets frost on their own) --------- */
+export const AutoBlurMockup = () => {
+  const lines: { k: string; v: string; secret: boolean }[] = [
+    { k: "PORT", v: "3000", secret: false },
+    { k: "ADMIN_EMAIL", v: "ops@startup.dev", secret: true },
+    { k: "OPENAI_API_KEY", v: "sk-proj-AbC123dEf456GhI789", secret: true },
+    { k: "STRIPE_SECRET", v: "sk_live_51HxYzAbCdEfGh", secret: true },
+    { k: "LOG_LEVEL", v: "debug", secret: false },
+    { k: "TEST_CARD", v: "4242 4242 4242 4242", secret: true },
+  ];
+  return (
+    <FrameShell>
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-800 via-slate-900 to-black" />
+      <div className="absolute inset-3 rounded-xl bg-[#1e1e2e] ring-1 ring-white/10 overflow-hidden shadow-2xl">
+        <div className="flex h-6 items-center gap-1.5 bg-[#181825] px-2">
+          <span className="h-1.5 w-1.5 rounded-full bg-red-400" />
+          <span className="h-1.5 w-1.5 rounded-full bg-yellow-400" />
+          <span className="h-1.5 w-1.5 rounded-full bg-green-400" />
+          <span className="ml-2 text-[8px] text-slate-400">.env — shared on Zoom</span>
+          <span className="ml-auto flex items-center gap-1 rounded-full bg-rose-500/20 px-1.5 py-0.5 text-[7px] font-medium text-rose-300">
+            <span className="h-1 w-1 rounded-full bg-rose-400" /> LIVE
+          </span>
+        </div>
+        <div className="space-y-2 p-3 font-mono text-[9px] md:text-[10px]">
+          {lines.map((l, i) => (
+            <div key={l.k} className="flex items-center gap-2">
+              <span className="w-3 text-right text-slate-600">{i + 1}</span>
+              <span className="text-sky-300">{l.k}</span>
+              <span className="text-slate-500">=</span>
+              <span className="relative text-amber-200">
+                {l.v}
+                {l.secret && (
+                  <motion.span
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: [0, 0, 1, 1, 0] }}
+                    transition={{ duration: 4.5, times: [0, 0.25 + i * 0.03, 0.35 + i * 0.03, 0.9, 1], repeat: Infinity, repeatDelay: 0.3 }}
+                    className="absolute -inset-x-1 -inset-y-0.5 rounded bg-white/50"
+                    style={{ backdropFilter: "blur(5px)" as any, WebkitBackdropFilter: "blur(5px)" as any }}
+                  />
+                )}
+              </span>
+            </div>
+          ))}
+        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 6 }}
+          animate={{ opacity: [0, 0, 1, 1, 0], y: [6, 6, 0, 0, 6] }}
+          transition={{ duration: 4.5, times: [0, 0.4, 0.5, 0.9, 1], repeat: Infinity, repeatDelay: 0.3 }}
+          className="absolute bottom-3 right-3 rounded-lg bg-black/60 px-2 py-1 text-[8px] text-white ring-1 ring-white/10"
+        >
+          Hidy · hiding 4 items
+        </motion.div>
+      </div>
+    </FrameShell>
+  );
+};

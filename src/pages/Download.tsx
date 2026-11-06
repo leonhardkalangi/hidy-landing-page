@@ -15,6 +15,21 @@ type Release = {
 
 const releases: Release[] = [
   {
+    version: "v1.1.0",
+    tag: "Auto-Blur",
+    date: "2026-11-06",
+    url: "https://github.com/leonhardkalangi/hidy-landing-page/releases/download/v1.1.0-app/Hidy-1.1.0.dmg",
+    summary:
+      "Auto-Blur finds API keys, passwords, email addresses and card numbers on screen and frosts them in every app. Area Blur and Meeting Mode frost now show up in screen shares and recordings.",
+    highlights: [
+      "Auto-Blur: on-device OCR frosts emails, card numbers (Luhn-checked) and API keys/tokens in any app",
+      "Pick what to hide: emails, card numbers, API keys & tokens — each can be switched off",
+      "Auto-Blur asks for Screen Recording permission only when you turn it on; nothing is saved or sent",
+      "Fix: Area Blur and Meeting Mode frost were invisible to screen-share viewers and recordings — now captured",
+      "Requires macOS 13.0 or later",
+    ],
+  },
+  {
     version: "v1.0.1",
     tag: "Public launch",
     date: "2026-05-17",

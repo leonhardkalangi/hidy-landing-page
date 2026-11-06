@@ -41,6 +41,7 @@ const Privacy = () => (
       <li>Never opens your camera. Camera permission is not requested.</li>
       <li>Uses the microphone (when the cough trigger is enabled) to analyse a short audio buffer for a cough-shaped burst, on-device, and discards the buffer.</li>
       <li>Reads your laptop's hinge angle from a hardware sensor through IOKit HID, locally.</li>
+      <li>When Auto-Blur is turned on (and only then), captures the screen and runs Apple's on-device text recognition to find email addresses, card numbers and API keys to frost. This needs the macOS Screen Recording permission. Captured frames are held in memory only for the moment it takes to read them, never written to disk, and never sent anywhere.</li>
       <li>Stores per-feature settings and saved Area Blur regions under <code>~/Library</code> on your Mac.</li>
       <li>Makes network calls only to verify your license and to fetch software updates.</li>
     </ul>

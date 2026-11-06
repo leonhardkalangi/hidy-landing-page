@@ -1,9 +1,9 @@
-import { Apple, Eye, Wind, Laptop, BellOff, SquareDashed, ShieldCheck, Check, X, Mic } from "lucide-react";
+import { Apple, Eye, Wind, Laptop, BellOff, SquareDashed, ShieldCheck, Check, X, Mic, ScanText, Code2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import HeroMockup from "@/components/HeroMockup";
-import { NotificationMockup, LidMockup, CoughMockup, MarkingMockup } from "@/components/FeatureMockups";
+import { NotificationMockup, LidMockup, CoughMockup, MarkingMockup, AutoBlurMockup } from "@/components/FeatureMockups";
 import Layout from "@/components/layout/Layout";
 import { Section, Reveal } from "@/components/site/Section";
 import PricingSection from "@/components/sections/PricingSection";
@@ -101,6 +101,7 @@ const Wedge = () => {
 };
 
 const features = [
+  { icon: ScanText, title: "Auto-Blur for secrets", body: "API keys, passwords, email addresses and card numbers get frosted the moment they appear — in Terminal, VS Code, Slack, Mail, PDFs and every browser, not just one tab. The frost shows up in your screen share and recording too, so nothing leaks to the people watching.", Mockup: AutoBlurMockup },
   { icon: Mic, title: "Cough to hide", body: "Just cough naturally. Hidy listens for the short, sharp burst and instantly frosts your screen — speech and music are ignored. Perfect for cafés, open offices, and shoulder surfers.", Mockup: CoughMockup },
   { icon: Laptop, title: "Close to blur", body: "Start closing your laptop lid. Hidy senses the angle drop and blurs everything before it touches the keyboard. Open back up, you're protected.", Mockup: LidMockup },
   { icon: BellOff, title: "Notification pop-ups, frosted", body: "Mail, Messages, Slack pings — incoming notification banners get frosted the moment they appear, so a stranger over your shoulder never sees the preview. Perfect for screen shares and coffee shops.", Mockup: NotificationMockup },
@@ -111,7 +112,7 @@ const Features = () => (
   <Section id="features">
     <Reveal>
       <h2 className="text-center text-3xl md:text-5xl font-semibold tracking-tight text-gradient">
-        Three ways to hide.<br />Zero ways to leak.
+        Every way to hide.<br />Zero ways to leak.
       </h2>
     </Reveal>
     <div className="mt-20 space-y-24 md:space-y-32">
@@ -145,6 +146,7 @@ const UseCases = () => {
     { icon: Eye, title: "The shoulder surfer", body: "The person at the next table. The colleague walking past. The kid climbing onto your lap. Cough once and your screen goes frosted before they see a thing." },
     { icon: BellOff, title: "Live screen shares", body: "Notifications were not invited to your Zoom call. Hidy spots the banner the instant it appears and frosts the corner — your DMs stay yours." },
     { icon: Wind, title: "The walk-away", body: "Quick coffee run? Close the lid. Hidy reads the hinge angle, blurs everything before the lid even touches down, and re-arms when you open it again." },
+    { icon: Code2, title: "Live coding & tutorials", body: "Recording a tutorial or streaming a build? Turn on Auto-Blur and your .env, tokens and customer emails are covered the moment they hit the screen. No re-recording, no blurring frames in post." },
     { icon: ShieldCheck, title: "Coffee shop coding", body: "Open laptop, sensitive Slack thread, public table. Pin a frost rectangle over the conversation and forget about it. Move the window — the frost stays put." },
   ];
   return (
@@ -179,6 +181,7 @@ const TrustBlock = () => {
     "Run every gesture and every blur on your Mac, locally",
     "Listen to your microphone only for a short cough-shaped burst",
     "Read your laptop lid angle from a hardware sensor",
+    "Read on-screen text with Apple's on-device OCR — only while Auto-Blur is on, and frames are never saved",
     "Update through Sparkle, signed with our Developer ID",
   ];
   const never = [
@@ -237,7 +240,8 @@ const FAQ = () => {
     ["Can I use it on multiple Macs?", "Yes. One license covers up to three Macs. Deactivate any Mac from Settings → License (or from polar.sh/hidy/portal) to free a slot."],
     ["How is Hidy different from camera-based privacy apps?", "Camera-based apps stare at your face all day to decide whether to blur. Hidy uses gestures and a hardware lid sensor instead, so there's no webcam stream, no battery drain, and nothing watching you."],
     ["Does it need an internet connection?", "Only for the first license check and for app updates. Day to day, every gesture and every blur happens entirely on your Mac, offline."],
-    ["What permissions does Hidy ask for?", "Just the microphone, and only if you turn on the cough trigger. The lid sensor needs no permission prompt, and the hotkey and menubar work with no permissions at all. No camera, no Accessibility access in v1."],
+    ["What permissions does Hidy ask for?", "Only what the feature you turn on needs. The cough trigger asks for the microphone. Auto-Blur asks for Screen Recording, because it has to read the text on your screen to find secrets. The lid sensor, hotkey, menubar, Area Blur and Meeting Mode need no permission prompt. No camera, no Accessibility access."],
+    ["Does Auto-Blur send my screen anywhere?", "No. Auto-Blur reads the screen with Apple's Vision framework on your Mac, keeps nothing on disk, and sends nothing anywhere. It looks for email addresses, card numbers (checked with the Luhn algorithm so order numbers stay visible) and API keys or passwords. Freshly scrolled or typed text can take up to about a second to be covered."],
     ["Refund policy?", "30-day no-questions-asked refund. Email support@hidyapp.com and we'll handle it."],
   ];
   return (

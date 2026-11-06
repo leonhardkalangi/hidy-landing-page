@@ -13,4 +13,4 @@ export const POLAR_CUSTOMER_PORTAL_URL = "https://polar.sh/hidy/portal";
 // hidy app repo (Developer ID signed + notarized) and uploaded with
 // `gh release create`.
 export const HIDY_DMG_DOWNLOAD_URL =
-  "https://github.com/leonhardkalangi/hidy-landing-page/releases/download/v1.0.1-app/Hidy-1.0.1.dmg";
+  "https://github.com/leonhardkalangi/hidy-landing-page/releases/download/v1.1.0-app/Hidy-1.1.0.dmg";
