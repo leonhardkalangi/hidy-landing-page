@@ -3,7 +3,16 @@
 Maintained by scripts/seo-loop.mjs from claims the reviewer removed; fed into the writer's prompt.
 Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit by hand.
 
-- Don't name a button, menu item or UI path for importing from Photos, choosing import quality, confirming an import, or turning off Hidy's delete offer; only use the flows named in the allowed facts.
+- Don't name any button, menu item or UI path for importing from Photos, choosing import quality, confirming an import, or turning off Hidy's delete offer; only use the flows named in the allowed facts.
+- Don't name any Settings, Screen Time, App Store or Privacy path, button or toggle that is not in the allowed facts, including reviewing or changing app permissions later.
+- Don't claim what a real or disguised calculator app asks for, needs, or would never request, such as Photos, camera, microphone, contacts or a passcode.
+- Don't claim that a permission prompt or the absence of one indicates what an app is or does, or that a disguise app asks for nothing until unlocked.
+- Don't claim how a fake calculator vault is unlocked, or that a pattern or code opens a hidden space behind it.
+- Don't claim that a disguised app can copy an icon or name, or how an app's icon or name is disguised.
+- Don't claim how Apple's Calculator appears in the App Store, purchase history or listings, or that it is listed under Apple or shows a developer name.
+- Don't name Calculator UI controls or modes, or claim which Calculator modes Apple documents.
+- Don't claim what Apple's documentation covers.
+- Don't claim what Screen Time restrictions or passcodes do, who can change them, or how they affect apps already installed.
 - Don't claim what happens to existing items when import quality is changed, or that a setting only affects new imports.
 - Don't claim a workflow that removes location in Photos and then imports as Original, or that location can be stripped while the file is kept whole.
 - Don't claim pixel dimensions, megapixel counts or file sizes of iPhone photos or of Hidy's optimized files.
@@ -19,12 +28,3 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim what the iPhone Keychain or iCloud Keychain stores, syncs, encrypts or how it is protected, or name any Passwords or Keychain setting, button or path.
 - Don't claim how the Passwords app unlocks, what it requires to open, who can open it, or that it is the front door to iCloud Keychain.
 - Don't claim Apple's password or passkey sharing behaviour, shared password groups, or that sharing goes through iCloud Keychain.
-- Don't claim what happens to stored passwords or passkeys when iCloud Keychain is turned off, or that they stay on the iPhone.
-- Don't claim what Advanced Data Protection requires before turning it on, asks for during setup, or whether it is available by country or account.
-- Don't claim what Apple can or cannot access, read or be compelled to hand over under any iCloud setting, or that Apple cannot read data.
-- Don't claim what happens if account access or recovery keys are lost with Advanced Data Protection on, or name any way back in.
-- Don't claim what Advanced Data Protection is, does or does not change for iCloud.com web access, or that it can be turned back on.
-- Don't claim what Advanced Data Protection costs or that it is free.
-- Don't claim a number of end-to-end encrypted categories, data types or features under any iCloud setting.
-- Don't claim how the iOS clipboard behaves, including whether it keeps history, only one item, or clears itself, or what any paste setting or prompt does.
-- Don't claim Hidy copies text out of a vault, puts vault content on the clipboard, or any Hidy clipboard behaviour.
