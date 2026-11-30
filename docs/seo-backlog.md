@@ -77,7 +77,7 @@
 - [!] 2026-11-29 needs-facts guides/signs-someone-went-through-your-photos-iphone (topic signal: Vaultaire)
 - [!] 2026-11-29 needs-facts guides/spot-fake-calculator-app-iphone (topic signal: Vaultaire)
 - [!] 2026-11-29 needs-facts guides/stolen-device-protection-photos (topic signal: Vaultaire)
-- [ ] guides/stop-sharing-photos-with-family-iphone (topic signal: Vaultaire)
+- [x] 2026-11-30 guides/stop-sharing-photos-with-family-iphone (topic signal: Vaultaire)
 - [ ] guides/store-crypto-seed-phrase-iphone (topic signal: Vaultaire)
 - [ ] guides/store-intimate-photos-iphone (topic signal: Vaultaire)
 - [ ] guides/switch-from-photo-vault (topic signal: Vaultaire)
