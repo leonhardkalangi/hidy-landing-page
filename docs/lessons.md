@@ -8,10 +8,10 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim what a real or disguised calculator app asks for, needs, or would never request, such as Photos, camera, microphone, contacts or a passcode.
 - Don't claim that a permission prompt or the absence of one indicates what an app is or does, or that a disguise app asks for nothing until unlocked.
 - Don't claim how a fake calculator vault is unlocked, or that a pattern or code opens a hidden space behind it.
-- Don't claim that a disguised app can copy an icon or name, or how an app's icon or name is disguised.
+- Don't claim that a disguised app can copy an icon or name, or that a disguised icon changes the name under the icon.
 - Don't claim how Apple's Calculator appears in the App Store, purchase history or listings, or that it is listed under Apple or shows a developer name.
 - Don't name Calculator UI controls or modes, or claim which Calculator modes Apple documents.
-- Don't claim what Apple's documentation covers.
+- Don't claim what Apple's documentation or Apple's pages cover or describe.
 - Don't claim what Screen Time restrictions or passcodes do, who can change them, or how they affect apps already installed.
 - Don't claim what happens to existing items when import quality is changed, or that a setting only affects new imports.
 - Don't claim a workflow that removes location in Photos and then imports as Original, or that location can be stripped while the file is kept whole.
