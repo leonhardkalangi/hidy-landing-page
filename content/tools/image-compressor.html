@@ -1,0 +1,78 @@
+---
+{
+ "title": "Free Image Compressor: Make Photos Smaller, No Upload",
+ "order": 2,
+ "description": "Compress JPEG, PNG and WebP photos in your browser. Pick quality and size, then save. Nothing is uploaded. Free, no sign-up.",
+ "h1": "Image compressor",
+ "lead": "Make a photo smaller for email, forms and messages. Pick the quality and the longest side, check the result, then save it. It all runs in your browser: the photo never leaves your device.",
+ "card": "Shrink a photo for email or a form. Pick quality and size. No upload.",
+ "scripts": [
+  "/tools/image-compressor.js"
+ ],
+ "faq": [
+  [
+   "Is my photo uploaded?",
+   "No. The page decodes the file with your browser and makes the smaller copy on your device. You can turn off Wi-Fi after the page loads and it still works."
+  ],
+  [
+   "How much smaller will it get?",
+   "Phone photos are often 3 to 6 MB. At 70% quality with the longest side at 2000 px, most land under 500 KB. Photos that are already small may not shrink."
+  ],
+  [
+   "Does it keep my location data?",
+   "No. The saved copy is re-drawn from the pixels, so GPS, camera and time data are not carried over. That also makes it a quick way to share a photo without where it was taken."
+  ],
+  [
+   "Which format should I pick?",
+   "JPEG works everywhere. WebP is usually smaller at the same quality, but a few older apps and forms don't accept it."
+  ],
+  [
+   "Why can't I open my iPhone HEIC photo?",
+   "Safari can open HEIC photos; most other browsers can't. If it fails, export the photo as JPEG from the Photos app first."
+  ]
+ ],
+ "related": [
+  "/tools/image-resizer/",
+  "/tools/photo-metadata-remover/",
+  "/guides/remove-location-from-iphone-photos/",
+  "/guides/share-private-photos-iphone/"
+ ],
+ "published": "2026-10-22",
+ "updated": "2026-10-22"
+}
+---
+<div class="tool-panel">
+<label class="drop" id="ic-drop" for="ic-file">
+<strong>Choose a photo</strong> or drop it here
+<input id="ic-file" type="file" accept="image/*" class="visually-hidden">
+</label>
+<div id="ic-out" hidden>
+<div class="row">
+<label>Quality <output id="ic-quality-label">70%</output><br><input id="ic-quality" type="range" min="0.3" max="0.95" step="0.05" value="0.7"></label>
+<label>Longest side<br><select id="ic-max"><option value="0">Original size</option><option value="3000">3000 px</option><option value="2000" selected>2000 px</option><option value="1280">1280 px</option><option value="800">800 px</option></select></label>
+<label>Format<br><select id="ic-format"><option value="image/jpeg">JPEG</option><option value="image/webp">WebP</option></select></label>
+</div>
+<p id="ic-sizes"></p>
+<img class="preview" id="ic-preview" alt="Compressed photo preview">
+<div class="row"><a class="btn" id="ic-save" hidden>Save compressed copy</a></div>
+<p class="status" id="ic-status" role="status"></p>
+</div>
+</div>
+
+<h2>How to make a photo smaller</h2>
+<ol>
+<li>Choose a photo. It opens in your browser and is not sent anywhere.</li>
+<li>Pick a quality. 70% looks the same on a phone screen and is far smaller than the original.</li>
+<li>Pick the longest side. 2000 px is plenty for email and most forms; 800 px suits chat.</li>
+<li>Save the copy. Your original is untouched.</li>
+</ol>
+
+<h2>What changes in the copy</h2>
+<ul>
+<li><strong>Size:</strong> fewer pixels and lossy compression make the file smaller.</li>
+<li><strong>Metadata:</strong> location, camera and time data are not copied across.</li>
+<li><strong>Transparency:</strong> JPEG has none, so transparent areas become white.</li>
+</ul>
+
+<h2>For photos you keep private</h2>
+<p><a href="{{cta}}">Hidy Vault</a> keeps photos, videos and documents encrypted on your iPhone, behind a pattern. Optimized import also saves space and strips location as it imports.</p>

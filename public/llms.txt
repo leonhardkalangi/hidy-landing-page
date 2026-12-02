@@ -82,5 +82,7 @@
 
 ## Tools
 
-- [Free tools that run on your device](https://hidyapp.com/tools/): Free tools that run on your device: see and remove location and metadata from photos before you share them. No upload, no account.
+- [Free tools that run on your device](https://hidyapp.com/tools/): Free tools that run on your device: remove location from photos, compress and resize images. No upload, no account.
+- [Image compressor](https://hidyapp.com/tools/image-compressor/): Compress JPEG, PNG and WebP photos in your browser. Pick quality and size, then save. Nothing is uploaded. Free, no sign-up.
+- [Image resizer](https://hidyapp.com/tools/image-resizer/): Resize a photo to exact pixel width and height in your browser. Keep proportions, save as JPEG, PNG or WebP. No upload, free.
 - [Photo metadata viewer and remover](https://hidyapp.com/tools/photo-metadata-remover/): See a photo's hidden location, camera and time data, then save a clean copy without it. Runs in your browser; the photo is never uploaded. Free, no sign-up.

@@ -1,0 +1,79 @@
+---
+{
+ "title": "Free Image Resizer: Change Photo Size in Pixels, No Upload",
+ "order": 3,
+ "description": "Resize a photo to exact pixel width and height in your browser. Keep proportions, save as JPEG, PNG or WebP. No upload, free.",
+ "h1": "Image resizer",
+ "lead": "Set a photo to the exact width and height a form, profile or website asks for. Everything runs in your browser: the photo never leaves your device.",
+ "card": "Resize a photo to exact pixels for a form or profile. No upload.",
+ "scripts": [
+  "/tools/image-resizer.js"
+ ],
+ "faq": [
+  [
+   "Is my photo uploaded?",
+   "No. The page scales the picture with your browser and saves the new file on your device. It works offline once the page has loaded."
+  ],
+  [
+   "Will resizing make the photo blurry?",
+   "Making a photo smaller keeps it sharp. Making it larger can't add detail, so it will look softer the more you enlarge it."
+  ],
+  [
+   "What does the lock do?",
+   "With the lock on, changing the width updates the height to keep the original proportions, and the other way round. Turn it off to set both sizes yourself, which will stretch the picture."
+  ],
+  [
+   "Does the resized copy keep my location?",
+   "No. The copy is drawn from the pixels, so GPS, camera and time data are not carried over."
+  ],
+  [
+   "What is the largest size?",
+   "Each side can be up to 8000 pixels."
+  ]
+ ],
+ "related": [
+  "/tools/image-compressor/",
+  "/tools/photo-metadata-remover/",
+  "/guides/remove-location-from-iphone-photos/",
+  "/guides/share-private-photos-iphone/"
+ ],
+ "published": "2026-10-22",
+ "updated": "2026-10-22"
+}
+---
+<div class="tool-panel">
+<label class="drop" id="ir-drop" for="ir-file">
+<strong>Choose a photo</strong> or drop it here
+<input id="ir-file" type="file" accept="image/*" class="visually-hidden">
+</label>
+<div id="ir-out" hidden>
+<div class="row">
+<label>Width (px)<br><input id="ir-w" type="number" min="1" max="8000"></label>
+<label>Height (px)<br><input id="ir-h" type="number" min="1" max="8000"></label>
+<label><input id="ir-lock" type="checkbox" checked> Keep proportions</label>
+<label>Preset width<br><select id="ir-preset"><option value="">Custom</option><option value="3840">3840 px (4K)</option><option value="1920">1920 px (Full HD)</option><option value="1080">1080 px (Instagram)</option><option value="800">800 px (web)</option><option value="400">400 px (profile picture)</option></select></label>
+<label>Format<br><select id="ir-format"><option value="image/jpeg">JPEG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></label>
+</div>
+<p id="ir-info"></p>
+<img class="preview" id="ir-preview" alt="Resized photo preview">
+<div class="row"><a class="btn" id="ir-save" hidden>Save resized copy</a></div>
+<p class="status" id="ir-status" role="status"></p>
+</div>
+</div>
+
+<h2>How to resize a photo</h2>
+<ol>
+<li>Choose a photo.</li>
+<li>Type the width or height, or pick a preset. With Keep proportions on, the other side follows.</li>
+<li>Choose JPEG, PNG or WebP and save the copy. Your original is untouched.</li>
+</ol>
+
+<h2>Sizes people ask for</h2>
+<ul>
+<li><strong>Profile picture:</strong> 400 px wide is enough for most sites.</li>
+<li><strong>Social posts:</strong> 1080 px wide.</li>
+<li><strong>Email and forms:</strong> 1920 px wide, then compress it if the form has a size limit.</li>
+</ul>
+
+<h2>For photos you keep private</h2>
+<p><a href="{{cta}}">Hidy Vault</a> keeps photos, videos and documents encrypted on your iPhone, behind a pattern.</p>

@@ -53,7 +53,7 @@ const SECTIONS = {
   tools: {
     crumb: "Tools",
     title: "Free photo privacy tools that run in your browser | Hidy",
-    description: "Free tools that run on your device: see and remove location and metadata from photos before you share them. No upload, no account.",
+    description: "Free tools that run on your device: remove location from photos, compress and resize images. No upload, no account.",
     h1: "Free tools that run on your device",
     lead: "Nothing you open here is uploaded. Each tool runs in your browser and works offline once the page has loaded.",
   },
