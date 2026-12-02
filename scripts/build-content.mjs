@@ -277,7 +277,7 @@ ${related ? `<h2>Related pages</h2>\n<div class="guide-grid related">\n${related
 ${sources}
 <aside class="app-banner">
 <img src="/brand/hidy-icon.webp" width="56" height="56" alt="">
-<div><strong>Hidy Vault</strong><span>Encrypted vault for iPhone. Free to start. Coming to the App Store.</span></div>
+<div><strong>Hidy Vault</strong><span>Encrypted vault for iPhone. Free to start. Available on the App Store.</span></div>
 <a class="btn" href="${goLink("gb", p.slug, p.url)}">Get Hidy Vault</a>
 </aside>
 </article>

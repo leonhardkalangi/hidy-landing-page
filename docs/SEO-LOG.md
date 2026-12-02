@@ -8,7 +8,7 @@ Playbook: https://claude.ai/artifact/AvgFLWzhhz4sKFhCV6672m (one quality guide p
 | 2026-10-22 | (CTA + technical) | all guides | n/a | n/a | /go/app-store redirect (functions/go/app-store.ts; ct per guide, pt 128916850, app 6824915908; falls back to /#how-it-works until the iTunes lookup returns the app). App banner on 4 guides. robots.txt: AI bots allowed, /go/ disallowed. llms.txt added. Privacy meta description de-duplicated. Article #1: Quick answer, HowTo + BreadcrumbList, 2026 title. Deploy 9c5a4673. |
 | 2026-10-22 | secret folder iphone | /guides/secret-folder-iphone/ | GSC 28d brand-only (hidy 327 impr / 1 click) | In-body from /guides/hide-photos-iphone/; related on /features/documents-and-notes/ + /features/hidden-vaults/; /guides/ hub | Loop run: backlog #1 skipped (compare/hidy-vs-apple-hidden-album covers it). Facts: Apple 104987, iph00f208d05, iphf177bb154, iphab82e0798; Hidy claims checked in ~/Code/hidy-vault. Deploy 4703235f. |
 
-When the app is released: replace "Coming to the App Store" in public/guides/*/index.html banners with "Free on the App Store".
+2026-12-02: app is live. All "Coming to the App Store" copy replaced with "Available on the App Store" (index, content/, public/, build script). /go/app-store now always redirects to the App Store (isLive fallback removed).
 
 Next: see ~/loops/hidy-seo/backlog.md (loop picks the next unchecked line).
 | 2026-10-22 | hide videos iphone | /guides/hide-videos-iphone/ | 18 GSC rows | /guides/hide-photos-iphone/, /compare/hidy-vs-apple-hidden-album/ | cloud loop (DeepSeek); Perplexity: no key |
