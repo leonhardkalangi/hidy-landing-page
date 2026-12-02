@@ -3121,7 +3121,7 @@ That silence is the honest answer. If a photo is in your Photos library, and App
 
 - Check your app access. Settings > Privacy & Security shows which apps can reach Photos. Review it when you install something new.
 
-Hidy Vault is coming to the App Store. It encrypts file contents, names, thumbnails, folders and notes with AES-256-GCM. The key comes from your pattern plus a device secret in the iPhone Keychain. There is no Face ID unlock for Hidy itself, and Hidy has no server that stores your vaults.
+Hidy Vault is on the App Store for iPhone. It encrypts file contents, names, thumbnails, folders and notes with AES-256-GCM. The key comes from your pattern plus a device secret in the iPhone Keychain. There is no Face ID unlock for Hidy itself, and Hidy has no server that stores your vaults.
 
 ## Limits worth knowing
 
@@ -3523,7 +3523,7 @@ Hidy's own camera saves straight into the vault, so those photos never reach the
 
 - Recently Deleted is a 30-day window, not a backup. Do not treat it as one.
 
-- Hidy is coming to the App Store and is not yet available. Hidy has no Face ID unlock, and Hidy cannot reset a forgotten pattern.
+- Hidy is on the App Store for iOS 16 or later. Hidy has no Face ID unlock, and Hidy cannot reset a forgotten pattern.
 
 - Sharing a file out of Hidy gives the recipient a readable copy. That copy is outside the vault.
 
@@ -3875,7 +3875,7 @@ Apple says a locked app needs authentication to open and locks again after you q
 
 ## Option 3: An encrypted vault app
 
-A vault app is a different design. The photos move out of your camera roll and into an encrypted store. Hidy Vault is one example, coming to the App Store for iOS 16 or later.
+A vault app is a different design. The photos move out of your camera roll and into an encrypted store. Hidy Vault is one example, on the App Store for iOS 16 or later.
 
 Here is how Hidy works, in plain terms:
 
@@ -4042,7 +4042,7 @@ None of this makes the Hidden album useless. It is a quick way to keep photos ou
 
 Hidy Vault takes a different approach. There is no Face ID or Touch ID unlock for Hidy itself. You open a vault by drawing a pattern on a 5&times;5 grid with at least 6 different dots. The pattern plus a device secret in the iPhone Keychain derive the key.
 
-File contents, file names, thumbnails, folders and notes are encrypted with AES-256-GCM. Each valid pattern opens its own vault, so you can keep separate spaces for separate things. Hidy is coming to the App Store; there is no store link yet.
+File contents, file names, thumbnails, folders and notes are encrypted with AES-256-GCM. Each valid pattern opens its own vault, so you can keep separate spaces for separate things. Hidy is on the App Store for iOS 16 or later.
 
 One honest limit: an open vault is readable on screen. Hidy locks when the app goes to the background and covers the app switcher, but anyone using your unlocked phone while a vault is open can see it.
 
@@ -4070,7 +4070,7 @@ For a longer comparison, see Hidy Vault vs the iPhone Hidden album.
 
 - Sharing a file out of Hidy gives the recipient a readable copy.
 
-If you want to try it, the Hidy Vault app is coming to the App Store. The free tier includes 3 vaults, 100 photos and 10 videos per vault, with encryption, notes, documents and backups.
+If you want to try it, the Hidy Vault app is on the App Store. The free tier includes 3 vaults, 100 photos and 10 videos per vault, with encryption, notes, documents and backups.
 
 FAQ:
 Q: Can I open the Hidden album without Face ID?
@@ -4272,7 +4272,7 @@ The iPhone's Hidden album is the built-in option. Apple says hiding moves photos
 
 If you want the files encrypted rather than just moved, Hidy Vault is an encrypted vault for iPhone. Photos you import are encrypted with AES-256-GCM, including file names and thumbnails. Each pattern you draw on the 5×5 grid opens its own vault, and the pattern plus a device secret in the iPhone Keychain derive the key.
 
-Two honest limits. First, Hidy is not yet on the App Store; it is coming to the App Store. Second, an open vault is readable on screen, and there has been no independent cryptographic audit yet.
+Two honest limits. First, Hidy does not change how Photos groups people. Second, an open vault is readable on screen, and there has been no independent cryptographic audit yet.
 
 ## Which option fits your situation?
 
@@ -4532,7 +4532,7 @@ Apple adds one more detail: iCloud Photos is not duplicated in iCloud Backup. Ap
 
 Advanced Data Protection is the strongest iCloud setting Apple offers. It is still iCloud. If the goal is photos that never sit in a cloud account at all, the answer is local storage.
 
-Hidy Vault encrypts photos and videos on the iPhone with AES-256-GCM before anything else happens. No Hidy server stores vaults. iCloud backup is optional per vault, needs the 12-word recovery phrase first, and uploads only what the iPhone already encrypted, into your own iCloud. Hidy is coming to the App Store.
+Hidy Vault encrypts photos and videos on the iPhone with AES-256-GCM before anything else happens. No Hidy server stores vaults. iCloud backup is optional per vault, needs the 12-word recovery phrase first, and uploads only what the iPhone already encrypted, into your own iCloud. Hidy is on the App Store for iPhone.
 
 ## Limits worth knowing
 
@@ -4639,7 +4639,7 @@ Receiving Off stops your iPhone from receiving AirDrop items. It does not stop y
 
 AirDrop settings control who can offer you a file. They do not control what happens to a file after you accept it. An accepted photo lands in Photos, where it sits in your library like any other photo.
 
-They also do not stop someone who is holding your unlocked iPhone from opening Photos and swiping through it. If you want a place for private photos that is separate from the library, Hidy Vault encrypts files with AES-256-GCM and opens only with a vault pattern. Hidy is coming to the App Store; there is no store link yet.
+They also do not stop someone who is holding your unlocked iPhone from opening Photos and swiping through it. If you want a place for private photos that is separate from the library, Hidy Vault encrypts files with AES-256-GCM and opens only with a vault pattern. Hidy is on the App Store for iOS 16 or later.
 
 And AirDrop settings do not change what is already in your library. If you have photos you would rather not show, moving them into an encrypted vault is a separate step. See sharing private photos from iPhone for the sharing side.
 
@@ -4749,7 +4749,7 @@ If your actual worry is a person scrolling your camera roll, the analytics switc
 
 A vault app is for the photos and files you do not want sitting in the Photos library at all. Hidy Vault encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM. The key comes from a pattern you draw on a 5×5 grid plus a device secret held in the iPhone Keychain.
 
-Two honest points. First, Hidy is not yet on the App Store; it is coming to the App Store. Second, Hidy has no independent cryptographic audit yet. The encryption is described in the app and on this site, not certified by an outside firm.
+Two honest points. First, Hidy does not change your iPhone analytics settings. Second, Hidy has no independent cryptographic audit yet. The encryption is described in the app and on this site, not certified by an outside firm.
 
 Hidy also has no analytics or advertising SDK and no server that stores vaults. That is a product design choice, not a claim that the rest of iOS stops collecting data.
 
@@ -5000,7 +5000,7 @@ If you are checking something sensitive, close the private tabs when you finish.
 
 And if the thing you are protecting is a file rather than a web page, Safari is the wrong tool. A downloaded PDF or a saved image sits in Files or Photos, readable by anyone who opens those apps.
 
-That is the gap Hidy Vault fills. Hidy Vault keeps photos, videos, documents and notes encrypted on the iPhone, each behind its own pattern. It is coming to the App Store for iOS 16 or later. It is not a browser, and it does not change how Safari behaves.
+That is the gap Hidy Vault fills. Hidy Vault keeps photos, videos, documents and notes encrypted on the iPhone, each behind its own pattern. It is on the App Store for iOS 16 or later. It is not a browser, and it does not change how Safari behaves.
 
 ## Quick checklist
 
@@ -5285,7 +5285,7 @@ If an app cannot answer these questions, treat its C2PA claims as unproven.
 
 ## What Hidy Vault does, and what it does not
 
-Hidy Vault is an encrypted vault for iPhone, coming to the App Store. It is not a metadata cleaner, and it does not claim to strip C2PA.
+Hidy Vault is an encrypted vault for iPhone, available on the App Store. It is not a metadata cleaner, and it does not claim to strip C2PA.
 
 What it does offer is a different route. When you import photos and videos from Photos, the default import quality is Optimized. Hidy stores a smaller copy (HEIC or JPEG, up to 3,024 px) and removes location data from photos and videos. Original keeps files exactly as they are.
 
@@ -5441,7 +5441,7 @@ That means you can test whether the pattern-based unlock fits how you use your p
 
 ## How to set up a vault before you decide
 
-- Install Hidy Vault when it arrives on the App Store.
+- Install Hidy Vault from the App Store.
 
 - Draw a pattern with at least 6 different dots. That pattern opens one vault.
 
@@ -5813,7 +5813,7 @@ A managed iPhone is still a work device. Your organization can apply restriction
 
 If you keep private photos on a work phone, put them in an encrypted vault that does not rely on the Photos library. Hidy Vault stores files encrypted with AES-256-GCM and unlocks with a pattern you draw. It has no account and no Hidy server that stores vaults. After importing from Photos, Hidy offers to delete the originals.
 
-Hidy is coming to the App Store. It is not yet available for download.
+Hidy is on the App Store for iOS 16 or later. A work-managed iPhone may limit which apps you can install.
 
 ## Limits you should know
 
@@ -6104,7 +6104,7 @@ Remember the 30-day Recently Deleted window.
 
 - Storage inspection. Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
 
-- Not on the App Store yet. Hidy is coming to the App Store. There is no download link, rating or review count to point to.
+- New on the App Store. Hidy is a young app, so it does not have a long record of ratings or reviews yet.
 
 If your concern is a partner or relative who knows your iPhone passcode, the Hidden album will not hold. A vault with its own pattern is a different barrier. Our comparison of Hidy Vault and the Hidden album goes through the trade-offs, and the full guide to hiding photos covers every iOS option.
 
@@ -6194,7 +6194,7 @@ Back up anything on that device you want to keep first. Apple's before you sell 
 
 A second iPhone with no photo library is a clean slate. If you want private photos on it, keep them out of Photos entirely. Hidy Vault stores photos, videos, documents and notes encrypted inside the app, and its own camera saves shots straight into the vault so they never reach the Photos library.
 
-Each pattern opens its own vault, so the second iPhone can hold a separate space from your main phone. Hidy is coming to the App Store. It has no Face ID unlock of its own; you draw a pattern on a 5x5 grid.
+Each pattern opens its own vault, so the second iPhone can hold a separate space from your main phone. Hidy is on the App Store. It has no Face ID unlock of its own; you draw a pattern on a 5x5 grid.
 
 ## Limits to know
 
@@ -6360,7 +6360,7 @@ If the goal is that a photo should not be sitting in your camera roll at all, a 
 
 Photos you took, saved or received still live in Photos unless you move or delete them.
 
-That is the gap Hidy Vault is built for. It is an encrypted vault app for iPhone, iOS 16 or later, coming to the App Store. You import photos and videos from Photos, or shoot with Hidy's own camera so the pictures never reach the Photos library. Contents, file names, thumbnails, folders and notes are encrypted with AES-256-GCM, and the key comes from a pattern you draw on a 5×5 grid plus a device secret in the iPhone Keychain.
+That is the gap Hidy Vault is built for. It is an encrypted vault app for iPhone, iOS 16 or later, on the App Store. You import photos and videos from Photos, or shoot with Hidy's own camera so the pictures never reach the Photos library. Contents, file names, thumbnails, folders and notes are encrypted with AES-256-GCM, and the key comes from a pattern you draw on a 5×5 grid plus a device secret in the iPhone Keychain.
 
 Each valid pattern opens its own vault, so one pattern can hold work documents and another can hold personal photos. Hidy locks as soon as it goes to the background and covers the app switcher. There is no Face ID unlock for Hidy itself; the pattern is the way in.
 
@@ -6584,7 +6584,7 @@ If a family member saved a photo to their own library, that copy is theirs. No s
 
 Everything above controls sharing. It does not protect the photos you never share in the first place.
 
-Hidy Vault, coming to the App Store, keeps photos and videos encrypted on the iPhone with AES-256-GCM. Each pattern you draw on the 5×5 grid opens its own vault, and there is no list of vaults on the lock screen. Files imported from Photos can be stored with location data removed, and Hidy offers to delete the originals from Photos after import, with iOS confirming and keeping them in Recently Deleted up to 30 days.
+Hidy Vault, on the App Store, keeps photos and videos encrypted on the iPhone with AES-256-GCM. Each pattern you draw on the 5×5 grid opens its own vault, and there is no list of vaults on the lock screen. Files imported from Photos can be stored with location data removed, and Hidy offers to delete the originals from Photos after import, with iOS confirming and keeping them in Recently Deleted up to 30 days.
 
 That last part matters for this topic. A photo that is not in your camera roll cannot be added to a shared album by accident, and cannot be seen by someone browsing your library on a family device.
 
@@ -6652,7 +6652,7 @@ If the old app cannot export at all, stop here. You may need to move files out o
 
 ## Set up the new vault in Hidy
 
-Hidy Vault is coming to the App Store. Once you have it, open the app and draw a pattern on the 5×5 grid. That pattern opens a vault. Draw a different valid pattern and you get a different, empty vault, saved once you add the first item.
+Get Hidy Vault from the App Store, then open the app and draw a pattern on the 5×5 grid. That pattern opens a vault. Draw a different valid pattern and you get a different, empty vault, saved once you add the first item.
 
 There is no list of vaults and no wrong-pattern message. That is deliberate: someone holding your phone cannot tell how many vaults exist. It also means you need to remember which pattern belongs to which vault.
 
@@ -6717,8 +6717,8 @@ Q: Does Hidy have Face ID unlock?
 A: No. You unlock by drawing a pattern on a 5×5 grid. Each valid pattern opens its own vault.
 Q: What happens to the originals in Photos after import?
 A: Hidy offers to delete them. iOS asks you to confirm and keeps them in Recently Deleted up to 30 days. You can turn the offer off in Settings.
-Q: Is Hidy on the App Store yet?
-A: Not yet. Hidy Vault is coming to the App Store for iPhone on iOS 16 or later.
+Q: Is Hidy on the App Store?
+A: Yes. Hidy Vault is on the App Store for iPhone on iOS 16 or later.
 
 ---
 
@@ -6964,13 +6964,13 @@ If your concern is someone scrolling your phone, the honest answer is that Memor
 
 ## When you want photos out of the library entirely
 
-Some photos should not be in the library that Memories draws from. That is the case Hidy Vault is built for. Hidy is an encrypted vault for iPhone, coming to the App Store, and it is not a working fake calculator.
+Some photos should not be in the library that Memories draws from. That is the case Hidy Vault is built for. Hidy is an encrypted vault for iPhone, available on the App Store, and it is not a working fake calculator.
 
 You import photos and videos from Photos, or take them with Hidy's own camera so they never reach the Photos library. File contents, names, thumbnails, folders and notes are encrypted with AES-256-GCM. Each pattern opens its own vault, and there is no list of vaults on the lock screen.
 
 Two honest limits. Hidy has no Face ID or Touch ID unlock, and there is no independent cryptographic audit yet. An open vault is readable on screen, and someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
 
-If you want to try it when it ships, see Hidy Vault. For the iOS side, start with our guide to hiding photos on iPhone.
+If you want to try it, see Hidy Vault. For the iOS side, start with our guide to hiding photos on iPhone.
 
 FAQ:
 Q: Does deleting a memory delete my photos?
@@ -7185,6 +7185,61 @@ Q: What happens to my eSIM when I erase?
 A: If the iPhone uses an eSIM, you are asked whether to erase it. If you erase the eSIM, contact your carrier for a new plan later.
 Q: Does erasing delete my iCloud data?
 A: No. Apple says erasing the iPhone does not delete data stored in iCloud. Your iCloud Photos, backups and other synced data stay in your account.
+
+---
+
+# Blur faces and private details in a photo
+URL: https://hidyapp.com/tools/face-blur/
+Section: Tools
+Updated: 2026-12-03
+
+Drag a box over each face, number plate or address, then save a copy. You choose what to hide. Everything runs in your browser: the photo never leaves your device.
+
+Choose a photo or drop it here
+
+StylePixelateSolid box (safest)
+Undo last box
+Clear all
+
+Drag across the photo to cover an area.
+
+Save blurred copy
+
+## How to blur a face in a photo
+
+- Choose a photo.
+
+- Drag a box over each face or detail. Add as many as you need.
+
+- Pick Pixelate or Solid box. Use Undo if a box is in the wrong place.
+
+- Save the copy and look at it once before sharing.
+
+## What else can give someone away
+
+- Text: name badges, post, street signs, screens in the background.
+
+- Vehicles: number plates.
+
+- Reflections: mirrors, windows and glasses.
+
+- Hidden data: the original file may carry location. This tool's copy doesn't; see the photo metadata remover.
+
+## For photos you keep private
+
+Hidy Vault keeps photos, videos and documents encrypted on your iPhone, behind a pattern.
+
+FAQ:
+Q: Is my photo uploaded?
+A: No. The page edits the picture with your browser and saves the new file on your device. It works offline once the page has loaded.
+Q: Does it find faces automatically?
+A: No. You drag a box over each area yourself, so nothing is guessed and nothing is missed silently. Check the whole picture before you share it.
+Q: Pixelate or solid box, which is safer?
+A: A solid box removes the content completely. Pixelation looks gentler but can sometimes be partly guessed, especially for text and numbers. Use the solid box for anything sensitive.
+Q: Does the saved copy keep my location?
+A: No. The copy is drawn from the pixels, so GPS, camera and time data are not carried over.
+Q: Is the original changed?
+A: No. You save a new file and your original stays as it was.
 
 ---
 

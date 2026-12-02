@@ -6,8 +6,9 @@ is not here, leave it out. Update this file by hand when the app changes.
 
 ## Product
 - Hidy Vault: encrypted vault for iPhone, iOS 16 or later. Publisher PT Mirai Kreasi Negeri.
-- Not yet on the App Store (in review). Say "coming to the App Store"; never give a store link,
-  rating, review count or download number.
+- Live on the App Store since November 2026. Say it is on the App Store; never write that it is
+  coming soon, in review or not yet available. Link only with the {{app}} placeholder (never a raw
+  store URL). Never state a rating, review count or download number.
 - No account, no analytics or advertising SDK, no Hidy server that stores vaults.
 
 ## Unlock and vaults

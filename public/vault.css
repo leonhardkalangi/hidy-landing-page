@@ -260,3 +260,4 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 
 .keep-reading{columns:2 260px;column-gap:32px;padding-left:20px;font-size:15px}.keep-reading li{break-inside:avoid;margin-bottom:8px}
 table.compare thead th:first-child{text-align:left}
+.tool-panel button.btn{border:0;cursor:pointer;font-family:inherit}

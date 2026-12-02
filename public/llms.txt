@@ -10,6 +10,7 @@ Full text of every page in one file: https://hidyapp.com/llms-full.txt
 - [How Hidy Vault protects your files | Hidy Vault](https://hidyapp.com/security/): Understand Hidy Vault encryption, Keychain storage, optional iCloud copies and the limits of sharing.
 - [Support | Hidy Vault](https://hidyapp.com/support/): Help and information for Hidy Vault on iPhone.
 - [Privacy policy | Hidy Vault](https://hidyapp.com/privacy/): Hidy Vault privacy policy: what the app stores on your iPhone, what optional iCloud features send to Apple, and why there are no accounts or analytics.
+- [Download Hidy Vault for iPhone](https://hidyapp.com/download/): Get Hidy Vault from the App Store: an encrypted vault for iPhone photos, videos, documents and notes. Free for 3 vaults. iOS 16 or later.
 
 ## Features
 
@@ -116,7 +117,8 @@ Full text of every page in one file: https://hidyapp.com/llms-full.txt
 
 ## Tools
 
-- [Free tools that run on your device](https://hidyapp.com/tools/): Free tools that run on your device: remove location from photos, compress and resize images. No upload, no account.
+- [Free tools that run on your device](https://hidyapp.com/tools/): Free tools that run on your device: remove location, blur faces, compress and resize images. No upload, no account.
+- [Blur faces and private details in a photo](https://hidyapp.com/tools/face-blur/): Blur or cover faces, plates and addresses in a photo. Drag a box over each one. Runs in your browser, nothing is uploaded, free.
 - [Image compressor](https://hidyapp.com/tools/image-compressor/): Compress JPEG, PNG and WebP photos in your browser. Pick quality and size, then save. Nothing is uploaded. Free, no sign-up.
 - [Image resizer](https://hidyapp.com/tools/image-resizer/): Resize a photo to exact pixel width and height in your browser. Keep proportions, save as JPEG, PNG or WebP. No upload, free.
 - [Photo metadata viewer and remover](https://hidyapp.com/tools/photo-metadata-remover/): See a photo's hidden location, camera and time data, then save a clean copy without it. Runs in your browser; the photo is never uploaded. Free, no sign-up.

@@ -185,7 +185,7 @@ function systemPrompt(all) {
 Quality over volume: real substance, honest limits, no filler, plain US English, sentences under 25 words.
 
 HARD RULES
-- Hidy claims: ONLY from HIDY FACTS below. Never invent features (no Face ID unlock for Hidy, no break-in photos, no ratings, no audits, no App Store link).
+- Hidy claims: ONLY from HIDY FACTS below. Never invent features (no Face ID unlock for Hidy, no break-in photos, no ratings, no audits, no raw App Store URL — only {{app}}). Hidy IS on the App Store: never call it coming soon or unavailable.
 - iOS claims: ONLY from APPLE FACTS or RESEARCH below, and cite the support.apple.com URL in "sources".
 - Never mention or link the old Mac app. Never copy text from other sites.
 - Internal links: only URLs from EXISTING PAGES. Use {{app}} once as the href where the reader would install Hidy.
@@ -213,7 +213,7 @@ ${all.map((p) => `${p.url} — ${p.meta.h1}`).join("\n")}`;
 }
 
 // ---------- GATE ----------
-const FORBIDDEN = [/(unlock|open)s? (hidy|the vault|your vault|a vault) (with|using) (face|touch) id/i, /hidy (supports|uses|offers|has) (face|touch) id/i, /break-?in/i, /\b(independently )?audited\b/i, /\b\d(\.\d)? stars?\b/i, /apps\.apple\.com\/[^"]*hidy/i, /\bmac(os)? app\b/i, /\bblur\b/i];
+const FORBIDDEN = [/(unlock|open)s? (hidy|the vault|your vault|a vault) (with|using) (face|touch) id/i, /hidy (supports|uses|offers|has) (face|touch) id/i, /break-?in/i, /\b(independently )?audited\b/i, /\b\d(\.\d)? stars?\b/i, /apps\.apple\.com\/[^"]*hidy/i, /\bmac(os)? app\b/i, /coming (soon )?(to|on) the app store/i, /not (yet )?(on|in) the app store/i, /hidy[^.<]{0,60}(coming soon|not yet available)/i, /no (app )?store link/i, /\bblur\b/i];
 async function gate(page, all) {
   const errs = [];
   const m = page.meta || {};

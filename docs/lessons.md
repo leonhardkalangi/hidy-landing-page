@@ -24,7 +24,7 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim that unhiding and deleting removes photos from the Hidden album or any other iOS behaviour beyond the allowed facts.
 - Don't claim that the iPhone passcode alone is enough to open the Hidden album or Recently Deleted.
 - Don't claim that the Photos app cannot be deleted, or what happens to the Photos app when deleted.
-- Don't claim that Hidy can be installed or downloaded, or give any onboarding step such as installing the app; say only that it is coming to the App Store.
+- Don't say Hidy is coming soon, in review or not yet on the App Store; it is live there. Use {{app}} for the install link and give no onboarding steps beyond the allowed facts.
 - Don't claim what the iPhone Keychain or iCloud Keychain stores, syncs, encrypts or how it is protected, or name any Passwords or Keychain setting, button or path.
 - Don't claim how the Passwords app unlocks, what it requires to open, who can open it, or that it is the front door to iCloud Keychain.
 - Don't claim Apple's password or passkey sharing behaviour, shared password groups, or that sharing goes through iCloud Keychain.

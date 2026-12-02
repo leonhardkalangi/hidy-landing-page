@@ -53,7 +53,7 @@ const SECTIONS = {
   tools: {
     crumb: "Tools",
     title: "Free photo privacy tools that run in your browser | Hidy",
-    description: "Free tools that run on your device: remove location from photos, compress and resize images. No upload, no account.",
+    description: "Free tools that run on your device: remove location, blur faces, compress and resize images. No upload, no account.",
     h1: "Free tools that run on your device",
     lead: "Nothing you open here is uploaded. Each tool runs in your browser and works offline once the page has loaded.",
   },
@@ -156,6 +156,7 @@ function head({ title, description, url, type = "article", jsonld, image }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<meta name="apple-itunes-app" content="app-id=6824915908">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${url}">
@@ -358,6 +359,7 @@ const CORE = [
   { file: "public/security/index.html", url: "/security/" },
   { file: "public/support/index.html", url: "/support/" },
   { file: "public/privacy/index.html", url: "/privacy/" },
+  { file: "public/download/index.html", url: "/download/" },
 ];
 
 function syncCore(pages) {
@@ -365,6 +367,7 @@ function syncCore(pages) {
     const f = path.join(ROOT, c.file);
     let s = fs.readFileSync(f, "utf8");
     s = s.replace(/<header>[\s\S]*?<\/header>/, header(c.url)).replace(/<footer>[\s\S]*?<\/footer>/, footer(pages, c.url));
+    if (!s.includes("apple-itunes-app")) s = s.replace("<title>", '<meta name="apple-itunes-app" content="app-id=6824915908">\n<title>');
     s = s.replace(/href="\/vault\.css(\?v=[a-f0-9]+)?"/g, `href="${CSS_HREF}"`);
     fs.writeFileSync(f, s);
   }
