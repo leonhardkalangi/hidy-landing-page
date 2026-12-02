@@ -371,6 +371,8 @@ ${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod[u] || today}<
     "",
     "> Hidy Vault is an encrypted vault for iPhone (iOS 16+). Photos, videos, documents and notes are encrypted on the device with AES-256-GCM and opened by a pattern you draw. Each pattern opens its own vault. No account and no Hidy server. Free plan: 3 vaults, 100 photos and 10 videos each. Publisher: PT Mirai Kreasi Negeri.",
     "",
+    `Full text of every page in one file: ${SITE}/llms-full.txt`,
+    "",
     "## Core pages",
     "",
     ...CORE.map((c) => {
@@ -383,6 +385,29 @@ ${urls.map((u) => `  <url><loc>${SITE}${u}</loc><lastmod>${lastmod[u] || today}<
     for (const p of pages.filter((x) => x.section === s)) lines.push(`- [${strip(p.h1)}](${SITE}${p.url}): ${p.description}`);
   }
   fs.writeFileSync(path.join(PUB, "llms.txt"), lines.join("\n") + "\n");
+
+  // llms-full.txt: the full text of every guide, feature, comparison and scenario in one file.
+  const full = [
+    "# Hidy Vault: full content",
+    "",
+    "> Hidy Vault is an encrypted vault for iPhone (iOS 16+). Photos, videos, documents and notes are encrypted on the device with AES-256-GCM and opened by a pattern you draw. No account and no Hidy server. Publisher: PT Mirai Kreasi Negeri. Site: " + SITE + "/",
+  ];
+  for (const p of pages) {
+    full.push("", "---", "", `# ${strip(p.h1)}`, `URL: ${SITE}${p.url}`, `Section: ${SECTIONS[p.section].crumb}`, `Updated: ${p.updated}`, "", strip(p.lead));
+    if (p.quick?.length) full.push("", "Quick answer:", ...p.quick.map((q) => `- ${strip(q)}`));
+    const body = String(p.body || "")
+      .replace(/\{\{[a-z]+\}\}/g, "")
+      .replace(/<\/(p|li|h2|h3|ol|ul)>/g, "$&\n")
+      .replace(/<li[^>]*>/g, "- ")
+      .replace(/<h[23][^>]*>/g, "\n## ")
+      .replace(/<[^>]+>/g, "")
+      .replace(/&gt;/g, ">").replace(/&lt;/g, "<").replace(/&amp;/g, "&")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+    if (body) full.push("", body);
+    if (p.faq?.length) full.push("", "FAQ:", ...p.faq.flatMap(([q, a]) => [`Q: ${strip(q)}`, `A: ${strip(a)}`]));
+  }
+  fs.writeFileSync(path.join(PUB, "llms-full.txt"), full.join("\n").replace(/&gt;/g, ">").replace(/&lt;/g, "<").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&") + "\n");
 }
 
 function check(pages) {

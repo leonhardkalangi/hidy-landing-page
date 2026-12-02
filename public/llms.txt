@@ -2,6 +2,8 @@
 
 > Hidy Vault is an encrypted vault for iPhone (iOS 16+). Photos, videos, documents and notes are encrypted on the device with AES-256-GCM and opened by a pattern you draw. Each pattern opens its own vault. No account and no Hidy server. Free plan: 3 vaults, 100 photos and 10 videos each. Publisher: PT Mirai Kreasi Negeri.
 
+Full text of every page in one file: https://hidyapp.com/llms-full.txt
+
 ## Core pages
 
 - [Hidy Vault | Encrypted photo and document vault for iPhone](https://hidyapp.com/): Keep photos, videos, documents and notes in encrypted iPhone vaults. Pattern access, recovery phrases, optional iCloud backups and private sharing.
