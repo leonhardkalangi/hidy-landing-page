@@ -16,9 +16,9 @@
 <meta property="og:url" content="https://hidyapp.com/features/device-sync/">
 <meta property="og:image" content="https://hidyapp.com/assets/cards/features-device-sync-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Device sync: the same vault on your other devices","description":"With Hidy Vault Pro, a vault stays in sync across your devices through your own iCloud, encrypted before upload. How sync works and how it differs from backup.","datePublished":"2026-10-22","dateModified":"2026-10-22","author":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/"},"publisher":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/","logo":{"@type":"ImageObject","url":"https://hidyapp.com/brand/hidy-icon.png"}},"mainEntityOfPage":"https://hidyapp.com/features/device-sync/","image":"https://hidyapp.com/assets/cards/features-device-sync-og.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hidy Vault","item":"https://hidyapp.com/"},{"@type":"ListItem","position":2,"name":"Features","item":"https://hidyapp.com/features/"},{"@type":"ListItem","position":3,"name":"Device sync: the same vault on your other devices","item":"https://hidyapp.com/features/device-sync/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is sync the same as backup?","acceptedAnswer":{"@type":"Answer","text":"No. Backup keeps one encrypted copy in iCloud. Sync keeps the vault current on several devices. Sync builds on iCloud backup, so backup is turned on too."}},{"@type":"Question","name":"Do I need the recovery phrase on the other device?","acceptedAnswer":{"@type":"Answer","text":"Yes. The vault's recovery phrase is what opens its encrypted iCloud copy on another device."}},{"@type":"Question","name":"Is sync free?","acceptedAnswer":{"@type":"Answer","text":"No, sync across devices is part of Pro. iCloud backup on one device is free."}},{"@type":"Question","name":"What happens if I stop syncing?","acceptedAnswer":{"@type":"Answer","text":"Other devices that were syncing keep their own copy of the vault."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Device sync: the same vault on your other devices","description":"With Hidy Vault Pro, a vault stays in sync across your devices through your own iCloud, encrypted before upload. How sync works and how it differs from backup.","datePublished":"2026-10-22","dateModified":"2026-12-03","author":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/"},"publisher":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/","logo":{"@type":"ImageObject","url":"https://hidyapp.com/brand/hidy-icon.png"}},"mainEntityOfPage":"https://hidyapp.com/features/device-sync/","image":"https://hidyapp.com/assets/cards/features-device-sync-og.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hidy Vault","item":"https://hidyapp.com/"},{"@type":"ListItem","position":2,"name":"Features","item":"https://hidyapp.com/features/"},{"@type":"ListItem","position":3,"name":"Device sync: the same vault on your other devices","item":"https://hidyapp.com/features/device-sync/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is sync the same as backup?","acceptedAnswer":{"@type":"Answer","text":"No. Backup keeps one encrypted copy in iCloud. Sync keeps the vault current on several devices. Sync builds on iCloud backup, so backup is turned on too."}},{"@type":"Question","name":"Do I need the recovery phrase on the other device?","acceptedAnswer":{"@type":"Answer","text":"Yes. The vault's recovery phrase is what opens its encrypted iCloud copy on another device."}},{"@type":"Question","name":"Is sync free?","acceptedAnswer":{"@type":"Answer","text":"No, sync across devices is part of Pro. iCloud backup on one device is free."}},{"@type":"Question","name":"What happens if I stop syncing?","acceptedAnswer":{"@type":"Answer","text":"Other devices that were syncing keep their own copy of the vault."}}]}]}</script>
 <script src="/vault-theme.js"></script>
-<link rel="stylesheet" href="/vault.css?v=31f79c8e">
+<link rel="stylesheet" href="/vault.css?v=cbaee3df">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -42,7 +42,7 @@
 <article class="article">
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">Hidy Vault</a> <span>›</span> <a href="/features/">Features</a></nav>
 <h1>Device sync: the same vault on your other devices</h1>
-<p class="meta">Updated 22 October 2026 · By Hidy</p>
+<p class="meta">Updated 3 December 2026 · By Hidy</p>
 <p class="lead">With Pro, a vault can stay in sync across your devices. Changes travel through your own iCloud account, encrypted on the device before upload, and each device keeps its own encrypted copy.</p>
 <div class="note quick">
 <strong>Quick answer</strong>
@@ -75,6 +75,26 @@
 <li>Choose a pattern for the vault on that device.</li>
 </ol>
 
+<!--deep-->
+<h2>Backup, sync or sharing</h2>
+<div class="table-wrap">
+<table class="compare">
+<thead><tr><th>Feature</th><th>For</th><th>Plan</th><th>Needs</th></tr></thead>
+<tbody>
+<tr><th>iCloud backup</th><td>Getting a vault back</td><td>Free</td><td>Recovery phrase</td></tr>
+<tr><th>Sync</th><td>Using one vault on your own devices</td><td>Pro</td><td>iCloud backup and recovery phrase</td></tr>
+<tr><th>Sharing</th><td>Giving another person access</td><td>Pro</td><td>Recovery phrase and a 12-word invite</td></tr>
+</tbody>
+</table>
+</div>
+<h2>If something looks missing</h2>
+<ol>
+<li>Check both devices are online and signed in to the same iCloud account.</li>
+<li>Open the vault on the device that made the change and give it a moment.</li>
+<li>Open it on the other device and wait for the next sync.</li>
+<li>Confirm you opened the same vault: a different pattern opens a different space.</li>
+</ol>
+
 <h2>Limits to know</h2>
 <ul>
 <li><strong>Not instant.</strong> Sync depends on iCloud and the network. Give it a moment before assuming something is missing.</li>
@@ -98,6 +118,17 @@
 <a class="guide" href="/features/recovery-phrase/"><h3>Recovery phrase: 12 words that get you back in</h3><p>The 12 words that reopen a vault with a forgotten pattern and unlock its backups.</p><span>Read more →</span></a>
 <a class="guide" href="/guides/transfer-vault-new-iphone/"><h3>How to transfer a photo vault to a new iPhone</h3><p>Back up each vault, restore with its recovery phrase, and check before erasing the old phone.</p><span>Read more →</span></a>
 </div>
+<h2>Keep reading</h2>
+<ul class="keep-reading">
+<li><a href="/guides/stop-icloud-photos-syncing-other-devices/">How to stop iCloud Photos syncing to other devices</a></li>
+<li><a href="/guides/are-hidden-photos-saved-to-icloud/">Are hidden photos saved to iCloud?</a></li>
+<li><a href="/scenarios/date-scrolled-camera-roll/">They scrolled too far in my camera roll</a></li>
+<li><a href="/scenarios/houseguest-went-through-my-phone/">A houseguest or flatmate went through my phone</a></li>
+<li><a href="/features/decoy-vault/">Decoy vault: what to draw if someone makes you unlock</a></li>
+<li><a href="/scenarios/shared-apple-account-family-ipad/">A shared Apple Account or family iPad</a></li>
+<li><a href="/features/app-icons/">Disguised app icons: Calculator, Notes, Weather or Tasks</a></li>
+<li><a href="/guides/share-a-vault/">Share a vault with Hidy Vault Pro</a></li>
+</ul>
 
 <aside class="app-banner">
 <img src="/brand/hidy-icon.webp" width="56" height="56" alt="">

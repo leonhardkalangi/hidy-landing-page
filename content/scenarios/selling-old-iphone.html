@@ -25,6 +25,10 @@
   [
    "What if I already sold the phone without erasing?",
    "Apple recommends changing your Apple Account password. Hidy vaults stay encrypted behind their patterns."
+  ],
+  [
+   "Can I use the same patterns on the new phone?",
+   "Yes, you choose a pattern during restore. You may pick the one you used before."
   ]
  ],
  "related": [
@@ -45,7 +49,7 @@
   ]
  ],
  "published": "2026-10-22",
- "updated": "2026-11-11"
+ "updated": "2026-12-03"
 }
 ---
 <h2>The right order</h2>
@@ -71,3 +75,24 @@
 </ul>
 
 <p>The full checklist includes <a href="/guides/wipe-iphone-data-before-trade-in/">how to wipe iPhone data before trade-in</a>.</p>
+
+<!--deep-->
+<h2>What moves and what is erased</h2>
+<div class="table-wrap">
+<table class="compare">
+<thead><tr><th>Data</th><th>Erase All Content and Settings</th><th>How to keep it</th></tr></thead>
+<tbody>
+<tr><th>Hidy vaults on the device</th><td>Removed</td><td>Restore on the new iPhone with the recovery phrase</td></tr>
+<tr><th>Encrypted Hidy backups in your iCloud</th><td>Not removed</td><td>Nothing to do</td></tr>
+<tr><th>Backup files saved elsewhere</th><td>Not removed</td><td>Keep or delete them yourself</td></tr>
+<tr><th>Keychain device secret</th><td>Removed</td><td>Not needed for restore; the phrase is</td></tr>
+</tbody>
+</table>
+</div>
+<h2>On the new iPhone</h2>
+<ol>
+<li>Install Hidy Vault.</li>
+<li>Choose Restore from iCloud or Restore from a backup file on the lock screen.</li>
+<li>Enter one vault’s recovery phrase and choose a pattern.</li>
+<li>Repeat for every vault, then open each and spot-check files.</li>
+</ol>

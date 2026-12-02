@@ -43,7 +43,7 @@
   ]
  ],
  "published": "2026-10-22",
- "updated": "2026-10-22"
+ "updated": "2026-12-03"
 }
 ---
 <h2>Why a vault needs its own backup</h2>
@@ -76,6 +76,27 @@
 <li>If you haven't yet, create the <a href="/features/recovery-phrase/">recovery phrase</a> and write the words down.</li>
 <li>Turn on iCloud backup. To keep a copy you hold yourself, also export a backup file.</li>
 <li>Repeat for each vault you want backed up. Each vault is separate.</li>
+</ol>
+
+<!--deep-->
+<h2>Which loss does a backup cover?</h2>
+<div class="table-wrap">
+<table class="compare">
+<thead><tr><th>What happened</th><th>Covered?</th><th>You need</th></tr></thead>
+<tbody>
+<tr><th>Lost or broken iPhone</th><td>Yes</td><td>iCloud account or backup file, plus phrase</td></tr>
+<tr><th>Forgotten pattern, phone in hand</th><td>The recovery phrase reopens the vault</td><td>Phrase</td></tr>
+<tr><th>Forgotten pattern and lost phrase</th><td>No</td><td>Nothing can reopen it</td></tr>
+<tr><th>Decoy pattern used</th><td>Yes, from an earlier backup</td><td>Backup plus phrase</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Test your backup once</h2>
+<ol>
+<li>Note how many files the vault holds.</li>
+<li>On a spare device, restore it with the recovery phrase.</li>
+<li>Open a few files, including a video.</li>
+<li>If you have no spare device, at least confirm the phrase is written correctly and the backup switch is on.</li>
 </ol>
 
 <h2>Limits to know</h2>

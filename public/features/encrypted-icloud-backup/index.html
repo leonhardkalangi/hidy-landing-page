@@ -16,9 +16,9 @@
 <meta property="og:url" content="https://hidyapp.com/features/encrypted-icloud-backup/">
 <meta property="og:image" content="https://hidyapp.com/assets/cards/features-encrypted-icloud-backup-og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Encrypted iCloud backup: a copy only your recovery phrase opens","description":"Hidy Vault backs up each vault to your own iCloud account, encrypted on your iPhone first. Only the vault's recovery phrase opens it. Free, plus backup files.","datePublished":"2026-10-22","dateModified":"2026-10-22","author":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/"},"publisher":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/","logo":{"@type":"ImageObject","url":"https://hidyapp.com/brand/hidy-icon.png"}},"mainEntityOfPage":"https://hidyapp.com/features/encrypted-icloud-backup/","image":"https://hidyapp.com/assets/cards/features-encrypted-icloud-backup-og.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hidy Vault","item":"https://hidyapp.com/"},{"@type":"ListItem","position":2,"name":"Features","item":"https://hidyapp.com/features/"},{"@type":"ListItem","position":3,"name":"Encrypted iCloud backup: a copy only your recovery phrase opens","item":"https://hidyapp.com/features/encrypted-icloud-backup/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can Apple read my Hidy backup?","acceptedAnswer":{"@type":"Answer","text":"The vault's contents are encrypted on your iPhone before they're uploaded to CloudKit. Apple runs the iCloud account and service, but the backup opens only with the vault's recovery phrase."}},{"@type":"Question","name":"Does the backup count against my iCloud storage?","acceptedAnswer":{"@type":"Answer","text":"Yes. It's stored in your own iCloud account, so it uses your iCloud storage like other app data."}},{"@type":"Question","name":"Is iCloud backup free in Hidy?","acceptedAnswer":{"@type":"Answer","text":"Yes. iCloud backup and backup files are included in the free plan. Keeping vaults in sync across devices is part of Pro."}},{"@type":"Question","name":"How do I restore on a new iPhone?","acceptedAnswer":{"@type":"Answer","text":"Install Hidy Vault, choose Restore from iCloud or Restore from a backup file on the lock screen, and enter the vault's recovery phrase."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Encrypted iCloud backup: a copy only your recovery phrase opens","description":"Hidy Vault backs up each vault to your own iCloud account, encrypted on your iPhone first. Only the vault's recovery phrase opens it. Free, plus backup files.","datePublished":"2026-10-22","dateModified":"2026-12-03","author":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/"},"publisher":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/","logo":{"@type":"ImageObject","url":"https://hidyapp.com/brand/hidy-icon.png"}},"mainEntityOfPage":"https://hidyapp.com/features/encrypted-icloud-backup/","image":"https://hidyapp.com/assets/cards/features-encrypted-icloud-backup-og.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hidy Vault","item":"https://hidyapp.com/"},{"@type":"ListItem","position":2,"name":"Features","item":"https://hidyapp.com/features/"},{"@type":"ListItem","position":3,"name":"Encrypted iCloud backup: a copy only your recovery phrase opens","item":"https://hidyapp.com/features/encrypted-icloud-backup/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can Apple read my Hidy backup?","acceptedAnswer":{"@type":"Answer","text":"The vault's contents are encrypted on your iPhone before they're uploaded to CloudKit. Apple runs the iCloud account and service, but the backup opens only with the vault's recovery phrase."}},{"@type":"Question","name":"Does the backup count against my iCloud storage?","acceptedAnswer":{"@type":"Answer","text":"Yes. It's stored in your own iCloud account, so it uses your iCloud storage like other app data."}},{"@type":"Question","name":"Is iCloud backup free in Hidy?","acceptedAnswer":{"@type":"Answer","text":"Yes. iCloud backup and backup files are included in the free plan. Keeping vaults in sync across devices is part of Pro."}},{"@type":"Question","name":"How do I restore on a new iPhone?","acceptedAnswer":{"@type":"Answer","text":"Install Hidy Vault, choose Restore from iCloud or Restore from a backup file on the lock screen, and enter the vault's recovery phrase."}}]}]}</script>
 <script src="/vault-theme.js"></script>
-<link rel="stylesheet" href="/vault.css?v=31f79c8e">
+<link rel="stylesheet" href="/vault.css?v=cbaee3df">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -42,7 +42,7 @@
 <article class="article">
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">Hidy Vault</a> <span>›</span> <a href="/features/">Features</a></nav>
 <h1>Encrypted iCloud backup: a copy only your recovery phrase opens</h1>
-<p class="meta">Updated 22 October 2026 · By Hidy</p>
+<p class="meta">Updated 3 December 2026 · By Hidy</p>
 <p class="lead">Turn on iCloud backup for a vault and Hidy keeps an encrypted copy in your own iCloud account, updated after every change. The copy is encrypted on your iPhone before upload, so it opens only with that vault's recovery phrase.</p>
 <div class="note quick">
 <strong>Quick answer</strong>
@@ -89,6 +89,27 @@
 <li>Repeat for each vault you want backed up. Each vault is separate.</li>
 </ol>
 
+<!--deep-->
+<h2>Which loss does a backup cover?</h2>
+<div class="table-wrap">
+<table class="compare">
+<thead><tr><th>What happened</th><th>Covered?</th><th>You need</th></tr></thead>
+<tbody>
+<tr><th>Lost or broken iPhone</th><td>Yes</td><td>iCloud account or backup file, plus phrase</td></tr>
+<tr><th>Forgotten pattern, phone in hand</th><td>The recovery phrase reopens the vault</td><td>Phrase</td></tr>
+<tr><th>Forgotten pattern and lost phrase</th><td>No</td><td>Nothing can reopen it</td></tr>
+<tr><th>Decoy pattern used</th><td>Yes, from an earlier backup</td><td>Backup plus phrase</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Test your backup once</h2>
+<ol>
+<li>Note how many files the vault holds.</li>
+<li>On a spare device, restore it with the recovery phrase.</li>
+<li>Open a few files, including a video.</li>
+<li>If you have no spare device, at least confirm the phrase is written correctly and the backup switch is on.</li>
+</ol>
+
 <h2>Limits to know</h2>
 <ul>
 <li><strong>Phrase plus backup opens the vault.</strong> Keep the phrase away from anyone who could get into your iCloud account.</li>
@@ -113,6 +134,17 @@
 <a class="guide" href="/features/device-sync/"><h3>Device sync: the same vault on your other devices</h3><p>Keep one vault up to date on your other devices through your own iCloud. Pro.</p><span>Read more →</span></a>
 <a class="guide" href="/guides/transfer-vault-new-iphone/"><h3>How to transfer a photo vault to a new iPhone</h3><p>Back up each vault, restore with its recovery phrase, and check before erasing the old phone.</p><span>Read more →</span></a>
 </div>
+<h2>Keep reading</h2>
+<ul class="keep-reading">
+<li><a href="/guides/forgot-vault-pattern/">Forgot your vault pattern? What you can still do</a></li>
+<li><a href="/guides/iphone-airdrop-privacy/">iPhone AirDrop privacy: who can send you files</a></li>
+<li><a href="/scenarios/medical-photos-records-iphone/">Medical photos and health records on your iPhone</a></li>
+<li><a href="/features/hidden-vaults/">Hidden vaults: a separate space for every pattern</a></li>
+<li><a href="/guides/delete-photos-iphone-keep-icloud/">Delete photos from iPhone but keep them in iCloud</a></li>
+<li><a href="/guides/set-up-second-iphone-without-photos/">How to set up a second iPhone without photos</a></li>
+<li><a href="/guides/end-to-end-encryption-photos/">End-to-end encryption for photos on iPhone</a></li>
+<li><a href="/guides/does-deleting-vault-app-delete-photos/">Does deleting a vault app delete your photos?</a></li>
+</ul>
 <h2>Sources</h2>
 <ul class="sources">
 <li><a href="https://support.apple.com/en-us/102651">Apple: iCloud data security overview</a></li>

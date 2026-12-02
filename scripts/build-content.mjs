@@ -179,6 +179,27 @@ function cardImage(p, kind) {
   return fs.existsSync(path.join(PUB, rel)) ? rel : null;
 }
 
+const STOP = new Set("the a an and or of to in on your you if with for from is are can how what why not it this that my when where do does iphone hidy vault vaults photo photos private keep keeps keeping one new app apps own someone free file files more them their than about without which every into".split(" "));
+const words = (p) => new Set(`${p.slug} ${strip(p.h1)} ${p.card}`.toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 2 && !STOP.has(w)).map((w) => w.replace(/s$/, "")));
+
+// Internal links: the closest pages by shared words, beyond the hand-picked "related" cards.
+function keepReading(p, pages) {
+  const mine = words(p);
+  const skip = new Set([p.url, ...(p.related || [])]);
+  // Rare shared words count for more than common ones.
+  const freq = new Map();
+  for (const x of pages) for (const w of words(x)) freq.set(w, (freq.get(w) || 0) + 1);
+  const score = (x) => [...words(x)].filter((w) => mine.has(w)).reduce((n, w) => n + 1 / freq.get(w), 0);
+  const picks = pages
+    .filter((x) => !skip.has(x.url) && x.section !== "tools")
+    .map((x) => [score(x), x])
+    .filter(([n]) => n > 0)
+    .sort((a, b) => b[0] - a[0] || a[1].url.localeCompare(b[1].url))
+    .slice(0, 8)
+    .map(([, x]) => `<li><a href="${x.url}">${esc(strip(x.h1))}</a></li>`);
+  return `<h2>Keep reading</h2>\n<ul class="keep-reading">\n${picks.join("\n")}\n</ul>`;
+}
+
 function renderPage(p, pages) {
   const sec = SECTIONS[p.section];
   const byUrl = Object.fromEntries(pages.map((x) => [x.url, x]));
@@ -274,6 +295,7 @@ ${body}
 ${faq}
 ${pinBlock}
 ${related ? `<h2>Related pages</h2>\n<div class="guide-grid related">\n${related}\n</div>` : ""}
+${p.section === "tools" ? "" : keepReading(p, pages)}
 ${sources}
 <aside class="app-banner">
 <img src="/brand/hidy-icon.webp" width="56" height="56" alt="">

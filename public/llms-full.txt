@@ -7,7 +7,7 @@
 # Disguised app icons: Calculator, Notes, Weather or Tasks
 URL: https://hidyapp.com/features/app-icons/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 With Pro, you can swap Hidy's icon for one that looks like an everyday app: Calculator, Notes, Weather or Tasks. It makes the vault less obvious on your Home Screen. The name under the icon stays "Hidy Vault".
 
@@ -46,6 +46,24 @@ To keep the icon off the Home Screen entirely, iOS 18 and later can hide and loc
 
 Many vault apps open as a working calculator and unlock when you type a code. That disguise can be convincing, but the protection behind it varies a lot from app to app. Hidy puts the effort into the encryption instead, and keeps the disguise honest. See Hidy vs calculator vault apps.
 
+## Disguised icon compared with hiding the app
+
+MethodIcon visible?Name shownNeeds
+
+Disguised iconYes, as Calculator, Notes, Weather or TasksHidy VaultPro
+A folder on the Home ScreenOnly inside the folderHidy VaultiOS
+Hide and Require Face IDNot on the Home ScreenNot on the Home ScreeniOS 18 or later
+
+## Change the icon
+
+- Open a vault and go to Settings.
+
+- Choose App icon.
+
+- Pick one of the four icons, or the default.
+
+- Check the Home Screen.
+
 FAQ:
 Q: Does the name under the icon change too?
 A: No. iOS lets an app change its icon but not its Home Screen name, so it stays "Hidy Vault". You can put it in a folder or hide it with iOS's own app hiding.
@@ -59,7 +77,7 @@ A: Yes, choose the default Hidy Vault icon in the same setting.
 # Decoy vault: what to draw if someone makes you unlock
 URL: https://hidyapp.com/features/decoy-vault/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 Mark one vault as the decoy. If someone forces you to unlock Hidy, draw the decoy's pattern. Every other vault on that iPhone is permanently deleted, and the decoy opens as if nothing happened.
 
@@ -92,6 +110,26 @@ Afterwards, the other vaults aren't hidden. They are gone from the device. There
 
 - Doesn't fit: legal situations where destroying data is a problem. Deleting data during an official search can have consequences. This is a safety tool, not legal advice.
 
+## What is deleted and what is not
+
+DataAfter the decoy pattern is drawn
+
+Other vaults on this iPhonePermanently deleted
+The decoy vaultOpens normally
+Encrypted iCloud backupsNot touched
+Backup files you exportedNot touched
+Copies on synced or shared devicesNot touched
+
+## A checklist before turning it on
+
+- Every vault you care about has a recovery phrase on paper.
+
+- Each of those has a recent backup.
+
+- The decoy contains believable, harmless files.
+
+- Its pattern cannot be confused with any other.
+
 ## Limits
 
 - No undo on the device. Only backups you made earlier can bring a vault back.
@@ -115,7 +153,7 @@ A: No, it's part of Pro, together with sync, sharing and disguised icons.
 # Device sync: the same vault on your other devices
 URL: https://hidyapp.com/features/device-sync/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 With Pro, a vault can stay in sync across your devices. Changes travel through your own iCloud account, encrypted on the device before upload, and each device keeps its own encrypted copy.
 
@@ -146,6 +184,24 @@ A backup is for getting a vault back. Sync is for using it in more than one plac
 
 - Choose a pattern for the vault on that device.
 
+## Backup, sync or sharing
+
+FeatureForPlanNeeds
+
+iCloud backupGetting a vault backFreeRecovery phrase
+SyncUsing one vault on your own devicesProiCloud backup and recovery phrase
+SharingGiving another person accessProRecovery phrase and a 12-word invite
+
+## If something looks missing
+
+- Check both devices are online and signed in to the same iCloud account.
+
+- Open the vault on the device that made the change and give it a moment.
+
+- Open it on the other device and wait for the next sync.
+
+- Confirm you opened the same vault: a different pattern opens a different space.
+
 ## Limits to know
 
 - Not instant. Sync depends on iCloud and the network. Give it a moment before assuming something is missing.
@@ -169,7 +225,7 @@ A: Other devices that were syncing keep their own copy of the vault.
 # Documents, notes and folders, all encrypted
 URL: https://hidyapp.com/features/documents-and-notes/
 Section: Features
-Updated: 2026-10-27
+Updated: 2026-12-03
 
 A vault isn't only for photos. Hidy Vault stores documents from Files, private notes and folders, all encrypted on your iPhone the same way as photos. Documents and notes are included in the free plan.
 
@@ -206,6 +262,24 @@ Sharing a document sends a readable copy to the app or person you choose. That c
 
 If you only need to stop edits to a PDF, locking a PDF in Files is the built-in option.
 
+## Hidy, Notes lock or Files
+
+Hidy vaultLocked Apple NoteFiles app
+
+Holds any file typeYes, any file you can select in FilesNo, notes and attachmentsYes
+Opens withThe vault’s patternPasscode or notes passwordDevice unlock, or app lock
+File names encrypted by the appYesNot applicableNot applicable
+
+## Move paper into the vault
+
+- Open the vault you use for documents.
+
+- Add, then take a photo with Hidy’s camera, or import from Files.
+
+- Put it in a folder.
+
+- Add a note with what it is and when it expires.
+
 ## Limits
 
 - Importing copies a file. The original stays in Files until you delete it.
@@ -227,7 +301,7 @@ A: They protect different things. Apple Notes locks individual notes with your p
 # Encrypted iCloud backup: a copy only your recovery phrase opens
 URL: https://hidyapp.com/features/encrypted-icloud-backup/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 Turn on iCloud backup for a vault and Hidy keeps an encrypted copy in your own iCloud account, updated after every change. The copy is encrypted on your iPhone before upload, so it opens only with that vault's recovery phrase.
 
@@ -269,6 +343,25 @@ PlanFreeFree
 
 - Repeat for each vault you want backed up. Each vault is separate.
 
+## Which loss does a backup cover?
+
+What happenedCovered?You need
+
+Lost or broken iPhoneYesiCloud account or backup file, plus phrase
+Forgotten pattern, phone in handThe recovery phrase reopens the vaultPhrase
+Forgotten pattern and lost phraseNoNothing can reopen it
+Decoy pattern usedYes, from an earlier backupBackup plus phrase
+
+## Test your backup once
+
+- Note how many files the vault holds.
+
+- On a spare device, restore it with the recovery phrase.
+
+- Open a few files, including a video.
+
+- If you have no spare device, at least confirm the phrase is written correctly and the backup switch is on.
+
 ## Limits to know
 
 - Phrase plus backup opens the vault. Keep the phrase away from anyone who could get into your iCloud account.
@@ -294,7 +387,7 @@ A: Install Hidy Vault, choose Restore from iCloud or Restore from a backup file 
 # Hidden vaults: a separate space for every pattern
 URL: https://hidyapp.com/features/hidden-vaults/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 Every valid pattern in Hidy Vault opens its own encrypted vault. There's no list of vaults on the lock screen and no wrong-pattern error, so the app itself doesn't reveal how many vaults you have.
 
@@ -326,6 +419,25 @@ Hidy derives a vault's key from its pattern (see pattern encryption). A differen
 - Personal vault: the photos you'd least want anyone to see, with a pattern you don't use anywhere else.
 
 That's exactly the free plan's 3 vaults. Pro removes the limit if you need more.
+
+## How vaults compare with albums
+
+Separate Hidy vaultsAlbums in Photos
+
+Opened byA different pattern eachOpening Photos
+Listed on the lock screenNoAlbums are listed in the app
+Encrypted separatelyYes, each with its own keyNo
+Own backup and sharing settingsYesShared Albums are separate
+
+## Naming your own system
+
+- Decide what each vault is for before drawing patterns.
+
+- Make the patterns clearly different.
+
+- Create each vault’s recovery phrase and label the paper.
+
+- Open each one again the next day to make sure you remember it.
 
 ## Limits to know
 
@@ -360,7 +472,7 @@ A: No. An unknown pattern opens an empty vault that is only saved once you add t
 # Location removal: photos stored without where they were taken
 URL: https://hidyapp.com/features/location-removal/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 By default, Hidy imports photos and videos in Optimized quality. That saves space and removes location data from them. If you need files exactly as they were, switch the import setting to Original.
 
@@ -393,6 +505,25 @@ One honest limit: if a file can't be optimized, Hidy stores the original rather 
 
 Hidy's setting protects what's in the vault. For a photo you're about to post or send, use the free photo metadata remover. It runs in your browser and doesn't upload the file. Or follow how to remove location from iPhone photos using iOS's own options.
 
+## Optimized or Original
+
+Optimized (default)Original
+
+File sizeSmallerUnchanged
+Location dataRemovedKept
+FormatHEIC or JPEG, up to 3,024 pixels on the long side for photosAs imported
+Best forEveryday private storageEvidence and editing
+
+## Check a photo before importing
+
+- Open it in Photos and swipe up to see its information.
+
+- If a map appears, it carries a location.
+
+- Choose the import quality you want in Hidy’s settings.
+
+- For a photo you will send elsewhere, use the free metadata remover first.
+
 FAQ:
 Q: Does Optimized change how photos look?
 A: It saves space, so files are re-encoded and can be smaller than the originals. Choose Original if you need the exact files, for example for professional editing or evidence.
@@ -406,7 +537,7 @@ A: Use our free photo metadata remover, which runs in your browser, or turn off 
 # Pattern encryption: your pattern is the key, not a password screen
 URL: https://hidyapp.com/features/pattern-encryption/
 Section: Features
-Updated: 2026-10-25
+Updated: 2026-12-03
 
 In Hidy Vault, the pattern you draw is part of the key that decrypts your vault. It isn't a lock screen in front of readable files. Without the pattern (or the vault's recovery phrase), the files stay encrypted.
 
@@ -461,6 +592,24 @@ For how this compares with the iPhone passcode and Face ID, read pattern lock vs
 
 - In Settings, create the recovery phrase and write the 12 words down.
 
+## What each secret does
+
+SecretOpens the vault on this iPhoneOpens a backup elsewhereIf you lose it
+
+PatternYesNoUse the recovery phrase and choose a new one
+Recovery phrase (12 words)Yes, and lets you set a new patternYesCreate a new one while the vault is open
+iPhone passcodeNoNoDoes not affect the vault key
+
+## Choosing a pattern
+
+- Use more than the six-dot minimum.
+
+- Change direction several times.
+
+- Avoid letters, your initials and simple lines.
+
+- Practise it a few times, then lock and reopen.
+
 FAQ:
 Q: Is a pattern less secure than a PIN?
 A: It depends on length. A 4-digit PIN has 10,000 combinations. Hidy requires at least 6 different dots on a 25-dot grid, which allows far more paths. Longer patterns that change direction are harder to guess or watch over your shoulder.
@@ -476,7 +625,7 @@ A: Yes. Open the vault, then change its pattern in Settings. If you forgot it, u
 # Auto-lock and privacy screen: nothing left open behind you
 URL: https://hidyapp.com/features/privacy-screen/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 Hidy locks the vault the moment the app goes to the background. While it's inactive, a privacy screen covers its content, including the app switcher preview and any photo or document viewer that was open.
 
@@ -515,6 +664,23 @@ Most privacy slips happen in seconds: you switch to Messages, hand the phone ove
 
 - Keep the most private files behind a pattern you never draw in front of anyone.
 
+## What is covered, and when
+
+MomentWhat is shown
+
+You switch appsVault locks; app switcher shows a cover
+You lock the iPhoneVault session ends
+A photo or document viewer was openIt is covered while Hidy is inactive
+Vault open and in your handYour files are visible
+
+## Try it
+
+- Open a vault and open a photo.
+
+- Swipe up to the app switcher and look at the preview.
+
+- Return to Hidy: it asks for the pattern again.
+
 FAQ:
 Q: Can I set a delay before Hidy locks?
 A: Hidy locks as soon as it goes to the background, so a vault is never left open when you switch apps or lock the phone.
@@ -528,7 +694,7 @@ A: Temporary decrypted copies used for viewing are cleared when the vault locks.
 # Recovery phrase: 12 words that get you back in
 URL: https://hidyapp.com/features/recovery-phrase/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 Hidy has no account and can't reset a pattern. Each vault's 12-word recovery phrase is the way back: it reopens the vault if you forget the pattern, and it opens that vault's encrypted backups on any iPhone.
 
@@ -579,6 +745,26 @@ Moving to a new iPhone? The phrase is what restores a backup there. See back up 
 
 - Rotate if exposed. Create a new phrase, make a fresh backup, and delete backups made with the old phrase.
 
+## Phrase, pattern and backup together
+
+You haveCan you open the vault?
+
+The pattern, on the same iPhoneYes
+The phrase, on the same iPhoneYes, and choose a new pattern
+The phrase and a backup, on a new iPhoneYes
+Only a backup, no phraseNo
+Neither pattern nor phraseNo
+
+## Store it so you can find it
+
+- Write the words in order and number them.
+
+- Label which vault it belongs to without describing the contents.
+
+- Keep it away from the phone.
+
+- Consider a second copy in another trusted place.
+
 FAQ:
 Q: Does one phrase work for all my vaults?
 A: No. Each vault has its own phrase. Create one inside every vault you want to be able to recover.
@@ -594,7 +780,7 @@ A: On paper or another offline place you control, not in a screenshot or note on
 # Secure camera: photos that never touch your camera roll
 URL: https://hidyapp.com/features/secure-camera/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 Photos and videos you take with Hidy's own camera go straight into the open vault, encrypted. They never reach your Photos library, so there's no original to delete and nothing for iCloud Photos to sync.
 
@@ -625,6 +811,25 @@ Hidy's camera skips all of that. The photo exists only inside the vault.
 
 - Personal photos you'd never want in a Memories slideshow.
 
+## Hidy’s camera compared with importing
+
+Hidy’s cameraCamera app, then import
+
+Saved to Photos libraryNoYes, until you delete it
+Copy in Recently DeletedNoYes, up to 30 days
+Can sync with iCloud PhotosNoYes, before you remove it
+Counts toward the free limitYesYes, after import
+
+## Good habits
+
+- Open the right vault before shooting.
+
+- Check the photo is readable before you put the paper away.
+
+- Sort it into a folder.
+
+- Make sure that vault has a backup.
+
 ## Limits
 
 - Camera access is required. iOS asks for permission the first time.
@@ -646,7 +851,7 @@ A: You can share a readable copy from the vault, for example to save it. That co
 # Secure sharing: one vault, shared with one person at a time
 URL: https://hidyapp.com/features/secure-sharing/
 Section: Features
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 Share a single vault, not your whole photo library. You create a 12-word invite, tell it to the other person privately, and they join from Hidy's lock screen. Files stay end-to-end encrypted: iCloud and Hidy can't read them.
 
@@ -684,6 +889,24 @@ Sending photos through Messages or a shared album puts readable copies in more p
 - Tell the person the 12 words. Make a new invite for each person.
 
 The step-by-step version is in share a vault with Hidy Vault Pro.
+
+## Ways to give someone a photo
+
+WayThey getCan you stop future access?
+
+Message or AirDropA readable copyNo
+Shared albumCopies in the shared albumRemove them; saved copies stay
+Shared Hidy vault (Pro)Access to one vault, encryptedYes for future sync; local copies stay
+
+## Before you invite
+
+- Make a vault that contains only what they should see.
+
+- Create its recovery phrase.
+
+- Create the invite and pass the 12 words privately; they expire after 48 hours.
+
+- Check they can open it, then review who has access from time to time.
 
 FAQ:
 Q: Do we need the same iCloud account?
@@ -1037,7 +1260,7 @@ A: Its listing describes the app for iPhone and iPad. Hidy Vault is built for iP
 # Phone searches at the border: protecting private photos
 URL: https://hidyapp.com/scenarios/border-phone-search-photos/
 Section: Scenarios
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 In some countries, border officers can ask to inspect your phone. Rules differ widely, and refusing can have consequences. The calm approach is to travel with less on the phone, and to keep what you must carry encrypted and backed up.
 
@@ -1060,6 +1283,25 @@ An unlocked iPhone shows everything its apps show: Photos, Messages, Files, note
 
 - Restore after arrival from iCloud or a backup file, using the recovery phrase.
 
+## What stays on the phone, and what can travel later
+
+ItemOn the tripWhy
+
+Camera rollOnly what you are fine showingAn unlocked phone shows it straight away
+A vault you can restore laterRemove it after backing upWhat is not on the phone cannot be opened on it
+A vault you need on the roadKeep it, behind its own patternIt stays closed unless the pattern is drawn
+Recovery phrasesLeave at home or with someone you trustPhrase plus backup opens a vault
+
+## The week before you leave
+
+- Export a backup file or turn on iCloud backup for each vault.
+
+- Test one restore before you rely on it, ideally on another device.
+
+- Delete from the phone what you do not need, including originals in Photos and Recently Deleted.
+
+- Check that you can reach your iCloud account from abroad, including two-factor codes.
+
 ## Limits
 
 - Encryption doesn't prevent being asked to unlock.
@@ -1077,13 +1319,15 @@ Q: Can I restore my vaults after the trip?
 A: Yes, if you made an encrypted backup before leaving. Restore it with the vault's recovery phrase.
 Q: Does encryption stop an inspection?
 A: No. Encryption protects files from being read without the key. It doesn't decide whether you're asked to unlock.
+Q: What if I can’t reach iCloud while travelling?
+A: A backup file saved somewhere you can reach is the other route. Either one still needs that vault’s recovery phrase.
 
 ---
 
 # Private photos on a work phone, or a work colleague who saw them
 URL: https://hidyapp.com/scenarios/coworker-saw-photos-work-phone/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 Phones that mix work and personal life leak in two directions: colleagues see your screen, and your employer may manage the device. Here is what to keep apart.
 
@@ -1106,6 +1350,24 @@ Colleagues see what is on screen: a notification, a photo you swipe to, a Photos
 
 - Back up before you hand the phone back, with an encrypted backup and the recovery phrase.
 
+## Who can see what on a work iPhone
+
+WhoWhat they can seeWhat a vault changes
+
+A colleague next to youWhatever is on screen, notifications, widgetsFiles in a vault stay out of Photos and its widgets
+An employer with device managementCan list apps and enforce settings, per your policyFile contents stay encrypted; the installed app is not hidden
+Anyone in a screen shareEverything you open while sharingNothing, if you open the vault during the share
+
+## Before your next meeting
+
+- Remove personal photos from the camera roll, or move them to a vault.
+
+- Turn off notification previews for personal apps.
+
+- Lock Hidy before you share your screen or hand the phone over.
+
+- Check Photos widgets on the Home and Lock Screen.
+
 ## Limits
 
 Encryption protects file contents. It does not hide that an app is installed from a management profile, and it does not override a company's rights over its own device.
@@ -1117,13 +1379,15 @@ Q: Is it safe to put personal photos on a work phone?
 A: It's usually better not to. Policies vary, and you may lose the phone's data when you leave the company.
 Q: What if I screen share in a meeting?
 A: Open only the app you need. Hidy can cover its content when the app is inactive.
+Q: Should I store personal files on a work phone at all?
+A: A personal device is the safer choice. If you must, read the device policy first and keep a backup you control.
 
 ---
 
 # They scrolled too far in my camera roll
 URL: https://hidyapp.com/scenarios/date-scrolled-camera-roll/
 Section: Scenarios
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 You meant to show one photo. They kept swiping. It happens on dates, at family dinners and at work, and it's rarely malicious. The fix isn't to stop showing photos. It's to make your camera roll a place where swiping past one photo shows nothing you'd regret.
 
@@ -1160,6 +1424,24 @@ Everything you take lands in the same place, and handing over the phone hands ov
 
 - A recovery phrase for that vault, written on paper.
 
+## Hidden album, a vault, or just sending it
+
+OptionStops an extra swipe?Opens with
+
+Hidden albumYes, hidden photos leave the LibraryFace ID, Touch ID or the iPhone passcode
+A vault with only that photoYes, swiping stays inside that vaultThe vault’s own pattern
+Sending the photoYes, your phone never leaves your handNot applicable; they get a copy
+
+## Set up a photo you can show safely
+
+- Draw a new pattern in Hidy that you will use only for photos you show people.
+
+- Import the two or three photos you usually show.
+
+- Open one, hand the phone over, and take it back.
+
+- Switch apps or lock the phone: Hidy locks when it goes to the background.
+
 FAQ:
 Q: Is hiding a photo enough?
 A: For a casual swipe, yes: hidden photos don't appear in the Library, other albums or the Photos widget. It doesn't help if the person also knows your passcode, because the Hidden album opens with it.
@@ -1167,13 +1449,15 @@ Q: How do I show one photo without risk?
 A: Share it (AirDrop or Messages) instead of handing over the phone, or open it in a vault that contains nothing else.
 Q: Will they see that I have a vault app?
 A: They may see the app on your Home Screen. With Pro, Hidy can use a Calculator, Notes, Weather or Tasks icon, and iOS 18 can hide downloaded apps in a locked folder.
+Q: Does this work for videos?
+A: Yes, a vault holds videos too. The free plan allows 10 videos and 100 photos per vault.
 
 ---
 
 # My ex still has access to a shared album
 URL: https://hidyapp.com/scenarios/ex-still-has-shared-album-access/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 Sharing doesn't end when a relationship does. Shared albums, iCloud Shared Photo Library and family groups can keep delivering photos until you remove the access.
 
@@ -1198,6 +1482,27 @@ Quick answer:
 
 - Move private photos into a vault so future ones never enter shared spaces.
 
+## What each kind of sharing can reach
+
+Sharing routeWhat they may still getWhere to check
+
+Shared AlbumPhotos already in it and new ones addedPhotos, in the album’s People list
+Shared Photo LibraryPhotos moved or sent into the shared librarySettings, then Photos
+Shared or known Apple AccountYour synced library and moreYour Apple Account device list and password
+A shared Hidy vault (Pro)That one vault until you remove themThe vault’s sharing settings
+
+## Do it in this order
+
+- Think about safety first: changes can be noticed.
+
+- Secure the Apple Account: change the password and remove unknown devices.
+
+- Remove the person from shared albums and the shared library.
+
+- Review any shared vault and remove access you no longer want.
+
+- Move what is private into a vault they have never had a pattern or invite for.
+
 ## Limits
 Nothing can recall a photo someone has already saved. If you are worried about your safety, contact a trusted person or local support services.
 
@@ -1208,13 +1513,15 @@ Q: Can Hidy files end up in a shared album?
 A: Only if you export a file from the vault and add it. Vault files are not shared unless you share them.
 Q: What does Hidy's sharing do differently?
 A: Pro lets you invite someone to a vault and revoke future access. Copies a recipient already exported or downloaded remain theirs.
+Q: What if I shared a Hidy vault with them?
+A: Removing them stops future syncing once the cloud service processes it. It cannot erase copies already on their device or files they exported.
 
 ---
 
 # If someone forces you to unlock your phone
 URL: https://hidyapp.com/scenarios/forced-to-unlock-phone/
 Section: Scenarios
-Updated: 2026-11-04
+Updated: 2026-12-03
 
 If someone demands to see your phone, your safety comes before your photos. The time to protect private files is before that moment: keep them out of the open phone, and if it fits your situation, set up a decoy vault you can open instead.
 
@@ -1259,6 +1566,23 @@ If the phone is already gone, see lost or stolen iPhone private photos for the s
 
 - Safety plan if this is a relationship or family situation (Apple's Personal Safety User Guide).
 
+## Decoy vault or separate vaults?
+
+ApproachWhat happens under pressureTrade-off
+
+Separate vaults onlyYou open one vault; the others are not listedNothing is deleted, but you may be pressed for more patterns
+Decoy vault (Pro)Its pattern deletes every other vault on this iPhone, then opensNo undo on the device; only earlier backups bring them back
+
+## Rehearse without risk
+
+- Decide in advance which vault you would open and what is in it.
+
+- Keep its pattern clearly different from your others.
+
+- Make backups of the other vaults and confirm you have their recovery phrases.
+
+- Turn the decoy on only after the backups exist.
+
 FAQ:
 Q: Is using a decoy vault legal?
 A: It depends on where you are and who is asking. Deleting data during an official search can have legal consequences. This page isn't legal advice.
@@ -1272,7 +1596,7 @@ A: Ordinary, believable files: pets, food, screenshots of nothing important. An 
 # A houseguest or flatmate went through my phone
 URL: https://hidyapp.com/scenarios/houseguest-went-through-my-phone/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 Most of the time it's curiosity, sometimes it isn't. Either way the fix is the same: make sure the unlocked phone doesn't show everything.
 
@@ -1295,6 +1619,25 @@ Photos, Messages, Notes and Files open straight away. Apps with their own lock, 
 
 - Consider an alternate app icon (Pro) if you'd rather not have it noticed.
 
+## What was probably reachable
+
+On an unlocked iPhoneReachable?What to change
+
+Photos, including RecentsYesMove private ones out of the library
+Hidden albumOnly with Face ID, Touch ID or passcodeChange the passcode if they saw it
+Messages, Mail, FilesUsually yesShorter Auto-Lock, Require Face ID for key apps
+A locked Hidy vaultNo, it needs that vault’s patternLock before putting the phone down
+
+## Tonight, ten minutes
+
+- Set Auto-Lock to 30 seconds.
+
+- Change your passcode if there is any doubt.
+
+- Move private photos and documents into a vault and clear Recently Deleted.
+
+- Check Lock Screen notification previews.
+
 ## Limits
 
 - A vault protects its own contents, not the rest of the phone.
@@ -1307,13 +1650,15 @@ Q: What does the guest see if they open Hidy?
 A: The pattern screen. Without the right pattern they cannot see which vaults exist.
 Q: Should I hide the Hidy icon?
 A: Optionally. Pro includes alternate app icons, which make the app look like something else on your Home Screen.
+Q: Can I tell what they looked at?
+A: iPhone does not give you a log of which photos someone viewed. Focus on what they could reach, and close that.
 
 ---
 
 # Keeping passport and ID scans on your iPhone
 URL: https://hidyapp.com/scenarios/id-documents-on-iphone/
 Section: Scenarios
-Updated: 2026-10-27
+Updated: 2026-12-03
 
 Photos of your passport, ID card and insurance card are useful to have on hand, and valuable to anyone who wants to impersonate you. On most phones they sit in the camera roll or in Files, open to anyone with the passcode and synced to every device.
 
@@ -1358,6 +1703,25 @@ A Files lock is documented to stop edits and deletion, not reading, so see passw
 
 - Documents vault backed up, recovery phrase on paper.
 
+## Where an ID scan can live
+
+PlaceOpens withGood for IDs?
+
+Photos libraryAnyone using the unlocked phoneNo
+Hidden albumFace ID, Touch ID or passcodeBetter, but same passcode
+Files appAnyone using the unlocked phone, unless the app is lockedNo
+Hidy vaultThe vault’s patternYes, with a backup and recovery phrase
+
+## When someone asks you to send an ID
+
+- Open the document in your vault.
+
+- Share only that file, only to the person who needs it.
+
+- Remember the shared copy is readable and outside the vault.
+
+- Delete the message or attachment on your side when it is no longer needed.
+
 FAQ:
 Q: Can I search my photos for ID documents?
 A: Yes. The Photos search understands text and objects in photos, so searching for words like passport or ID card usually finds scans.
@@ -1365,6 +1729,8 @@ Q: Are documents limited in Hidy's free plan?
 A: No. The free plan limits photos and videos per vault; documents and notes are included.
 Q: What about Apple Wallet IDs?
 A: Where available, an ID in Apple Wallet is a separate system managed by Apple. This page is about photos and scans of documents.
+Q: Do documents count against the free plan?
+A: No. The free limits apply to photos and videos; documents and notes are included.
 
 ---
 
@@ -1584,7 +1950,7 @@ A: Hidy encrypts vault contents with AES-256-GCM, and the key comes from your pa
 # Medical photos and health records on your iPhone
 URL: https://hidyapp.com/scenarios/medical-photos-records-iphone/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 A photo of a rash, a lab result, a prescription: you want it on hand for an appointment, not scrolling past in Recents or inside a shared album.
 
@@ -1607,6 +1973,25 @@ Health information is personal and sometimes sensitive within a family, workplac
 
 - Back up with the recovery phrase, since losing the phone shouldn't mean losing the records.
 
+## Organising medical files
+
+FileSuggested placeTip
+
+Symptom photosA folder per conditionAdd a note with the date
+Lab results and letters (PDF)A folder per clinic or yearImport from Files, then delete the loose copy
+Insurance cardA documents folderTake it with Hidy’s camera
+Questions for the doctorA note in the same folderNotes are plain text and encrypted
+
+## Before an appointment
+
+- Open the vault while you are alone.
+
+- Pick the files you want to show.
+
+- Show them from the vault, or share only those.
+
+- Switch away from the app afterwards so it locks.
+
 ## Limits
 A vault doesn't replace your clinic's patient portal, and health apps or records stored elsewhere keep their own rules.
 
@@ -1623,7 +2008,7 @@ A: Hidy locks when it goes to the background, so someone borrowing your phone se
 # My partner knows my iPhone passcode
 URL: https://hidyapp.com/scenarios/partner-knows-iphone-passcode/
 Section: Scenarios
-Updated: 2026-11-05
+Updated: 2026-12-03
 
 Sharing a passcode is normal in many relationships and families. It also means the Hidden album, locked apps and passcode-locked notes are all open to that person. Privacy here isn't about secrets; it's about having one space that the shared key doesn't open.
 
@@ -1672,6 +2057,26 @@ If you're worried about being monitored or controlled, Apple's Personal Safety U
 
 If you were looking for a way to share photos with a password, see password album sharing and what iOS actually offers.
 
+## What falls back to the passcode
+
+LockOpens with the iPhone passcode?
+
+Hidden album and Recently DeletedYes
+Apps locked with Require Face IDYes, as fallback
+Notes locked with the device passcodeYes
+Notes with a separate notes passwordNo
+Hidy vaultNo, it needs the vault’s pattern
+
+## Keep it consistent
+
+- Pick a pattern that has nothing to do with your passcode.
+
+- Draw it only when you are alone.
+
+- Keep the recovery phrase on paper, away from the phone.
+
+- After changing anything, check that nothing private stayed behind in Photos or Recently Deleted.
+
 FAQ:
 Q: Should I just change my passcode?
 A: That's your call, and it may start a conversation. A vault gives you one private space without changing the shared passcode.
@@ -1685,7 +2090,7 @@ A: A decoy vault (Pro) opens normally and permanently deletes your other vaults 
 # Sending your iPhone for repair with private photos on it
 URL: https://hidyapp.com/scenarios/phone-repair-private-photos/
 Section: Scenarios
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 Apple asks you to back up before a service appointment, and says your device might come back erased. For private photos, that's two risks: someone seeing them during the repair, and losing them if the phone is wiped.
 
@@ -1714,6 +2119,23 @@ Quick answer:
 
 - Don't delete old backups until every vault is back and checked.
 
+## Before and after the repair
+
+ItemBeforeAfter
+
+iPhone backupMake one and confirm it finishedRestore if the phone was erased
+Hidy vaultsiCloud backup on, or export a backup fileRestore each with its recovery phrase
+Recovery phrasesCheck you have every oneKeep them; you will need them again
+Private photos in the libraryMove into a vault, clear Recently DeletedNothing to do
+
+## If you can’t back up first
+
+- A broken screen or dead battery can stop you. Check whether iCloud backup was already on for your vaults.
+
+- Do not erase the phone unless Apple or the repairer requires it and you accept the loss.
+
+- Ask what the technician needs to access and why.
+
 FAQ:
 Q: Will my Hidy vaults survive an erase?
 A: Not on the device. They come back from a Hidy backup (iCloud or file) with each vault's recovery phrase.
@@ -1721,13 +2143,15 @@ Q: Should I rely on the iPhone's own backup for Hidy?
 A: Make a Hidy backup as well. It's the restore path Hidy is designed for, and it works on any iPhone with the phrase.
 Q: Do I have to turn off Find My?
 A: Apple's steps depend on the iOS version; newer versions offer a Ready for Repair option. Follow Apple's current page, linked below.
+Q: Can a technician open my vault?
+A: Not without that vault’s pattern or recovery phrase. An open vault is readable, so lock it before you hand the phone over.
 
 ---
 
 # Reference photos that don't belong in your camera roll
 URL: https://hidyapp.com/scenarios/private-reference-photos-iphone/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 You photograph a receipt, a serial number, a whiteboard or a prescription label because you need it later, not because you want it in Recents next to holiday photos. Here is how to keep them apart.
 
@@ -1749,6 +2173,25 @@ Everything you shoot lands in the same library. A photo of a receipt can surface
 - Empty Recently Deleted in Photos so the originals are really gone.
 
 - Sort into folders such as Receipts, Home or Work, and add a note when the photo needs context.
+
+## What to keep where
+
+Kind of photoCamera roll or vault?
+
+Holiday and family photos you show peopleCamera roll is fine
+Receipts, warranty slips, serial numbersVault folder for home or work
+Bank letters, ID pages, medical papersVault, with a recovery phrase
+A parking spot or shopping listCamera roll, delete after use
+
+## A weekly two-minute tidy
+
+- Search Photos for receipts and documents.
+
+- Import the ones worth keeping into a folder.
+
+- Let Hidy delete the originals and clear Recently Deleted.
+
+- Add a note where a photo needs context.
 
 ## Limits
 
@@ -1871,7 +2314,7 @@ A: Apple's documentation describes screenshot restrictions only for managed devi
 # Before you sell or trade in your iPhone
 URL: https://hidyapp.com/scenarios/selling-old-iphone/
 Section: Scenarios
-Updated: 2026-11-11
+Updated: 2026-12-03
 
 Apple's checklist ends with Erase All Content and Settings, which removes everything on the device. The risk for private photos is the other way round: forgetting to bring your vaults to the new phone before you erase the old one.
 
@@ -1908,6 +2351,25 @@ Quick answer:
 
 The full checklist includes how to wipe iPhone data before trade-in.
 
+## What moves and what is erased
+
+DataErase All Content and SettingsHow to keep it
+
+Hidy vaults on the deviceRemovedRestore on the new iPhone with the recovery phrase
+Encrypted Hidy backups in your iCloudNot removedNothing to do
+Backup files saved elsewhereNot removedKeep or delete them yourself
+Keychain device secretRemovedNot needed for restore; the phrase is
+
+## On the new iPhone
+
+- Install Hidy Vault.
+
+- Choose Restore from iCloud or Restore from a backup file on the lock screen.
+
+- Enter one vault’s recovery phrase and choose a pattern.
+
+- Repeat for every vault, then open each and spot-check files.
+
 FAQ:
 Q: Does erasing the iPhone delete my iCloud photos?
 A: No. Apple says erasing the device doesn't delete content from iCloud. Delete it there separately if you want it gone.
@@ -1915,13 +2377,15 @@ Q: Does erasing remove Hidy vaults?
 A: Yes, from that device. Encrypted Hidy backups in your iCloud or backup files you saved are separate.
 Q: What if I already sold the phone without erasing?
 A: Apple recommends changing your Apple Account password. Hidy vaults stay encrypted behind their patterns.
+Q: Can I use the same patterns on the new phone?
+A: Yes, you choose a pattern during restore. You may pick the one you used before.
 
 ---
 
 # A shared Apple Account or family iPad
 URL: https://hidyapp.com/scenarios/shared-apple-account-family-ipad/
 Section: Scenarios
-Updated: 2026-11-30
+Updated: 2026-12-03
 
 With iCloud Photos on, your library appears on every device signed in to your Apple Account. A family iPad, an old Mac or a parent's phone signed in to "your" account shows your photos to whoever uses it, including the Hidden album if they know that device's passcode.
 
@@ -1962,6 +2426,25 @@ Before you change sharing settings, work out whether the photos are shared or si
 
 - Private photos moved to a vault and deleted from iCloud Photos (and Recently Deleted).
 
+## Shared account versus Family Sharing
+
+SetupPhotos shared?Better for
+
+One Apple Account on several people’s devicesYes, if iCloud Photos is onNot recommended
+Own Apple Account each, with Family SharingNo, libraries stay separateSharing purchases and subscriptions
+Shared Photo LibraryOnly what is placed in itFamily photos you choose to share
+A Hidy vaultOnly where restored, synced or invitedFiles that should stay with you
+
+## Check it worked
+
+- Take a test photo on your iPhone.
+
+- Wait, then look on the shared iPad.
+
+- If it appears, the account or a shared library is still connected.
+
+- Delete the test photo everywhere.
+
 FAQ:
 Q: Do hidden photos appear on my other devices?
 A: Yes. Apple says photos you hide on one device are hidden on your other devices too when you use iCloud Photos. They're still part of the library there, behind that device's lock.
@@ -1975,7 +2458,7 @@ A: No. A vault exists only where you restore or sync it with its recovery phrase
 # How to show one photo without letting someone swipe
 URL: https://hidyapp.com/scenarios/show-one-photo-without-swiping/
 Section: Scenarios
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 iOS has no "show only this photo" mode in Photos. The safest options are to not hand over your library at all: share the photo, or open it from a place that contains nothing else.
 
@@ -2010,6 +2493,25 @@ Guided Access in Accessibility settings locks the iPhone to one app until you en
 
 - A shared album. It sends copies to everyone in it and keeps them in sync.
 
+## Which way to choose
+
+WayThey can swipe further?They keep a copy?
+
+Send with AirDrop or MessagesNo access to your phoneYes
+Open from a one-photo vaultOnly inside that vaultNo
+Guided Access in PhotosYes, through the libraryNo
+Just handing over PhotosYesNo
+
+## Prepare once, use often
+
+- Make a vault with a pattern used only for showing photos.
+
+- Add the few photos you show most.
+
+- Before handing over, check it is that vault that is open.
+
+- Take the phone back and leave the app so it locks.
+
 FAQ:
 Q: Is there a way to stop swiping in Photos?
 A: Not within the Photos app. Guided Access can keep someone inside one app, but they can still swipe between photos in that app.
@@ -2023,7 +2525,7 @@ A: They'll see an app with one photo in it. Hidy locks as soon as you leave it, 
 # Someone wants to borrow your phone
 URL: https://hidyapp.com/scenarios/someone-borrows-your-phone/
 Section: Scenarios
-Updated: 2026-11-26
+Updated: 2026-12-03
 
 Lending a phone for a call or a map takes seconds. What they can open in those seconds is up to you. A few settings now make the next handover a non-event.
 
@@ -2062,6 +2564,25 @@ If you hand over an unlocked iPhone, private Safari tabs are one of the first th
 
 - Notification previews set to "When Unlocked" in Settings > Notifications.
 
+## Which layer for which borrower
+
+SituationUseLimit
+
+A stranger making one callMake the call for them on speakerNothing leaves your hand
+A child playing a gameGuided AccessNot encryption
+A friend browsing somethingRequire Face ID on sensitive appsPasscode is the fallback
+Anyone, any timePrivate files in a vaultAn open vault is readable
+
+## Hand-over habit
+
+- Close what you were doing.
+
+- Lock Hidy by leaving the app.
+
+- Open the one app they need, then start Guided Access.
+
+- Check the screen when you get it back.
+
 FAQ:
 Q: Does Require Face ID stop someone using my phone?
 A: It stops them opening that specific app without Face ID or your passcode. Everything else stays open.
@@ -2075,7 +2596,7 @@ A: Hidy locks as soon as it goes to the background. As long as you've left the a
 # Someone screenshotted my private photo
 URL: https://hidyapp.com/scenarios/someone-screenshotted-my-private-photo/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 Once a photo is on another person's screen, they can screenshot it. No app on your phone can undo that. What you can do is decide in advance what leaves your phone.
 
@@ -2098,6 +2619,25 @@ A screenshot is made by the receiving device. Disappearing messages, view-once p
 
 - If a photo has location data, remove it first with the free metadata remover.
 
+## Reducing the risk before you send
+
+ChoiceReducesDoes not stop
+
+Showing in person instead of sendingA copy on their deviceThem photographing your screen
+Removing location dataRevealing where you wereAnyone seeing the image
+View-once or disappearing messagesCasual savingScreenshots or a second camera
+Keeping the original in a vaultExposure on your sideCopies you already sent
+
+## If it already happened
+
+- Do not delete the conversation if you may need it as evidence.
+
+- Write down dates, who had the photo and where it appeared.
+
+- Report it on the platform where it was shared.
+
+- If you are threatened or blackmailed, contact local police or a support service.
+
 ## Limits
 Once a photo is shared, it's outside Hidy's reach. This page isn't legal advice.
 
@@ -2114,7 +2654,7 @@ A: Ask them to delete it, report it on the platform, and consider talking to som
 # Strangers keep sending me AirDrops
 URL: https://hidyapp.com/scenarios/stop-stranger-airdrops-iphone/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 Unsolicited AirDrop requests are a known nuisance in crowded places. One setting closes it, and a second habit makes sure private files are never at risk.
 
@@ -2135,6 +2675,24 @@ Quick answer:
 
 A preview shows an image on your screen, so keep private photos in a vault where they aren't part of your Photos library while you're out.
 
+## AirDrop settings compared
+
+SettingWho can send to youUse it when
+
+Receiving OffNo oneYou never use AirDrop
+Contacts OnlyPeople in your contactsEveryday default
+Everyone for 10 MinutesAnyone nearby, brieflyA one-off exchange
+
+## Check these too
+
+- Settings, General, AirDrop: confirm the choice after any iOS update.
+
+- Decline requests from people you do not know.
+
+- Remember AirDrop receiving is separate from what is already in your Photos library.
+
+- Keep private photos out of the library if you often show your screen in public.
+
 ## Limits
 This addresses unwanted requests. It doesn't change what other apps display.
 
@@ -2151,7 +2709,7 @@ A: It stops requests from people who aren't in your contacts. Bluetooth and Wi-F
 # Where to keep sensitive documents on your iPhone
 URL: https://hidyapp.com/scenarios/store-sensitive-documents-iphone/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 Documents scatter: a PDF in Mail, a scan in Files, a photo in Photos. Gathering them in one encrypted place makes them easier to protect and to find.
 
@@ -2174,6 +2732,27 @@ Every copy of a document in a different app is another place to protect and anot
 
 - Create a backup and save the recovery phrase somewhere safe, offline.
 
+## A simple folder plan
+
+FolderExamplesRemember
+
+IdentityPassport, ID card, licenceDelete the Photos originals
+MoneyTax forms, bank lettersDelete attachments you saved to Files
+HealthResults, prescriptions, insuranceAdd a note with dates
+HomeLease, warranties, receiptsTake new ones with Hidy’s camera
+
+## Move one category at a time
+
+- Search Mail, Files, Downloads and Photos for one category.
+
+- Import into its folder.
+
+- Open a few files in the vault to confirm they came across.
+
+- Only then delete the loose copies and empty Recently Deleted.
+
+- Create the recovery phrase and turn on encrypted backup.
+
 ## Limits
 A vault protects stored copies. Documents you email or upload elsewhere are outside it, and the recovery phrase is the only way back if you forget the pattern.
 
@@ -2184,13 +2763,15 @@ Q: Are file names hidden too?
 A: Yes. Names, folders, notes and thumbnails are encrypted along with file contents.
 Q: What if I lose my phone?
 A: Restore from an encrypted backup (file or iCloud) using the vault's recovery phrase.
+Q: Can I open any file type?
+A: Hidy previews common types such as PDFs and images. For others, share a readable copy to an app that opens it.
 
 ---
 
 # A stranger saw a photo on my lock screen
 URL: https://hidyapp.com/scenarios/stranger-saw-lock-screen-photo-widget/
 Section: Scenarios
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 The Lock Screen is visible without unlocking. Photo widgets, wallpaper shuffles and notification previews can all show more than you intended.
 
@@ -2214,6 +2795,25 @@ Quick answer:
 - Settings > Notifications > Show Previews > When Unlocked.
 
 - Move truly private photos into a vault so no widget can reach them.
+
+## What can appear on a locked screen
+
+ItemShows without unlocking?Change it in
+
+Photo wallpaper or shuffleYesLong-press the Lock Screen
+Photos widgetYesLock Screen or Today View editing
+Message previewsDepends on settingsSettings, Notifications, Show Previews
+Files kept only in a Hidy vaultNot available to Photos widgetsNothing to change
+
+## Test it yourself
+
+- Lock the phone.
+
+- Wake it without unlocking and swipe through the Lock Screen and Today View.
+
+- Send yourself a message and look at the preview.
+
+- Fix anything you would not want a stranger to read.
 
 ## Limits
 These settings control what is visible on a locked screen. They don't affect what someone sees once the phone is unlocked.

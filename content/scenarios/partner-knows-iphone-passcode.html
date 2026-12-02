@@ -45,7 +45,7 @@
   ]
  ],
  "published": "2026-10-22",
- "updated": "2026-11-05"
+ "updated": "2026-12-03"
 }
 ---
 <h2>What the passcode opens</h2>
@@ -78,3 +78,25 @@
 <h2>If this is about safety</h2>
 <p>If you're worried about being monitored or controlled, Apple's <a href="https://support.apple.com/guide/personal-safety/welcome/web">Personal Safety User Guide</a> explains Safety Check, which reviews and resets what you share. Changing what's on your phone can be noticed, so think about your safety first.</p>
 <p>If you were looking for a way to share photos with a password, see <a href="/guides/password-album-sharing/">password album sharing</a> and what iOS actually offers.</p>
+
+<!--deep-->
+<h2>What falls back to the passcode</h2>
+<div class="table-wrap">
+<table class="compare">
+<thead><tr><th>Lock</th><th>Opens with the iPhone passcode?</th></tr></thead>
+<tbody>
+<tr><th>Hidden album and Recently Deleted</th><td>Yes</td></tr>
+<tr><th>Apps locked with Require Face ID</th><td>Yes, as fallback</td></tr>
+<tr><th>Notes locked with the device passcode</th><td>Yes</td></tr>
+<tr><th>Notes with a separate notes password</th><td>No</td></tr>
+<tr><th>Hidy vault</th><td>No, it needs the vault’s pattern</td></tr>
+</tbody>
+</table>
+</div>
+<h2>Keep it consistent</h2>
+<ol>
+<li>Pick a pattern that has nothing to do with your passcode.</li>
+<li>Draw it only when you are alone.</li>
+<li>Keep the recovery phrase on paper, away from the phone.</li>
+<li>After changing anything, check that nothing private stayed behind in Photos or Recently Deleted.</li>
+</ol>
