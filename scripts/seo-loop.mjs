@@ -213,7 +213,7 @@ ${all.map((p) => `${p.url} — ${p.meta.h1}`).join("\n")}`;
 }
 
 // ---------- GATE ----------
-const FORBIDDEN = [/(unlock|open)s? (hidy|the vault|your vault|a vault) (with|using) (face|touch) id/i, /hidy (supports|uses|offers|has) (face|touch) id/i, /break-?in/i, /\b(independently )?audited\b/i, /\b\d(\.\d)? stars?\b/i, /apps\.apple\.com\/[^"]*hidy/i, /\bmac(os)? app\b/i, /coming (soon )?(to|on) the app store/i, /not (yet )?(on|in) the app store/i, /hidy[^.<]{0,60}(coming soon|not yet available)/i, /no (app )?store link/i, /\bblur\b/i];
+const FORBIDDEN = [/(unlock|open)s? (hidy|the vault|your vault|a vault) (with|using) (face|touch) id/i, /hidy (supports|uses|offers|has) (face|touch) id/i, /break-?in/i, /\b(independently )?audited\b/i, /\b\d(\.\d)? stars?\b/i, /apps\.apple\.com\/[^"]*hidy/i, /\bmac(os)? app\b/i, /coming (soon )?(to|on) the app store/i, /not (yet )?(on|in) the app store/i, /hidy[^.<]{0,60}(coming soon|not yet available)/i, /no (app )?store link/i, /\bpolar\b/i, /web (price|purchase|license)/i, /\bblur\b/i];
 async function gate(page, all) {
   const errs = [];
   const m = page.meta || {};

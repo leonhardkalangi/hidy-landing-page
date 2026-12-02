@@ -6703,7 +6703,7 @@ Someone examining the app's storage can see approximate file sizes and the numbe
 
 ## Free, Pro, and what you actually need
 
-Free covers 3 vaults, 100 photos and 10 videos per vault, plus documents, notes, recovery, backups, the camera and on-device encryption. Pro adds unlimited vaults, photos and videos, sync across devices, sharing a vault, a decoy vault and disguised icons. Web prices are $1.99 per week, $19.99 per year with a 7-day trial for eligible users, or $39.99 lifetime. App Store prices may differ.
+Free covers 3 vaults, 100 photos and 10 videos per vault, plus documents, notes, recovery, backups, the camera and on-device encryption. Pro adds unlimited vaults, photos and videos, sync across devices, sharing a vault, a decoy vault and disguised icons. US App Store prices are $1.99 per week, $19.99 per year with a 7-day trial for eligible users, or $39.99 lifetime. Other countries differ.
 
 If you are moving a large library, the free photo limit will be the first wall you hit. Check your count before you commit to a plan.
 

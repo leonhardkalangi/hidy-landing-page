@@ -56,8 +56,8 @@ is not here, leave it out. Update this file by hand when the app changes.
 - Free: 3 vaults, 100 photos and 10 videos per vault; documents, notes, recovery, backups,
   camera and on-device encryption included.
 - Pro: unlimited vaults/photos/videos, sync across devices, sharing a vault, decoy vault,
-  disguised app icons. Web prices: $1.99/week, $19.99/year (7-day trial for eligible), $39.99
-  lifetime. App Store prices may differ.
+  disguised app icons. US App Store prices: $1.99/week, $19.99/year (7-day trial for eligible), $39.99
+  lifetime; other countries differ. Pro is sold only inside the app; never mention web purchases or Polar.
 - Decoy vault (Pro): drawing its pattern permanently deletes every other vault on that iPhone,
   then opens the decoy normally. One decoy per device. No undo; backups and other devices are
   not touched.
