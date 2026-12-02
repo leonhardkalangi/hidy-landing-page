@@ -1,0 +1,92 @@
+---
+{
+ "title": "Hidy Vault vs Encamera: two no-account vaults compared",
+ "short": "Hidy vs Encamera",
+ "order": 6,
+ "description": "Encamera vs Hidy Vault, from Encamera's App Store listing: unlock method, iCloud storage, camera, price model and iOS requirement.",
+ "h1": "Hidy Vault vs Encamera",
+ "lead": "Encamera and Hidy Vault share a lot: both encrypt photos, need no account, show no ads and can use your own iCloud. The differences are in how you unlock, how spaces are separated and which iPhones are supported.",
+ "card": "Two no-account encrypted vaults: Face ID and PIN versus a pattern that is part of the key.",
+ "quick": [
+  "<strong>Encamera</strong>, per its listing: Face ID and PIN, encrypted photo vault and private camera, device or personal iCloud storage, no account, no ads, code described as open source. Requires iOS 26.",
+  "<strong>Hidy Vault</strong>: pattern-derived encryption, one vault per pattern, no account, no ads. Requires iOS 16.",
+  "Choose Encamera if you want Face ID, a lock screen capture widget or published code. Choose Hidy for older iPhones, documents and separate pattern vaults."
+ ],
+ "faq": [
+  [
+   "Is Encamera or Hidy more private?",
+   "Both listings describe encryption with no account and no ads. We haven't audited Encamera, so we don't rank them. Compare how each unlocks and where it stores your files."
+  ],
+  [
+   "Does Hidy work on iOS 18?",
+   "Yes. Hidy Vault supports iOS 16 or later."
+  ],
+  [
+   "Can I use Face ID with Hidy?",
+   "No. Hidy opens with a pattern you draw."
+  ]
+ ],
+ "related": [
+  "/compare/hidy-vs-keepsafe/",
+  "/compare/hidy-vs-private-photo-vault/",
+  "/guides/are-photo-vault-apps-safe/",
+  "/features/pattern-encryption/",
+  "/guides/move-photos-to-vault-app/"
+ ],
+ "sources": [
+  [
+   "App Store: Secure Photo Vault by Encamera",
+   "https://apps.apple.com/us/app/secure-photo-vault-by-encamera/id1639202616"
+  ]
+ ],
+ "published": "2026-12-03",
+ "updated": "2026-12-03"
+}
+---
+<h2>Side by side</h2>
+<div class="table-wrap">
+<table class="compare">
+<thead><tr><th></th><th>Encamera (per its listing)</th><th>Hidy Vault</th></tr></thead>
+<tbody>
+<tr><th>Unlock</th><td>Face ID, PIN</td><td>Pattern on a 5×5 grid</td></tr>
+<tr><th>Encryption</th><td>Described as "robust encryption"</td><td>AES-256-GCM, key derived from your pattern and a Keychain secret</td></tr>
+<tr><th>Storage</th><td>On device or your personal iCloud, chosen per album (iCloud storage is Premium)</td><td>Optional encrypted backup to your own iCloud (free); sync with Pro</td></tr>
+<tr><th>Private camera</th><td>Yes, with a Quick Capture widget</td><td>Yes, inside the open vault</td></tr>
+<tr><th>Separate spaces</th><td>Albums; unlimited albums with Premium</td><td>One vault per pattern, no list shown</td></tr>
+<tr><th>Source code</th><td>Described as open source</td><td>Not open source</td></tr>
+<tr><th>Account and ads</th><td>No account, ad-free</td><td>No account, no ads</td></tr>
+<tr><th>iOS required</th><td>26.0 or later</td><td>16.0 or later</td></tr>
+<tr><th>Pricing model</th><td>Free with Premium: weekly, monthly, yearly or lifetime options</td><td>Free for 3 vaults; Pro weekly, yearly or lifetime</td></tr>
+</tbody>
+</table>
+</div>
+<p>Checked 3 December 2026. Encamera details are taken from its US App Store listing, linked below. We haven't tested or audited Encamera. "Not stated" means the listing doesn't say, not that the app lacks it.</p>
+
+<h2>Where Encamera may suit you better</h2>
+<ul>
+<li><strong>Face ID unlock.</strong> Hidy has none.</li>
+<li><strong>Published code.</strong> Its listing says the code is open for anyone to review.</li>
+<li><strong>Lock screen capture widget</strong> and Live Photo support are listed features.</li>
+</ul>
+<h2>Where Hidy is different</h2>
+<ul>
+<li><strong>The pattern is part of the key,</strong> and each pattern opens its own <a href="/features/hidden-vaults/">separate vault</a> with no list on screen.</li>
+<li><strong>Works on iOS 16 and later,</strong> so older iPhones are covered.</li>
+<li><strong>Documents, notes and folders</strong> are included in the free plan.</li>
+<li><strong>A <a href="/features/decoy-vault/">decoy vault</a></strong> for when you are forced to unlock (Pro).</li>
+</ul>
+<h2>Switching from Encamera</h2>
+<ol>
+<li>In Encamera, export the photos and videos you want to move to your Photos library.</li>
+<li>Install <a href="{{app}}">Hidy Vault</a>, create a vault and import those files.</li>
+<li>Open a few of them to confirm they arrived, then let Hidy delete the originals from Photos and empty Recently Deleted.</li>
+<li>Create the vault's recovery phrase and turn on iCloud backup.</li>
+</ol>
+<h2>Limits of Hidy Vault</h2>
+<ul>
+<li>iPhone only, iOS 16 or later.</li>
+<li>No Face ID or Touch ID unlock: you draw a pattern each time.</li>
+<li>A forgotten pattern can only be recovered with the vault's recovery phrase.</li>
+<li>The free plan has 3 vaults, each with up to 100 photos and 10 videos.</li>
+<li>No independent cryptographic audit yet. See the <a href="/security/">security page</a>.</li>
+</ul>

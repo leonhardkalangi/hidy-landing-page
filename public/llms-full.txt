@@ -1132,6 +1132,163 @@ A: No. With Pro you can use a Calculator-style icon, but Hidy opens to its patte
 
 ---
 
+# Hidy Vault vs Encamera
+URL: https://hidyapp.com/compare/hidy-vs-encamera/
+Section: Compare
+Updated: 2026-12-03
+
+Encamera and Hidy Vault share a lot: both encrypt photos, need no account, show no ads and can use your own iCloud. The differences are in how you unlock, how spaces are separated and which iPhones are supported.
+
+Quick answer:
+- Encamera, per its listing: Face ID and PIN, encrypted photo vault and private camera, device or personal iCloud storage, no account, no ads, code described as open source. Requires iOS 26.
+- Hidy Vault: pattern-derived encryption, one vault per pattern, no account, no ads. Requires iOS 16.
+- Choose Encamera if you want Face ID, a lock screen capture widget or published code. Choose Hidy for older iPhones, documents and separate pattern vaults.
+
+## Side by side
+
+Encamera (per its listing)Hidy Vault
+
+UnlockFace ID, PINPattern on a 5×5 grid
+EncryptionDescribed as "robust encryption"AES-256-GCM, key derived from your pattern and a Keychain secret
+StorageOn device or your personal iCloud, chosen per album (iCloud storage is Premium)Optional encrypted backup to your own iCloud (free); sync with Pro
+Private cameraYes, with a Quick Capture widgetYes, inside the open vault
+Separate spacesAlbums; unlimited albums with PremiumOne vault per pattern, no list shown
+Source codeDescribed as open sourceNot open source
+Account and adsNo account, ad-freeNo account, no ads
+iOS required26.0 or later16.0 or later
+Pricing modelFree with Premium: weekly, monthly, yearly or lifetime optionsFree for 3 vaults; Pro weekly, yearly or lifetime
+
+Checked 3 December 2026. Encamera details are taken from its US App Store listing, linked below. We haven't tested or audited Encamera. "Not stated" means the listing doesn't say, not that the app lacks it.
+
+## Where Encamera may suit you better
+
+- Face ID unlock. Hidy has none.
+
+- Published code. Its listing says the code is open for anyone to review.
+
+- Lock screen capture widget and Live Photo support are listed features.
+
+## Where Hidy is different
+
+- The pattern is part of the key, and each pattern opens its own separate vault with no list on screen.
+
+- Works on iOS 16 and later, so older iPhones are covered.
+
+- Documents, notes and folders are included in the free plan.
+
+- A decoy vault for when you are forced to unlock (Pro).
+
+## Switching from Encamera
+
+- In Encamera, export the photos and videos you want to move to your Photos library.
+
+- Install Hidy Vault, create a vault and import those files.
+
+- Open a few of them to confirm they arrived, then let Hidy delete the originals from Photos and empty Recently Deleted.
+
+- Create the vault's recovery phrase and turn on iCloud backup.
+
+## Limits of Hidy Vault
+
+- iPhone only, iOS 16 or later.
+
+- No Face ID or Touch ID unlock: you draw a pattern each time.
+
+- A forgotten pattern can only be recovered with the vault's recovery phrase.
+
+- The free plan has 3 vaults, each with up to 100 photos and 10 videos.
+
+- No independent cryptographic audit yet. See the security page.
+
+FAQ:
+Q: Is Encamera or Hidy more private?
+A: Both listings describe encryption with no account and no ads. We haven't audited Encamera, so we don't rank them. Compare how each unlocks and where it stores your files.
+Q: Does Hidy work on iOS 18?
+A: Yes. Hidy Vault supports iOS 16 or later.
+Q: Can I use Face ID with Hidy?
+A: No. Hidy opens with a pattern you draw.
+
+---
+
+# Hidy Vault vs HiddenVault
+URL: https://hidyapp.com/compare/hidy-vs-hiddenvault/
+Section: Compare
+Updated: 2026-12-03
+
+HiddenVault combines a photo vault with a password manager and a private browser. Hidy Vault does one job: encrypted vaults for photos, videos, documents and notes.
+
+Quick answer:
+- HiddenVault, per its listing: PIN and Face ID, photos and videos in albums, password manager, private browser; premium weekly, monthly or annual after a trial.
+- Hidy Vault: pattern-derived encryption for photos, videos, documents and notes, free for 3 vaults, Pro weekly, yearly or lifetime.
+- Choose HiddenVault if you want passwords and browsing in the same app. Choose Hidy for a focused vault with separate pattern spaces.
+
+## Side by side
+
+HiddenVault (per its listing)Hidy Vault
+
+UnlockPIN and Face IDPattern on a 5×5 grid
+EncryptionDescribes a "Zero-Knowledge security architecture"; no algorithm statedAES-256-GCM, key derived from your pattern and a Keychain secret
+Where files are keptOn your phone; the listing refers to Apple "Folders"Encrypted inside Hidy's storage on your iPhone
+Passwords and browserPassword manager and private browserNeither
+DocumentsNot statedDocuments, notes and folders
+Free useUnlimited photos, videos and passwords listed under Premium3 vaults, 100 photos and 10 videos each
+Prices (US listing)$2.99 weekly, $7.99 monthly, $34.99 yearly, after a 30 day trialSee the in-app screen for your region; includes a lifetime option
+iOS required14.0 or later16.0 or later
+
+Checked 3 December 2026. HiddenVault details are taken from its US App Store listing, linked below. We haven't tested or audited HiddenVault. "Not stated" means the listing doesn't say, not that the app lacks it.
+
+## Where HiddenVault may suit you better
+
+- All in one. Passwords and a private browser sit next to the photos.
+
+- Face ID unlock. Hidy has none.
+
+- Unlimited storage on Premium with a 30 day trial, as listed.
+
+- iOS 14 support.
+
+## Where Hidy is different
+
+- A stated cipher and key design: see pattern encryption.
+
+- Separate vaults per pattern, with no list shown.
+
+- A lifetime purchase option.
+
+- Encrypted backup to your own iCloud in the free plan.
+
+## Switching from HiddenVault
+
+- In HiddenVault, export the photos and videos you want to move to your Photos library. Keep your passwords in a password manager; Hidy is not one.
+
+- Install Hidy Vault, create a vault and import those files.
+
+- Open a few of them to confirm they arrived, then let Hidy delete the originals from Photos and empty Recently Deleted.
+
+- Create the vault's recovery phrase and turn on iCloud backup.
+
+## Limits of Hidy Vault
+
+- iPhone only, iOS 16 or later.
+
+- No Face ID or Touch ID unlock: you draw a pattern each time.
+
+- A forgotten pattern can only be recovered with the vault's recovery phrase.
+
+- The free plan has 3 vaults, each with up to 100 photos and 10 videos.
+
+- No independent cryptographic audit yet. See the security page.
+
+FAQ:
+Q: Does Hidy have a password manager?
+A: No. Use a dedicated password manager, such as the Passwords app built into recent iOS versions.
+Q: Are the HiddenVault prices current?
+A: They are the prices written in its US listing on 3 December 2026. Check the App Store for your region.
+Q: Can I move my photos over?
+A: Export them to Photos, import them into a Hidy vault, check they open, then delete the extra copies.
+
+---
+
 # Hidy Vault vs Keepsafe
 URL: https://hidyapp.com/compare/hidy-vs-keepsafe/
 Section: Compare
@@ -1254,6 +1411,84 @@ Q: Is Private Photo Vault's backup free?
 A: Its listing says the free version does not back up files to Cloud Vault. Hidy's encrypted iCloud backup is included in the free plan.
 Q: Does Private Photo Vault work on iPad?
 A: Its listing describes the app for iPhone and iPad. Hidy Vault is built for iPhone.
+
+---
+
+# Hidy Vault vs Vaulty
+URL: https://hidyapp.com/compare/hidy-vs-vaulty/
+Section: Compare
+Updated: 2026-12-03
+
+Vaulty: Hidden Photos Vault focuses on a quick, disguised second gallery with PIN or Face ID. Hidy Vault focuses on separate vaults whose keys come from the pattern you draw. The two handle "show me your phone" quite differently.
+
+Quick answer:
+- Vaulty, per its listing: PIN or Face ID, a decoy PIN that opens an empty gallery, disguise as Notes or Passwords, backup in your personal cloud.
+- Hidy Vault: pattern-derived encryption, a vault per pattern, optional decoy vault that deletes the others (Pro), no account.
+- Choose Vaulty if you want Face ID and a decoy that deletes nothing. Choose Hidy if you want the pattern to be the key.
+
+## Side by side
+
+Vaulty (per its listing)Hidy Vault
+
+UnlockPIN or Face IDPattern on a 5×5 grid
+EncryptionNot statedAES-256-GCM, key derived from your pattern and a Keychain secret
+DecoyDecoy PIN opens an empty galleryDecoy vault (Pro) opens your harmless files and permanently deletes the other vaults on that iPhone
+DisguiseAs a "Notes" or "Passwords" appIcons: Calculator, Notes, Weather, Tasks (Pro); name stays "Hidy Vault"
+CloudBackup in your personal cloudOptional encrypted backup to your own iCloud (free); sync with Pro
+iOS required15.2 or later16.0 or later
+Pricing modelFree download; paid options not described in the listing textFree for 3 vaults; Pro weekly, yearly or lifetime
+
+Checked 3 December 2026. Vaulty details are taken from its US App Store listing, linked below. We haven't tested or audited Vaulty. "Not stated" means the listing doesn't say, not that the app lacks it.
+
+The two decoys are not the same kind of tool. Vaulty's, as described, shows an empty gallery. Hidy's destroys the other vaults on the device, which can only come back from a backup made earlier. If that could cause you harm or legal trouble, don't use it.
+
+## Where Vaulty may suit you better
+
+- Face ID unlock. Hidy has none.
+
+- A non-destructive decoy, as described in its listing.
+
+- iOS 15.2 support. Hidy needs iOS 16.
+
+## Where Hidy is different
+
+- The pattern is part of the key, and each pattern opens its own vault.
+
+- A decoy with real, believable files that you choose (Pro).
+
+- Documents and notes as well as photos and videos.
+
+- No account, no ads and no Hidy server.
+
+## Switching from Vaulty
+
+- In Vaulty, export the photos and videos you want to move to your Photos library.
+
+- Install Hidy Vault, create a vault and import those files.
+
+- Open a few of them to confirm they arrived, then let Hidy delete the originals from Photos and empty Recently Deleted.
+
+- Create the vault's recovery phrase and turn on iCloud backup.
+
+## Limits of Hidy Vault
+
+- iPhone only, iOS 16 or later.
+
+- No Face ID or Touch ID unlock: you draw a pattern each time.
+
+- A forgotten pattern can only be recovered with the vault's recovery phrase.
+
+- The free plan has 3 vaults, each with up to 100 photos and 10 videos.
+
+- No independent cryptographic audit yet. See the security page.
+
+FAQ:
+Q: Is this the Vaulty password manager?
+A: No. This page compares Vaulty: Hidden Photos Vault. Other apps on the App Store use similar names.
+Q: Which decoy is safer?
+A: They do different things. An empty-gallery decoy deletes nothing. Hidy's decoy permanently deletes other vaults on that iPhone, so it needs backups made in advance.
+Q: Can I disguise Hidy's icon?
+A: With Pro you can choose a Calculator, Notes, Weather or Tasks icon. The name under it stays "Hidy Vault".
 
 ---
 
