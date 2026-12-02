@@ -114,6 +114,7 @@ Full text of every page in one file: https://hidyapp.com/llms-full.txt
 - [What shows in iPhone photo memories](https://hidyapp.com/guides/what-shows-in-iphone-photo-memories/): Memories pick photos and videos of a person, pet, place, activity or event. See what is included, edit the photos, hide a memory, and what iOS cannot hide.
 - [Which apps can see your photos on iPhone?](https://hidyapp.com/guides/which-apps-can-see-your-photos/): See which apps have access to your photos on iPhone, how to review and limit that access, and what the App Privacy Report shows. Plus what iOS can't control.
 - [How to wipe iPhone data before trade-in](https://hidyapp.com/guides/wipe-iphone-data-before-trade-in/): Back up, sign out, then Erase All Content and Settings. What the erase removes, how Activation Lock clears, and what it does not touch.
+- [Zero-knowledge encryption on iPhone](https://hidyapp.com/guides/zero-knowledge-encryption/): Zero-knowledge encryption means the provider can't read your data. Where iPhone and iCloud actually deliver it, where they don't, and how to check a vault app.
 
 ## Tools
 

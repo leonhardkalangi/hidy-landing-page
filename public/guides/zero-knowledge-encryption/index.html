@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-itunes-app" content="app-id=6824915908">
+<title>Zero-Knowledge Encryption on iPhone: What It Really Means</title>
+<meta name="description" content="Zero-knowledge encryption means the provider can't read your data. Where iPhone and iCloud actually deliver it, where they don't, and how to check a vault app.">
+<link rel="canonical" href="https://hidyapp.com/guides/zero-knowledge-encryption/">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/brand/hidy-icon-180.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hidy Vault">
+<meta property="og:title" content="Zero-Knowledge Encryption on iPhone: What It Really Means">
+<meta property="og:description" content="Zero-knowledge encryption means the provider can't read your data. Where iPhone and iCloud actually deliver it, where they don't, and how to check a vault app.">
+<meta property="og:url" content="https://hidyapp.com/guides/zero-knowledge-encryption/">
+<meta property="og:image" content="https://hidyapp.com/assets/cards/guides-zero-knowledge-encryption-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Zero-knowledge encryption on iPhone","description":"Zero-knowledge encryption means the provider can't read your data. Where iPhone and iCloud actually deliver it, where they don't, and how to check a vault app.","datePublished":"2026-12-02","dateModified":"2026-12-02","author":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/"},"publisher":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/","logo":{"@type":"ImageObject","url":"https://hidyapp.com/brand/hidy-icon-512.png"}},"mainEntityOfPage":"https://hidyapp.com/guides/zero-knowledge-encryption/","image":"https://hidyapp.com/assets/cards/guides-zero-knowledge-encryption-og.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hidy Vault","item":"https://hidyapp.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://hidyapp.com/guides/"},{"@type":"ListItem","position":3,"name":"Zero-knowledge encryption on iPhone","item":"https://hidyapp.com/guides/zero-knowledge-encryption/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is iCloud zero-knowledge by default?","acceptedAnswer":{"@type":"Answer","text":"No. Apple's standard data protection keeps iCloud encryption keys in Apple data centers, so Apple can help with recovery. Advanced Data Protection is the optional setting that moves most categories to end-to-end encryption."}},{"@type":"Question","name":"Does Advanced Data Protection cover everything in iCloud?","acceptedAnswer":{"@type":"Answer","text":"No. Apple lists iCloud Backup, Photos, Notes, iCloud Drive and others as protected. Shared Albums and \"anyone with the link\" sharing stay outside end-to-end encryption even with it on."}},{"@type":"Question","name":"Is Hidy Vault zero-knowledge?","acceptedAnswer":{"@type":"Answer","text":"By design, yes: your pattern plus a device secret in the iPhone Keychain derive the key, and Hidy runs no server that stores vaults. But Hidy has not had an independent cryptographic audit, so treat that as a design claim, not a verified one."}},{"@type":"Question","name":"Can I get my files back if I forget my Hidy pattern?","acceptedAnswer":{"@type":"Answer","text":"Only with that vault's 12-word recovery phrase. Hidy cannot reset a forgotten pattern, which is the same reason it cannot read your vault."}},{"@type":"Question","name":"Does zero-knowledge encryption protect a phone someone is holding?","acceptedAnswer":{"@type":"Answer","text":"No. It protects data at rest on a server. An unlocked phone with the vault open shows readable files on screen, so lock behavior matters just as much."}}]}]}</script>
+<script src="/vault-theme.js"></script>
+<link rel="stylesheet" href="/vault.css?v=1275acb2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="nav">
+<a class="brand" href="/">
+<img src="/brand/hidy-icon.webp" width="42" height="42" alt="">Hidy Vault</a>
+<nav aria-label="Main navigation">
+<a href="/features/">Features</a>
+<a href="/#how-it-works">How it works</a>
+<a href="/security/">Security</a>
+<a href="/compare/">Compare</a>
+<a href="/guides/">Guides</a>
+<a href="/tools/">Tools</a>
+</nav>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch appearance">Appearance</button>
+<a class="btn nav-cta" href="/go/app-store?ct=web_header_nav&amp;src=/guides/zero-knowledge-encryption/">Get App</a>
+</div>
+</header>
+<main id="main">
+<article class="article">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Hidy Vault</a> <span>›</span> <a href="/guides/">Guides</a></nav>
+<h1>Zero-knowledge encryption on iPhone</h1>
+<p class="meta">Updated 2 December 2026 · By Hidy</p>
+<p class="lead">Zero-knowledge encryption means the service holding your data cannot read it, because the keys never leave your devices. On iPhone you get it in a few places, and you have to turn some of them on yourself.</p>
+<div class="note quick">
+<strong>Quick answer</strong>
+<ul>
+<li><strong>Zero-knowledge</strong> = the provider stores your data but holds no key that opens it.</li>
+<li>iCloud gives it only with <strong>Advanced Data Protection</strong> on, and not for every category.</li>
+<li><strong>Check a vault app</strong> by its recovery design: if support can reset your pattern, they can read your files.</li>
+</ul>
+</div>
+<h2>What does zero-knowledge encryption actually mean?</h2>
+<p>Zero-knowledge means the company storing your data has no way to read it. The encryption keys live on your devices, derived from something only you know. The server holds ciphertext and nothing that opens it.</p>
+<p>The practical test is recovery. If a provider can reset your password and hand your files back, it holds a key. That is convenient, and it is not zero-knowledge. If a provider genuinely cannot reset anything, a lost key means lost data. Both models are honest. The problem is when a product claims the first and behaves like the second, or the reverse.</p>
+<p>Zero-knowledge is also narrower than people expect. It describes data at rest on a server. It says nothing about an unlocked phone in someone's hand, a screenshot, or a file you shared out.</p>
+
+<h2>Where does iCloud give you zero-knowledge encryption?</h2>
+<p>Not by default. Apple's standard data protection encrypts iCloud data, but the keys sit in Apple data centers so Apple can help with account recovery. Only certain categories are end-to-end encrypted out of the box.</p>
+<p>Advanced Data Protection changes that for most of the account. Apple says it end-to-end encrypts most iCloud data, including iCloud Backup, Photos and Notes, and that only your trusted devices hold the keys. To turn it on:</p>
+<ol>
+<li>Open Settings and tap your name.</li>
+<li>Tap iCloud, then Advanced Data Protection.</li>
+<li>Tap Turn On Advanced Data Protection and follow the steps.</li>
+<li>If you have no recovery contact or recovery key, set up Account Recovery when asked.</li>
+</ol>
+<p>Two caveats matter. First, it applies to the whole account, so every device signed in needs a recent enough OS. Second, some things stay outside it. Apple says Shared Albums and "anyone with the link" sharing are not end-to-end encrypted even with Advanced Data Protection on.</p>
+<p>Even inside Photos, Apple notes that some metadata stays under standard protection, including the raw byte checksum and whether an item is marked favorite, hidden or deleted. So "zero-knowledge iCloud Photos" is close to true with the setting on, not exactly true.</p>
+
+<div class="note cta-box">
+<strong>Want photos your iPhone passcode can't open?</strong>
+<p>Hidy Vault keeps photos, videos and documents in encrypted vaults that open only with a pattern you draw. No account, no Hidy server. Free for 3 vaults.</p>
+<p><a class="btn" href="/go/app-store?ct=web_g_zero_knowledge_encryption&amp;src=/guides/zero-knowledge-encryption/">Get Hidy Vault</a></p>
+</div>
+<h2>What about the rest of the iPhone?</h2>
+<p>Several Apple features reduce what leaves the device or who can act on it. None of them is zero-knowledge encryption, but they belong in the same conversation.</p>
+<ul>
+<li><strong>Stolen Device Protection</strong> (iOS 17.3 or later) must be on before a loss. Away from familiar locations, some actions need Face ID or Touch ID with no passcode fallback, and some security changes wait an hour.</li>
+<li><strong>Lockdown Mode</strong> narrows attack surface for people at elevated risk. It is a hardening switch, not an encryption model.</li>
+<li><strong>iCloud Private Relay</strong> hides your IP address from websites in Safari. It protects browsing metadata, not stored files.</li>
+</ul>
+<p>Each one is worth enabling for its own reason. None of them makes Apple unable to read your photo library. Only Advanced Data Protection does that, and only for the categories Apple lists.</p>
+
+<h2>How do you check a vault app's zero-knowledge claim?</h2>
+<p>Marketing pages are easy to write. The design is harder to fake. Ask these questions before you trust a photo vault with anything.</p>
+<ol>
+<li><strong>Can support reset your passcode?</strong> If yes, they can reach your data. That is not zero-knowledge, whatever the page says.</li>
+<li><strong>Where is the key derived from?</strong> A pattern or password alone is weaker than one combined with a secret stored on the device.</li>
+<li><strong>What does the recovery phrase do?</strong> A phrase that reopens your vault is fine. A phrase the company also holds is not.</li>
+<li><strong>Does the app run its own server for vaults?</strong> A server that stores ciphertext is acceptable. A server that stores keys is not.</li>
+<li><strong>Has anyone independent checked the code?</strong> No audit is not proof of a flaw. It does mean the claim rests on the developer's word.</li>
+</ol>
+<p>Our own answers, for comparison, are on the <a href="/features/pattern-encryption/">pattern encryption</a> page. Hidy derives the key from your pattern plus a device secret in the iPhone Keychain, and runs no Hidy server that stores vaults. Hidy cannot reset a forgotten pattern. That is the cost of the design, and it is also the evidence for it.</p>
+
+<h2>What Hidy Vault does and does not claim</h2>
+<p>Hidy is an encrypted vault for iPhone, on the App Store. AES-256-GCM encrypts file contents, file names, thumbnails, folders and notes, and large videos are encrypted in authenticated chunks. Each valid pattern opens its own vault, so one phone can hold several separate spaces.</p>
+<p>Recovery is per vault. A 12-word phrase, shown once, reopens that vault if the pattern is forgotten and opens its encrypted backups on any iPhone. iCloud backup is encrypted on the iPhone before upload and stored in your own iCloud. The phrase is the only way back in, which is what makes the design zero-knowledge in practice.</p>
+<p>What Hidy does not claim: an independent cryptographic audit. There isn't one yet. If that matters to you, weigh it honestly against the alternatives rather than against a marketing line.</p>
+
+<h2>Where zero-knowledge stops helping</h2>
+<p>This is the section most pages skip. Encryption at rest does not cover everything.</p>
+<ul>
+<li><strong>An open vault is readable on screen.</strong> Hidy locks when the app goes to the background and covers the app switcher, but while a vault is open, someone looking over your shoulder sees the files.</li>
+<li><strong>Storage metadata is visible.</strong> Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.</li>
+<li><strong>Sharing creates a readable copy.</strong> A file shared out of Hidy is readable by the recipient. Encryption protected it inside the vault, not after.</li>
+<li><strong>Backups depend on the phrase.</strong> Lose the 12 words and the pattern, and the backup is gone. That is the design working as intended.</li>
+<li><strong>iCloud has gaps too.</strong> Shared Albums stay outside end-to-end encryption, and some Photos metadata stays under standard protection even with Advanced Data Protection on.</li>
+</ul>
+<p>Zero-knowledge encryption answers one question well: can the company read my files? It does not answer who is holding your phone right now. For that, read <a href="/guides/are-photo-vault-apps-safe/">how to check a vault app</a>, and start with <a href="/go/app-store?ct=web_g_zero_knowledge_encryption&amp;src=/guides/zero-knowledge-encryption/">Hidy Vault</a> if the design above fits how you want to work.</p>
+<h2>Frequently asked questions</h2>
+<h3>Is iCloud zero-knowledge by default?</h3>
+<p>No. Apple's standard data protection keeps iCloud encryption keys in Apple data centers, so Apple can help with recovery. Advanced Data Protection is the optional setting that moves most categories to end-to-end encryption.</p>
+<h3>Does Advanced Data Protection cover everything in iCloud?</h3>
+<p>No. Apple lists iCloud Backup, Photos, Notes, iCloud Drive and others as protected. Shared Albums and "anyone with the link" sharing stay outside end-to-end encryption even with it on.</p>
+<h3>Is Hidy Vault zero-knowledge?</h3>
+<p>By design, yes: your pattern plus a device secret in the iPhone Keychain derive the key, and Hidy runs no server that stores vaults. But Hidy has not had an independent cryptographic audit, so treat that as a design claim, not a verified one.</p>
+<h3>Can I get my files back if I forget my Hidy pattern?</h3>
+<p>Only with that vault's 12-word recovery phrase. Hidy cannot reset a forgotten pattern, which is the same reason it cannot read your vault.</p>
+<h3>Does zero-knowledge encryption protect a phone someone is holding?</h3>
+<p>No. It protects data at rest on a server. An unlocked phone with the vault open shows readable files on screen, so lock behavior matters just as much.</p>
+<figure class="pin-card"><figcaption>Save this guide</figcaption><img src="/assets/cards/guides-zero-knowledge-encryption-pin.jpg" width="500" height="750" loading="lazy" alt="Zero-knowledge encryption on iPhone: summary card"></figure>
+<h2>Related pages</h2>
+<div class="guide-grid related">
+<a class="guide" href="/guides/end-to-end-encryption-photos/"><h3>End-to-end encryption for photos on iPhone</h3><p>How to get end-to-end encrypted iCloud Photos with Advanced Data Protection, and where its limits are.</p><span>Read more →</span></a>
+<a class="guide" href="/guides/icloud-e2e-photo-storage/"><h3>iCloud Photos and end-to-end encryption: what Apple actually does</h3><p>iCloud Photos is encrypted, not end-to-end encrypted, unless you turn on Advanced Data Protection.</p><span>Read more →</span></a>
+<a class="guide" href="/features/pattern-encryption/"><h3>Pattern encryption: your pattern is the key, not a password screen</h3><p>How a pattern on a 5×5 grid becomes the key to an encrypted vault, and why there is no reset.</p><span>Read more →</span></a>
+<a class="guide" href="/guides/are-photo-vault-apps-safe/"><h3>Are photo vault apps safe? 7 checks before you trust one</h3><p>Encryption, keys, backups, ads, accounts and honesty: seven checks for any vault app.</p><span>Read more →</span></a>
+</div>
+<h2>Keep reading</h2>
+<ul class="keep-reading">
+<li><a href="/guides/signal-disappearing-messages-iphone/">Signal disappearing messages on iPhone</a></li>
+<li><a href="/guides/forgot-vault-pattern/">Forgot your vault pattern? What you can still do</a></li>
+<li><a href="/guides/photo-privacy-work-managed-iphone/">Photo privacy on a work-managed iPhone</a></li>
+<li><a href="/guides/transfer-vault-new-iphone/">How to transfer a photo vault to a new iPhone</a></li>
+<li><a href="/guides/which-apps-can-see-your-photos/">Which apps can see your photos on iPhone?</a></li>
+<li><a href="/scenarios/ex-still-has-shared-album-access/">My ex still has access to a shared album</a></li>
+<li><a href="/compare/hidy-vs-apple-hidden-album/">Hidy Vault vs the iPhone Hidden album</a></li>
+<li><a href="/compare/hidy-vs-calculator-vault-apps/">Hidy Vault vs calculator vault apps</a></li>
+</ul>
+<h2>Sources</h2>
+<ul class="sources">
+<li><a href="https://support.apple.com/en-us/102651">Apple: iCloud data security overview</a></li>
+<li><a href="https://support.apple.com/en-us/108756">Apple: Advanced Data Protection for iCloud</a></li>
+<li><a href="https://support.apple.com/en-us/120340">Apple: Stolen Device Protection</a></li>
+<li><a href="https://support.apple.com/en-us/108782">Apple: iCloud Photos</a></li>
+</ul>
+<aside class="app-banner">
+<img src="/brand/hidy-icon.webp" width="56" height="56" alt="">
+<div><strong>Hidy Vault</strong><span>Encrypted vault for iPhone. Free to start. Available on the App Store.</span></div>
+<a class="btn" href="/go/app-store?ct=web_gb_zero_knowledge_encryption&amp;src=/guides/zero-knowledge-encryption/">Get Hidy Vault</a>
+</aside>
+</article>
+</main>
+<footer>
+<div class="foot-grid">
+<div class="foot-brand">
+<a class="brand" href="/"><img src="/brand/hidy-icon.webp" width="32" height="32" alt="">Hidy Vault</a>
+<p>Encrypted vault for iPhone. No account, no analytics, no Hidy server.</p>
+<a class="btn" href="/go/app-store?ct=web_footer&amp;src=/guides/zero-knowledge-encryption/">Get Hidy Vault</a>
+</div>
+<div><h3>Features</h3>
+<a href="/features/pattern-encryption/">Pattern encryption</a>
+<a href="/features/hidden-vaults/">Hidden vaults</a>
+<a href="/features/decoy-vault/">Decoy vault</a>
+<a href="/features/recovery-phrase/">Recovery phrase</a>
+<a href="/features/encrypted-icloud-backup/">Encrypted iCloud backup</a>
+<a href="/features/device-sync/">Device sync</a>
+<a href="/features/secure-sharing/">Secure sharing</a>
+<a href="/features/secure-camera/">Secure camera</a>
+<a href="/features/app-icons/">Disguised app icons</a>
+<a href="/features/documents-and-notes/">Documents and notes</a>
+<a href="/features/privacy-screen/">Auto-lock and privacy screen</a>
+<a href="/features/location-removal/">Location removal</a>
+</div>
+<div><h3>Compare</h3>
+<a href="/compare/hidy-vs-apple-hidden-album/">Hidy vs Hidden album</a>
+<a href="/compare/hidy-vs-calculator-vault-apps/">Hidy vs calculator vaults</a>
+<a href="/compare/hidy-vs-apple-notes-lock/">Hidy vs Notes lock</a>
+<a href="/compare/hidy-vs-keepsafe/">Hidy vs Keepsafe</a>
+<a href="/compare/hidy-vs-private-photo-vault/">Hidy vs Private Photo Vault</a>
+<a href="/compare/hidy-vs-encamera/">Hidy vs Encamera</a>
+<a href="/compare/hidy-vs-vaulty/">Hidy vs Vaulty</a>
+<a href="/compare/hidy-vs-hiddenvault/">Hidy vs HiddenVault</a>
+</div>
+<div><h3>Resources</h3>
+<a href="/guides/">Guides</a>
+<a href="/scenarios/">Scenarios</a>
+<a href="/tools/">Tools</a>
+<a href="/security/">Security</a>
+<a href="/support/">Support</a>
+<a href="/privacy/">Privacy policy</a>
+<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">App Store EULA</a>
+<a href="mailto:support@hidyapp.com">Contact</a>
+</div>
+</div>
+<p class="foot-legal">© 2026 PT Mirai Kreasi Negeri</p>
+</footer>
+
+</body>
+</html>

@@ -84,7 +84,7 @@
 - [!] 2026-12-01 needs-facts guides/unhide-person-people-album-iphone (topic signal: Vaultaire)
 - [!] 2026-12-01 needs-facts guides/video-hider-app-iphone (topic signal: Vaultaire)
 - [x] 2026-12-01 guides/what-shows-in-iphone-photo-memories (topic signal: Vaultaire)
-- [ ] guides/zero-knowledge-encryption (topic signal: Vaultaire)
+- [x] 2026-12-02 guides/zero-knowledge-encryption (topic signal: Vaultaire)
 - [ ] scenarios/abortion-reproductive-health-records-iphone (topic signal: Vaultaire)
 - [ ] scenarios/adult-creator-content-iphone-privacy (topic signal: Vaultaire)
 - [ ] scenarios/client-child-photos-iphone-privacy (topic signal: Vaultaire)

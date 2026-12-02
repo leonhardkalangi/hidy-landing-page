@@ -1,0 +1,115 @@
+---
+{
+ "title": "Zero-Knowledge Encryption on iPhone: What It Really Means",
+ "description": "Zero-knowledge encryption means the provider can't read your data. Where iPhone and iCloud actually deliver it, where they don't, and how to check a vault app.",
+ "h1": "Zero-knowledge encryption on iPhone",
+ "lead": "Zero-knowledge encryption means the service holding your data cannot read it, because the keys never leave your devices. On iPhone you get it in a few places, and you have to turn some of them on yourself.",
+ "card": "What zero-knowledge really means, where iCloud gives it to you, and how to check a vault app's claim.",
+ "quick": [
+  "<strong>Zero-knowledge</strong> = the provider stores your data but holds no key that opens it.",
+  "iCloud gives it only with <strong>Advanced Data Protection</strong> on, and not for every category.",
+  "<strong>Check a vault app</strong> by its recovery design: if support can reset your pattern, they can read your files."
+ ],
+ "faq": [
+  [
+   "Is iCloud zero-knowledge by default?",
+   "No. Apple's standard data protection keeps iCloud encryption keys in Apple data centers, so Apple can help with recovery. Advanced Data Protection is the optional setting that moves most categories to end-to-end encryption."
+  ],
+  [
+   "Does Advanced Data Protection cover everything in iCloud?",
+   "No. Apple lists iCloud Backup, Photos, Notes, iCloud Drive and others as protected. Shared Albums and \"anyone with the link\" sharing stay outside end-to-end encryption even with it on."
+  ],
+  [
+   "Is Hidy Vault zero-knowledge?",
+   "By design, yes: your pattern plus a device secret in the iPhone Keychain derive the key, and Hidy runs no server that stores vaults. But Hidy has not had an independent cryptographic audit, so treat that as a design claim, not a verified one."
+  ],
+  [
+   "Can I get my files back if I forget my Hidy pattern?",
+   "Only with that vault's 12-word recovery phrase. Hidy cannot reset a forgotten pattern, which is the same reason it cannot read your vault."
+  ],
+  [
+   "Does zero-knowledge encryption protect a phone someone is holding?",
+   "No. It protects data at rest on a server. An unlocked phone with the vault open shows readable files on screen, so lock behavior matters just as much."
+  ]
+ ],
+ "related": [
+  "/guides/end-to-end-encryption-photos/",
+  "/guides/icloud-e2e-photo-storage/",
+  "/features/pattern-encryption/",
+  "/guides/are-photo-vault-apps-safe/"
+ ],
+ "sources": [
+  [
+   "Apple: iCloud data security overview",
+   "https://support.apple.com/en-us/102651"
+  ],
+  [
+   "Apple: Advanced Data Protection for iCloud",
+   "https://support.apple.com/en-us/108756"
+  ],
+  [
+   "Apple: Stolen Device Protection",
+   "https://support.apple.com/en-us/120340"
+  ],
+  [
+   "Apple: iCloud Photos",
+   "https://support.apple.com/en-us/108782"
+  ]
+ ],
+ "order": 30,
+ "published": "2026-12-02",
+ "updated": "2026-12-02"
+}
+---
+<h2>What does zero-knowledge encryption actually mean?</h2>
+<p>Zero-knowledge means the company storing your data has no way to read it. The encryption keys live on your devices, derived from something only you know. The server holds ciphertext and nothing that opens it.</p>
+<p>The practical test is recovery. If a provider can reset your password and hand your files back, it holds a key. That is convenient, and it is not zero-knowledge. If a provider genuinely cannot reset anything, a lost key means lost data. Both models are honest. The problem is when a product claims the first and behaves like the second, or the reverse.</p>
+<p>Zero-knowledge is also narrower than people expect. It describes data at rest on a server. It says nothing about an unlocked phone in someone's hand, a screenshot, or a file you shared out.</p>
+
+<h2>Where does iCloud give you zero-knowledge encryption?</h2>
+<p>Not by default. Apple's standard data protection encrypts iCloud data, but the keys sit in Apple data centers so Apple can help with account recovery. Only certain categories are end-to-end encrypted out of the box.</p>
+<p>Advanced Data Protection changes that for most of the account. Apple says it end-to-end encrypts most iCloud data, including iCloud Backup, Photos and Notes, and that only your trusted devices hold the keys. To turn it on:</p>
+<ol>
+<li>Open Settings and tap your name.</li>
+<li>Tap iCloud, then Advanced Data Protection.</li>
+<li>Tap Turn On Advanced Data Protection and follow the steps.</li>
+<li>If you have no recovery contact or recovery key, set up Account Recovery when asked.</li>
+</ol>
+<p>Two caveats matter. First, it applies to the whole account, so every device signed in needs a recent enough OS. Second, some things stay outside it. Apple says Shared Albums and "anyone with the link" sharing are not end-to-end encrypted even with Advanced Data Protection on.</p>
+<p>Even inside Photos, Apple notes that some metadata stays under standard protection, including the raw byte checksum and whether an item is marked favorite, hidden or deleted. So "zero-knowledge iCloud Photos" is close to true with the setting on, not exactly true.</p>
+
+<h2>What about the rest of the iPhone?</h2>
+<p>Several Apple features reduce what leaves the device or who can act on it. None of them is zero-knowledge encryption, but they belong in the same conversation.</p>
+<ul>
+<li><strong>Stolen Device Protection</strong> (iOS 17.3 or later) must be on before a loss. Away from familiar locations, some actions need Face ID or Touch ID with no passcode fallback, and some security changes wait an hour.</li>
+<li><strong>Lockdown Mode</strong> narrows attack surface for people at elevated risk. It is a hardening switch, not an encryption model.</li>
+<li><strong>iCloud Private Relay</strong> hides your IP address from websites in Safari. It protects browsing metadata, not stored files.</li>
+</ul>
+<p>Each one is worth enabling for its own reason. None of them makes Apple unable to read your photo library. Only Advanced Data Protection does that, and only for the categories Apple lists.</p>
+
+<h2>How do you check a vault app's zero-knowledge claim?</h2>
+<p>Marketing pages are easy to write. The design is harder to fake. Ask these questions before you trust a photo vault with anything.</p>
+<ol>
+<li><strong>Can support reset your passcode?</strong> If yes, they can reach your data. That is not zero-knowledge, whatever the page says.</li>
+<li><strong>Where is the key derived from?</strong> A pattern or password alone is weaker than one combined with a secret stored on the device.</li>
+<li><strong>What does the recovery phrase do?</strong> A phrase that reopens your vault is fine. A phrase the company also holds is not.</li>
+<li><strong>Does the app run its own server for vaults?</strong> A server that stores ciphertext is acceptable. A server that stores keys is not.</li>
+<li><strong>Has anyone independent checked the code?</strong> No audit is not proof of a flaw. It does mean the claim rests on the developer's word.</li>
+</ol>
+<p>Our own answers, for comparison, are on the <a href="/features/pattern-encryption/">pattern encryption</a> page. Hidy derives the key from your pattern plus a device secret in the iPhone Keychain, and runs no Hidy server that stores vaults. Hidy cannot reset a forgotten pattern. That is the cost of the design, and it is also the evidence for it.</p>
+
+<h2>What Hidy Vault does and does not claim</h2>
+<p>Hidy is an encrypted vault for iPhone, on the App Store. AES-256-GCM encrypts file contents, file names, thumbnails, folders and notes, and large videos are encrypted in authenticated chunks. Each valid pattern opens its own vault, so one phone can hold several separate spaces.</p>
+<p>Recovery is per vault. A 12-word phrase, shown once, reopens that vault if the pattern is forgotten and opens its encrypted backups on any iPhone. iCloud backup is encrypted on the iPhone before upload and stored in your own iCloud. The phrase is the only way back in, which is what makes the design zero-knowledge in practice.</p>
+<p>What Hidy does not claim: an independent cryptographic audit. There isn't one yet. If that matters to you, weigh it honestly against the alternatives rather than against a marketing line.</p>
+
+<h2>Where zero-knowledge stops helping</h2>
+<p>This is the section most pages skip. Encryption at rest does not cover everything.</p>
+<ul>
+<li><strong>An open vault is readable on screen.</strong> Hidy locks when the app goes to the background and covers the app switcher, but while a vault is open, someone looking over your shoulder sees the files.</li>
+<li><strong>Storage metadata is visible.</strong> Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.</li>
+<li><strong>Sharing creates a readable copy.</strong> A file shared out of Hidy is readable by the recipient. Encryption protected it inside the vault, not after.</li>
+<li><strong>Backups depend on the phrase.</strong> Lose the 12 words and the pattern, and the backup is gone. That is the design working as intended.</li>
+<li><strong>iCloud has gaps too.</strong> Shared Albums stay outside end-to-end encryption, and some Photos metadata stays under standard protection even with Advanced Data Protection on.</li>
+</ul>
+<p>Zero-knowledge encryption answers one question well: can the company read my files? It does not answer who is holding your phone right now. For that, read <a href="/guides/are-photo-vault-apps-safe/">how to check a vault app</a>, and start with <a href="{{app}}">Hidy Vault</a> if the design above fits how you want to work.</p>
