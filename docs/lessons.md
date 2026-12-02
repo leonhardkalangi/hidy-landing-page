@@ -3,28 +3,28 @@
 Maintained by scripts/seo-loop.mjs from claims the reviewer removed; fed into the writer's prompt.
 Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit by hand.
 
-- Don't name a button, menu item or UI path for deleting photos, clearing Recently Deleted or removing items in bulk; only use Select > More > Hide for several items.
-- Don't name a button, menu item or UI path for locking, unlocking, removing or turning off a lock on an app, document, PDF, note or Pages file.
-- Don't name a button, menu item or UI path for checking which app is using the camera or microphone, such as Control Center indicators.
-- Don't name a button, menu item or UI path for turning off notification previews, changing the device passcode, or setting up, starting or ending Guided Access.
-- Don't name or describe any Apple privacy or safety feature, setting or reset flow that is not in the allowed Apple facts, such as Safety Check or Emergency Reset.
-- Don't claim which apps can or cannot be locked or hidden, or that a limit applies to a named app such as Files or Photos.
-- Don't claim what Remove from Home Screen, offload, delete or reinstall does to an app, its data, its placement or its findability.
-- Don't claim what Apple's documentation or support pages do or do not describe, cover or mention.
-- Don't claim what Apple can or cannot read, decrypt, access or hand over, including for iCloud Photos, the Hidden album, Hidy's CloudKit backups or under legal requests.
-- Don't claim how iCloud data or iCloud Photos is encrypted in transit, at rest or end-to-end, or what changes when Advanced Data Protection is turned on or off.
-- Don't claim what turning iCloud Photos on or off does to photos on the device or in the iCloud account.
-- Don't claim what deleting a photo or app does to iCloud Photos copies, other devices, or the app's local or iCloud data.
-- Don't claim what happens to Hidy's iCloud backups or vaults when Hidy is deleted, reinstalled or offloaded from the iPhone.
-- Don't claim how the Hidden album lock authenticates or what it protects (passcode, encryption, file location, storage).
-- Don't claim that the Hidden album lock can be turned off, re-enabled or changed in Photos settings, or how quickly.
-- Don't claim that hidden photos are excluded from, or included in, import to a Mac, PC or any other device.
-- Don't claim who can reach hidden photos through iCloud Photos, iCloud.com, another device, the Apple Account, trusted devices or account sign-in.
-- Don't claim that hidden photos count toward iCloud storage or what happens to their size, metadata or library placement.
-- Don't claim that the hidden state or hidden status syncs through iCloud as a mechanism.
-- Don't claim that Notes with attachments (video, audio, PDFs, documents) can be locked, or name a button or path for locking a note.
-- Don't claim what Advanced Data Protection requires, how it is enabled, or what happens if recovery keys or contacts are lost.
-- Don't claim iCloud Backup encryption or key custody under standard data protection.
-- Don't claim how on-device photos are protected beyond the allowed facts (e.g. passcode plus iOS file encryption).
-- Don't claim specific file sizes or storage numbers unless they appear in the allowed facts.
-- Don't claim what a computer local backup or device backup includes or excludes.
+- Don't name any button, menu item or UI path for importing from Photos, choosing import quality, confirming an import, or turning off Hidy's delete offer; only use the flows named in the allowed facts.
+- Don't name any Settings, Screen Time, App Store or Privacy path, button or toggle that is not in the allowed facts, including reviewing or changing app permissions later.
+- Don't claim what a real or disguised calculator app asks for, needs, or would never request, such as Photos, camera, microphone, contacts or a passcode.
+- Don't claim that a permission prompt or the absence of one indicates what an app is or does, or that a disguise app asks for nothing until unlocked.
+- Don't claim how a fake calculator vault is unlocked, or that a pattern or code opens a hidden space behind it.
+- Don't claim that a disguised app can copy an icon or name, or that a disguised icon changes the name under the icon.
+- Don't claim how Apple's Calculator appears in the App Store, purchase history or listings, or that it is listed under Apple or shows a developer name.
+- Don't name Calculator UI controls or modes, or claim which Calculator modes Apple documents.
+- Don't claim what Apple's documentation or Apple's pages cover or describe.
+- Don't claim what Screen Time restrictions or passcodes do, who can change them, or how they affect apps already installed.
+- Don't claim what happens to existing items when import quality is changed, or that a setting only affects new imports.
+- Don't claim a workflow that removes location in Photos and then imports as Original, or that location can be stripped while the file is kept whole.
+- Don't claim pixel dimensions, megapixel counts or file sizes of iPhone photos or of Hidy's optimized files.
+- Don't name a Files app information panel or any UI path for inspecting a file's details.
+- Don't claim what file Hidy receives from Photos when Optimize Storage is on, or that it may be a smaller device version.
+- Don't claim Hidy's encryption does or does not re-encode, recompress or alter the file.
+- Don't claim whether the Hidden album or hidden photos are encrypted, or how they are stored on the device.
+- Don't claim that hidden photos can be found, recovered or accessed with tools or by someone with device access.
+- Don't claim that unhiding and deleting removes photos from the Hidden album or any other iOS behaviour beyond the allowed facts.
+- Don't claim that the iPhone passcode alone is enough to open the Hidden album or Recently Deleted.
+- Don't claim that the Photos app cannot be deleted, or what happens to the Photos app when deleted.
+- Don't claim that Hidy can be installed or downloaded, or give any onboarding step such as installing the app; say only that it is coming to the App Store.
+- Don't claim what the iPhone Keychain or iCloud Keychain stores, syncs, encrypts or how it is protected, or name any Passwords or Keychain setting, button or path.
+- Don't claim how the Passwords app unlocks, what it requires to open, who can open it, or that it is the front door to iCloud Keychain.
+- Don't claim Apple's password or passkey sharing behaviour, shared password groups, or that sharing goes through iCloud Keychain.

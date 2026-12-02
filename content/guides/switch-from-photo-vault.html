@@ -1,0 +1,112 @@
+---
+{
+ "title": "Switch from a Photo Vault App on iPhone: Safe Move",
+ "description": "Moving from a photo vault app to Hidy Vault? Export your files, import them, verify, then delete the old app. Steps, limits, and what to check first.",
+ "h1": "How to switch from a photo vault app on iPhone",
+ "lead": "Export your files from the old vault to Files, import them into a new Hidy vault, check they open, then delete the old app. Do not delete the old app first: its data goes with it.",
+ "card": "Move files out of an old vault app and into Hidy without losing them.",
+ "quick": [
+  "<strong>Export first:</strong> save the old vault's files to Files or iCloud Drive before you delete anything.",
+  "<strong>Import into Hidy:</strong> any file from Files, photos and videos from Photos, plus notes and folders.",
+  "<strong>Delete the old app last:</strong> deleting an app removes its data from the iPhone."
+ ],
+ "faq": [
+  [
+   "Will I lose my photos if I delete the old vault app?",
+   "Yes, if they only exist inside that app. Apple says deleting an app removes the app and its data from the iPhone. Export and verify first."
+  ],
+  [
+   "Can Hidy open the old app's backup file?",
+   "No. Hidy restores only its own encrypted backups, using that vault's 12-word recovery phrase. Export the old app's files as normal files instead."
+  ],
+  [
+   "Does Hidy have Face ID unlock?",
+   "No. You unlock by drawing a pattern on a 5×5 grid. Each valid pattern opens its own vault."
+  ],
+  [
+   "What happens to the originals in Photos after import?",
+   "Hidy offers to delete them. iOS asks you to confirm and keeps them in Recently Deleted up to 30 days. You can turn the offer off in Settings."
+  ],
+  [
+   "Is Hidy on the App Store yet?",
+   "Not yet. Hidy Vault is coming to the App Store for iPhone on iOS 16 or later."
+  ]
+ ],
+ "related": [
+  "/guides/move-photos-to-vault-app/",
+  "/guides/does-deleting-vault-app-delete-photos/",
+  "/guides/are-photo-vault-apps-safe/",
+  "/guides/backup-and-recovery/"
+ ],
+ "sources": [
+  [
+   "Apple: Delete or hide photos and videos on iPhone",
+   "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+  ],
+  [
+   "Apple: Delete an app on iPhone",
+   "https://support.apple.com/guide/iphone/remove-or-delete-apps-iph248b543ca/ios"
+  ],
+  [
+   "Apple: iCloud Photos",
+   "https://support.apple.com/en-us/108782"
+  ]
+ ],
+ "order": 30,
+ "published": "2026-12-01",
+ "updated": "2026-12-01"
+}
+---
+<h2>Why switch at all?</h2>
+<p>Most people switch for one of three reasons. The old app wants a subscription for basics. It shows ads or asks for permissions that feel wrong. Or you no longer trust how it stores your files.</p>
+<p>Hidy Vault is an encrypted vault for iPhone. You unlock it by drawing a pattern on a 5×5 grid, with at least 6 different dots. Each valid pattern opens its own vault. Files, file names, thumbnails, folders and notes are encrypted with AES-256-GCM. There is no Hidy account and no Hidy server that stores vaults.</p>
+<p>That is the pitch. The rest of this page is the move itself, including the parts that can go wrong.</p>
+
+<h2>Before you touch anything: make a copy</h2>
+<p>Do not delete the old app until you have a copy of its files somewhere else. Apple says deleting an app removes the app and its data from the iPhone. If those photos exist only inside the old vault, they go with it.</p>
+<ol>
+<li>Open the old vault app and find its export option. Most vault apps can save files out to Files or iCloud Drive, or share them one by one.</li>
+<li>Save everything you care about into a folder in Files or iCloud Drive. Give it a clear name, like "old vault export".</li>
+<li>Open a few of the exported files to confirm they are real photos and videos, not placeholders.</li>
+<li>If the old app has its own backup file, keep that too. It may be the only way back if an export was incomplete.</li>
+</ol>
+<p>If the old app cannot export at all, stop here. You may need to move files out one at a time, or keep the old app until you have done that.</p>
+
+<h2>Set up the new vault in Hidy</h2>
+<p>Hidy Vault is coming to the App Store. Once you have it, open the app and draw a pattern on the 5×5 grid. That pattern opens a vault. Draw a different valid pattern and you get a different, empty vault, saved once you add the first item.</p>
+<p>There is no list of vaults and no wrong-pattern message. That is deliberate: someone holding your phone cannot tell how many vaults exist. It also means you need to remember which pattern belongs to which vault.</p>
+<p>Before you import a large library, set up the vault's recovery phrase. It is 12 words, shown once. It reopens the vault if you forget the pattern, and it opens that vault's encrypted backups on any iPhone. Hidy cannot reset a forgotten pattern, so this step matters.</p>
+
+<h2>Import your files</h2>
+<p>Hidy takes files in three ways:</p>
+<ul>
+<li><strong>Photos and videos from Photos.</strong> Use this for anything already in your camera roll.</li>
+<li><strong>Any file from Files.</strong> Use this for the export folder you just made.</li>
+<li><strong>Plain-text notes and folders.</strong> Folders keep their files if you later remove the folder.</li>
+</ul>
+<p>For the export folder, import from Files. For photos still in Photos, import from Photos. You can mix both into the same vault.</p>
+<p>Hidy asks you to choose an import quality. <strong>Optimized</strong> is the default: smaller files (HEIC or JPEG, up to 3,024 px) and location data removed from photos and videos. <strong>Original</strong> keeps files exactly as they are. If optimizing fails, the original is stored.</p>
+<p>If location matters to you, Optimized is the simpler path. If you need the file untouched, choose Original and read <a href="/features/location-removal/">location removal</a> for what that choice means.</p>
+
+<h2>Check the import before you delete the old app</h2>
+<p>Open the new vault and look through it. Open a few photos, a video, and any document. Documents preview inside Hidy. If something is missing, go back to the export folder and import it again.</p>
+<p>Then set up backup. Each vault can have its own iCloud backup, encrypted on the iPhone before upload and stored in your own iCloud. You need the recovery phrase first. You can also export a backup file to Files, iCloud Drive or AirDrop.</p>
+<p>Only after the files open and a backup exists should you delete the old app. Apple says deleting an app removes the app and its data from the iPhone.</p>
+
+<h2>What Hidy does not do</h2>
+<ul>
+<li><strong>No Face ID or Touch ID unlock.</strong> The pattern is the way in.</li>
+<li><strong>No working fake calculator.</strong> Hidy Pro offers disguised icons (Calculator, Notes, Weather, Tasks), but the name under the icon stays "Hidy Vault".</li>
+<li><strong>No independent cryptographic audit yet.</strong> The encryption is built in, but no outside firm has reviewed it.</li>
+<li><strong>No reading of other apps' backups.</strong> Hidy restores only its own backups, with that vault's phrase.</li>
+<li><strong>No protection while a vault is open.</strong> An open vault is readable on screen. Hidy locks when the app goes to the background and covers the app switcher, but a person looking at your screen sees what you see.</li>
+</ul>
+<p>Someone examining the app's storage can see approximate file sizes and the number of vault folders. They cannot see contents or names.</p>
+
+<h2>Free, Pro, and what you actually need</h2>
+<p>Free covers 3 vaults, 100 photos and 10 videos per vault, plus documents, notes, recovery, backups, the camera and on-device encryption. Pro adds unlimited vaults, photos and videos, sync across devices, sharing a vault, a decoy vault and disguised icons. Web prices are $1.99 per week, $19.99 per year with a 7-day trial for eligible users, or $39.99 lifetime. App Store prices may differ.</p>
+<p>If you are moving a large library, the free photo limit will be the first wall you hit. Check your count before you commit to a plan.</p>
+
+<h2>If you are switching because of a bad experience</h2>
+<p>Two habits carry over from any old app. First, keep a backup you can open without the app. Second, do not uninstall Hidy to troubleshoot: local vaults and the Keychain secret can be lost. Use the recovery phrase and the backup instead.</p>
+<p>For a wider checklist before trusting any vault app, see <a href="/guides/are-photo-vault-apps-safe/">are photo vault apps safe</a>. For the import step in more detail, see <a href="/guides/move-photos-to-vault-app/">move photos into a vault app</a>. When you are ready to start fresh, <a href="{{app}}">Hidy Vault</a> is the app this guide is written for.</p>
