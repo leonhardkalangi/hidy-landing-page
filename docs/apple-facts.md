@@ -90,3 +90,9 @@ support.apple.com citation. Cite the URL in "sources".
   Explorer > iCloud Photos or iCloud.com (https://support.apple.com/en-us/108994).
 - NOT in these facts (do not claim): what happens to photos on the iPhone when iCloud Photos is
   turned off on that one device, or any "Remove from iPhone" / "Download Photos & Videos" choice.
+
+## Added 2026-12-03 (support.apple.com/en-us/102651 data table)
+- Photos: standard data protection = encrypted in transit and on server, keys stored by Apple. Advanced Data
+  Protection = end-to-end, keys on trusted devices.
+- Even with Advanced Data Protection, some Photos metadata stays under standard protection, including the raw
+  byte checksum and whether an item is marked favorite, hidden or deleted.

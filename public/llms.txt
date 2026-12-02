@@ -6,7 +6,7 @@ Full text of every page in one file: https://hidyapp.com/llms-full.txt
 
 ## Core pages
 
-- [Hidy Vault | Encrypted photo and document vault for iPhone](https://hidyapp.com/): Keep photos, videos, documents and notes in encrypted iPhone vaults. Pattern access, recovery phrases, optional iCloud backups and private sharing.
+- [Hidy Vault: Encrypted Photo Vault for iPhone, No Account](https://hidyapp.com/): Hide photos, videos and documents in encrypted iPhone vaults opened by a pattern you draw. No account. Free to start, or $39.99 once for Pro.
 - [How Hidy Vault protects your files | Hidy Vault](https://hidyapp.com/security/): Understand Hidy Vault encryption, Keychain storage, optional iCloud copies and the limits of sharing.
 - [Support | Hidy Vault](https://hidyapp.com/support/): Help and information for Hidy Vault on iPhone.
 - [Privacy policy | Hidy Vault](https://hidyapp.com/privacy/): Hidy Vault privacy policy: what the app stores on your iPhone, what optional iCloud features send to Apple, and why there are no accounts or analytics.
@@ -73,7 +73,7 @@ Full text of every page in one file: https://hidyapp.com/llms-full.txt
 - [Are hidden photos saved to iCloud?](https://hidyapp.com/guides/are-hidden-photos-saved-to-icloud/): Yes. Hidden photos sync to iCloud Photos like any other photo, and they count in your iCloud storage. Here is what hiding does and does not change.
 - [Are photo vault apps safe? 7 checks before you trust one](https://hidyapp.com/guides/are-photo-vault-apps-safe/): How to tell whether a photo vault app is safe: on-device encryption, who holds the key, backups, ads and trackers, account requirements and honest limits.
 - [Back up and recover a Hidy Vault](https://hidyapp.com/guides/backup-and-recovery/): How Hidy Vault recovery phrases, encrypted backup files and iCloud backup work together.
-- [Can Apple see hidden photos on iPhone?](https://hidyapp.com/guides/can-apple-see-hidden-photos/): Apple's docs don't say hidden photos are encrypted from Apple. With iCloud Photos on, hidden photos sync to your devices. What the Hidden album hides.
+- [Can Apple see hidden photos on iPhone?](https://hidyapp.com/guides/can-apple-see-hidden-photos/): With standard iCloud protection Apple holds the keys to your photos, hidden ones too. Advanced Data Protection changes that, with one catch.
 - [Delete photos from iPhone but keep them in iCloud](https://hidyapp.com/guides/delete-photos-iphone-keep-icloud/): With iCloud Photos on, deleting a photo deletes it everywhere. Here is how to free up iPhone space and keep the originals in iCloud, plus the 30-day traps.
 - [Does deleting a vault app delete your photos?](https://hidyapp.com/guides/does-deleting-vault-app-delete-photos/): Deleting a vault app removes its local data from your iPhone, but not photos in the Photos app or data it stored in iCloud. What happens to your files.
 - [End-to-end encryption for photos on iPhone](https://hidyapp.com/guides/end-to-end-encryption-photos/): Turn on Advanced Data Protection to get end-to-end encrypted iCloud Photos. What it covers, what it needs, and what it does not protect.
@@ -94,7 +94,7 @@ Full text of every page in one file: https://hidyapp.com/llms-full.txt
 - [How to lock photos on iPhone in 2026: 3 ways compared](https://hidyapp.com/guides/lock-photos-iphone/): How to lock photos on iPhone and how to lock the Photos app: the Hidden album, Face ID app lock, or an encrypted vault, and what your passcode still opens.
 - [Metadata cleaner app: remove C2PA on iPhone](https://hidyapp.com/guides/metadata-cleaner-app-remove-c2pa/): No Apple setting strips C2PA metadata. See what iPhone Photos can remove (location), what it can't, and how a vault app keeps files out of the library.
 - [How to move photos into a vault app on iPhone](https://hidyapp.com/guides/move-photos-to-vault-app/): Move photos and videos from your iPhone library into an encrypted vault, delete the originals, and empty Recently Deleted so no copy is left behind.
-- [One-time payment photo vault for iPhone](https://hidyapp.com/guides/one-time-payment-photo-vault/): Why a one-time payment photo vault beats subscriptions, what lifetime plans really cover, and how Hidy Vault's $39.99 lifetime option works.
+- [One-time payment photo vault for iPhone](https://hidyapp.com/guides/one-time-payment-photo-vault/): Hidy Vault Pro is a $39.99 one-time purchase on the US App Store, with no monthly fee. See what is free, what lifetime adds and where it stops.
 - [Password album sharing on iPhone: photos or passwords?](https://hidyapp.com/guides/password-album-sharing/): Password album sharing usually means a shared photo album or a shared password group. Here is what each one protects, what it leaks, and how to share safely.
 - [How to password protect a PDF on iPhone](https://hidyapp.com/guides/password-protect-pdf-iphone/): Lock a PDF on iPhone with a password in the Files app, keep an unlocked copy first, and know what the lock does and does not protect.
 - [Pattern lock vs PIN vs Face ID on iPhone](https://hidyapp.com/guides/pattern-lock-vs-pin-vs-face-id/): iPhone has no Android-style pattern lock. Compare PIN, alphanumeric passcode and Face ID, plus Hidy Vault's pattern unlock for encrypted files.

@@ -19,7 +19,7 @@ const PUB = path.join(ROOT, "public");
 const CONTENT = path.join(ROOT, "content");
 const SITE = "https://hidyapp.com";
 const AUTHOR = { "@type": "Organization", name: "Hidy", url: `${SITE}/` };
-const PUBLISHER = { "@type": "Organization", name: "Hidy", url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/brand/hidy-icon.png` } };
+const PUBLISHER = { "@type": "Organization", name: "Hidy", url: `${SITE}/`, logo: { "@type": "ImageObject", url: `${SITE}/brand/hidy-icon-512.png` } };
 
 const SECTIONS = {
   features: {
@@ -149,7 +149,7 @@ ${list("compare")}
 }
 
 function head({ title, description, url, type = "article", jsonld, image }) {
-  const img = image || `${SITE}/brand/hidy-icon.png`;
+  const img = image || `${SITE}/assets/cards/site-og.jpg`;
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -161,14 +161,14 @@ function head({ title, description, url, type = "article", jsonld, image }) {
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${url}">
 <link rel="icon" href="/favicon.png">
-<link rel="apple-touch-icon" href="/brand/hidy-icon.png">
+<link rel="apple-touch-icon" href="/brand/hidy-icon-180.png">
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="Hidy Vault">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${SITE}${url}">
 <meta property="og:image" content="${img}">
-<meta name="twitter:card" content="${image ? "summary_large_image" : "summary"}">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
 <script src="/vault-theme.js"></script>
 <link rel="stylesheet" href="${CSS_HREF}">
@@ -255,7 +255,7 @@ ${p.sources.map(([label, href]) => `<li><a href="${esc(href)}">${esc(label)}</a>
       "@type": p.section === "tools" ? "WebApplication" : "Article",
       ...(p.section === "tools"
         ? { name: p.h1, applicationCategory: "UtilitiesApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, url: `${SITE}${p.url}` }
-        : { headline: p.h1, description: p.description, datePublished: p.published || p.updated, dateModified: p.updated, author: AUTHOR, publisher: PUBLISHER, mainEntityOfPage: `${SITE}${p.url}`, image: og ? `${SITE}${og}` : `${SITE}/brand/hidy-icon.png` }),
+        : { headline: p.h1, description: p.description, datePublished: p.published || p.updated, dateModified: p.updated, author: AUTHOR, publisher: PUBLISHER, mainEntityOfPage: `${SITE}${p.url}`, image: og ? `${SITE}${og}` : `${SITE}/brand/hidy-icon-512.png` }),
     },
     {
       "@type": "BreadcrumbList",

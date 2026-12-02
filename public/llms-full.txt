@@ -20,15 +20,15 @@ Quick answer:
 
 Someone glancing at your Home Screen notices a padlock or a vault icon. A disguised icon removes that hint. It's a small layer of privacy against curiosity, not against a determined search.
 
-## The four icons
+## The four disguise icons
 
-- Calculator
+These are the actual icons in the app, next to the default one:
 
-- Notes
-
-- Weather
-
-- Tasks
+Default
+Calculator
+Notes
+Weather
+Tasks
 
 Choose one in Settings, or go back to the default blue Hidy icon at any time.
 
@@ -41,6 +41,10 @@ Choose one in Settings, or go back to the default blue Hidy icon at any time.
 - Doesn't need to: opening Hidy still needs a vault's pattern, and the files are encrypted whatever the icon looks like.
 
 To keep the icon off the Home Screen entirely, iOS 18 and later can hide and lock an app you downloaded: touch and hold the icon, then choose Require Face ID and Hide (Apple: Lock or hide an app). See how to hide a vault app on iPhone.
+
+## Decoy app icons or a decoy vault?
+
+People search for decoy app icons for two different jobs. A disguised icon changes how Hidy looks on the Home Screen. A decoy vault is about what happens if someone makes you open it: drawing its pattern permanently deletes every other vault on that iPhone. Read that page before using it, because there is no undo.
 
 ## Why not a fake calculator?
 
@@ -923,7 +927,7 @@ A: No, sharing a vault is part of Pro.
 # Hidy Vault vs the iPhone Hidden album
 URL: https://hidyapp.com/compare/hidy-vs-apple-hidden-album/
 Section: Compare
-Updated: 2026-11-27
+Updated: 2026-12-03
 
 The Hidden album is free, built in and good at keeping photos out of a casual scroll. It unlocks with your iPhone passcode and stays in your photo library. Hidy Vault keeps encrypted copies outside the library, behind a pattern your passcode doesn't open.
 
@@ -2262,6 +2266,8 @@ Quick answer:
 
 - Your Apple Account settings, including where your photos sync.
 
+Searching for a password on an album? Here is what password album sharing on iPhone really offers.
+
 ## Where the real problem is
 
 Almost every built-in lock on iPhone falls back to the same passcode. That's convenient for you and for anyone you've told it to. To keep something private from a person who knows the passcode, it has to sit behind a different secret.
@@ -3358,82 +3364,67 @@ If you plan to uninstall, check whether deleting the app deletes your photos fir
 # Can Apple see hidden photos on iPhone?
 URL: https://hidyapp.com/guides/can-apple-see-hidden-photos/
 Section: Guides
-Updated: 2026-11-19
+Updated: 2026-12-03
 
-Apple's documentation does not say the Hidden album encrypts photos from Apple. With iCloud Photos on, a hidden photo is still in your iCloud Photos library and syncs as hidden to your other devices. Hiding is a display setting, not a privacy lock against Apple.
+If iCloud Photos is on with standard data protection, Apple holds the encryption keys for your photos, including hidden ones. With Advanced Data Protection on, the photos are end-to-end encrypted, although the note that a photo is marked hidden stays under standard protection.
 
 Quick answer:
-- Hiding is not encryption. Apple's docs describe the Hidden album as a place photos move to, not as a way to make them unreadable to Apple.
-- iCloud Photos: hidden photos stay in your library and sync as hidden to your other devices signed in to the same Apple Account.
-- Locked by default: iOS 16+ locks the Hidden album with Face ID, Touch ID or passcode. That lock is for people holding your phone.
+- Hiding is not encryption. The Hidden album changes where a photo appears. It does not add a new key.
+- Standard iCloud protection (the default): Photos are encrypted in transit and on Apple's servers, and Apple stores the keys.
+- Advanced Data Protection: Photos become end-to-end encrypted, with keys only on your trusted devices.
+- The catch: some details, including whether an item is marked hidden, stay under standard protection even then.
 
-## What does the Hidden album actually do?
+## Standard protection or Advanced Data Protection?
 
-Apple's documentation is specific about what hiding changes. A hidden photo moves out of the Library, out of other albums and out of the Photos widget. It lives in the Hidden album instead. That is a display change inside Photos.
+The answer depends on one account setting, not on the Hidden album. Apple publishes a table of what each setting protects:
 
-Apple does not describe hiding as encryption. Nothing in the Hidden album documentation says a hidden photo becomes unreadable to Apple or to anyone else who can reach your library.
+iCloud PhotosStandard data protection (default)Advanced Data Protection (optional)
 
-So the honest answer to "can Apple see hidden photos" is: Apple's public documentation does not say. It describes where the photo appears, not who can read it. Anyone who tells you a firm yes or no is going beyond what Apple has published.
+Photo encryptionIn transit and on serverEnd-to-end
+Who holds the keysAppleYour trusted devices
+Marked hidden, favorite or deletedStandard protectionStill standard protection
 
-## What happens when iCloud Photos is on?
+Apple holding the keys does not mean a person at Apple is looking at your photos. It means the protection by itself does not rule out Apple decrypting them.
 
-This is where the question gets practical. Apple says iCloud Photos keeps every photo and video in iCloud, and a change on one device changes on the others. Apple also says that with iCloud Photos, a photo hidden on one device is hidden on your other devices.
+## How to turn on Advanced Data Protection
 
-That tells you two things. First, the hidden photo is still part of your iCloud Photos library. Second, the hidden state travels with it to your other devices signed in to the same Apple Account.
+- Open Settings and tap your name.
 
-What Apple does not say is how that data is encrypted, what keys are involved, or what Apple can access. The iCloud data security overview describes the general model: standard data protection is the default, and only certain categories are end-to-end encrypted. It does not list the Hidden album as one of them.
+- Tap iCloud, then Advanced Data Protection.
 
-## Does Advanced Data Protection change the answer?
+- Tap Turn on and follow the steps. Apple asks you to set up a recovery contact or recovery key first.
 
-Advanced Data Protection is the optional setting that end-to-end encrypts most iCloud data, including iCloud Backup, Photos and Notes. Apple says only your trusted devices hold the keys, and not even Apple can access that data.
+It applies to the whole account, and access to your data on iCloud.com is off by default afterwards. Shared Albums are not end-to-end encrypted even with it on.
 
-That sounds like the answer. But read carefully. Apple's documentation describes Advanced Data Protection at the level of iCloud data categories. It does not publish a separate statement about the Hidden album under Advanced Data Protection. So you can say that Photos is covered by Advanced Data Protection. You cannot say, from Apple's docs, exactly how the Hidden album behaves under it.
+## What the Hidden album actually does
 
-The safer reading: if you want your photos covered by end-to-end encryption in iCloud, Advanced Data Protection is the setting Apple documents for that. The Hidden album is not.
-
-## Who can open the Hidden album on your phone?
-
-Apple says the Hidden album is locked by default on iOS 16 and later. It opens with Face ID, Touch ID or passcode. That lock is real, and it stops someone who picks up your unlocked phone from browsing your hidden photos.
-
-But the passcode is a fallback. Anyone who knows your iPhone passcode can open the Hidden album. That is the same passcode that unlocks the phone. If someone has it, the Hidden album lock does not add a second secret.
-
-You can also turn off Show Hidden Album in Settings, which removes the album from Photos. That hides the entrance, not the photos.
+A hidden photo moves out of the Library, other albums and the Photos widget, and appears in the Hidden album. On iOS 16 and later that album is locked by default and opens with Face ID, Touch ID or passcode. With iCloud Photos on, a photo hidden on one device is hidden on your other devices.
 
 ## What the Hidden album does not protect against
 
-- Your passcode. The Hidden album opens with the passcode, so anyone who knows it can get in.
+- Your passcode. Anyone who knows it can open the album.
 
-- iCloud Photos sync. A hidden photo is still in your library and appears as hidden on your other devices.
+- Sync. The photo is still part of your iCloud Photos library.
 
-- Apple's own access. Apple's documentation does not say what Apple can or cannot read from the Hidden album. Don't assume the album is a boundary.
+- The iCloud setting. Hiding does not change who holds the keys.
 
-## What to do if the Hidden album is not enough
+## If you want a photo outside Photos
 
-If your concern is someone holding your phone, the Hidden album plus a passcode only you know is a reasonable first step. If your concern is the photo leaving Photos entirely, the Hidden album is the wrong tool. It keeps the photo in the library.
+A separate encrypted vault is a different model. In Hidy Vault, you import a photo into a vault and the file is encrypted with AES-256-GCM on the iPhone. The vault opens with a pattern you draw, not your iPhone passcode. iCloud backup is optional and encrypted before upload.
 
-A separate encrypted vault is a different model. In Hidy Vault, you import a photo into a vault, and the file is encrypted with AES-256-GCM on the iPhone. The vault opens with a pattern you draw, not with your iPhone passcode. There is no Face ID unlock for Hidy itself, and no account.
+To keep the photo out of iCloud Photos too, delete the original after importing and empty Recently Deleted. Limits to know: an open vault is readable on screen, there is no independent cryptographic audit yet, and Hidy cannot reset a forgotten pattern. A recovery phrase is your way back.
 
-Hidy is honest about its own limits. An open vault is readable on screen. Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names. Hidy has no independent cryptographic audit yet. And if you forget your pattern, Hidy cannot reset it. A recovery phrase is the way back in.
-
-That is a different trade than the Hidden album. The Hidden album is fast and built in. A vault is a separate place with its own key. Neither one makes a photo invisible to everyone in every situation. Both are worth understanding before you rely on them.
-
-## The short version
-
-Apple's documentation does not say the Hidden album hides photos from Apple. It says hidden photos move out of the Library and into the Hidden album, that the album is locked by default, and that with iCloud Photos the hidden state syncs to your other devices. If you want end-to-end encryption for photos in iCloud, Apple documents Advanced Data Protection for that. If you want a photo out of Photos entirely, use a vault.
-
-For the setting that changes what Apple can access in iCloud Photos, read end-to-end encryption for photos.
-
-The same account-wide setting decides whether Apple can read your iCloud Photos, explained in iCloud Photos and end-to-end encryption.
+Related reading: end-to-end encryption for photos and iCloud Photos and end-to-end encryption.
 
 FAQ:
-Q: Does hiding a photo remove it from iCloud Photos?
-A: No. Apple's documentation says hidden photos move to the Hidden album and out of the Library, other albums and the Photos widget. It does not say hiding removes the photo from iCloud Photos.
 Q: Can Apple read my hidden photos?
-A: Apple's public documentation does not answer that question for the Hidden album. It describes the lock and the sync behavior, not what Apple can access. Treat any firm yes or no as unverified.
-Q: Does Advanced Data Protection change this?
-A: Apple says Advanced Data Protection end-to-end encrypts most iCloud data, including iCloud Backup, Photos and Notes. Apple's documentation does not spell out how the Hidden album behaves under it, so don't assume the album itself is the protection.
+A: Under standard data protection, Apple stores the keys for iCloud Photos, so the protection does not exclude Apple. With Advanced Data Protection on, Apple says only your trusted devices can decrypt your photos.
+Q: Does hiding a photo remove it from iCloud Photos?
+A: No. A hidden photo stays in your library, and with iCloud Photos it is hidden on your other devices too.
+Q: Does Apple know which photos I marked hidden?
+A: Apple lists whether an item is marked as hidden among the Photos metadata that stays under standard data protection, even with Advanced Data Protection.
 Q: Can someone with my passcode see hidden photos?
-A: Yes, if they have your passcode. Apple says the Hidden album unlocks with Face ID, Touch ID or passcode. A passcode alone is enough.
+A: Yes. The Hidden album unlocks with Face ID, Touch ID or the passcode.
 
 ---
 
@@ -3776,7 +3767,7 @@ A: They solve different problems. Advanced Data Protection protects iCloud data 
 # Forgot your vault pattern? What you can still do
 URL: https://hidyapp.com/guides/forgot-vault-pattern/
 Section: Guides
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 First, make sure it's really forgotten: a slightly different pattern opens an empty vault, not an error. If it is, choose the recovery-phrase option on Hidy's lock screen and enter the vault's 12 words. Without the pattern or the phrase, nobody can open that vault.
 
@@ -4466,7 +4457,7 @@ A: Hidy cannot reset a forgotten pattern. If you set up a recovery phrase for th
 # iCloud Photos and end-to-end encryption: what Apple actually does
 URL: https://hidyapp.com/guides/icloud-e2e-photo-storage/
 Section: Guides
-Updated: 2026-11-19
+Updated: 2026-12-03
 
 By default, iCloud Photos is encrypted but Apple holds the keys, so it is not end-to-end encrypted. Turning on Advanced Data Protection makes most iCloud data, including Photos, end-to-end encrypted. The Photos app has no separate end-to-end encryption switch.
 
@@ -5139,7 +5130,7 @@ A: Apple says server-side Apple Intelligence features have daily usage limits th
 # How to lock photos on iPhone in 2026: 3 ways compared
 URL: https://hidyapp.com/guides/lock-photos-iphone/
 Section: Guides
-Updated: 2026-11-16
+Updated: 2026-12-03
 
 To lock photos on iPhone, hide them: they move to the Hidden album, which iOS locks with Face ID by default. To lock them with something other than your iPhone passcode, move them into an encrypted vault app.
 
@@ -5165,6 +5156,8 @@ Two settings matter, both in Settings > Apps > Photos:
 - Show Hidden Album removes the album from view entirely when you turn it off.
 
 Source: Apple, Hide photos with the Hidden album and Delete or hide photos and videos on iPhone.
+
+Want to share instead of lock? Read about password album sharing on iPhone.
 
 ## 2. Lock the whole Photos app
 
@@ -5335,7 +5328,7 @@ A: Hidy does not claim to strip C2PA. Its Optimized import removes location data
 # How to move photos into a vault app on iPhone
 URL: https://hidyapp.com/guides/move-photos-to-vault-app/
 Section: Guides
-Updated: 2026-12-01
+Updated: 2026-12-03
 
 Moving photos into a vault takes three steps: import copies into the vault, delete the originals from Photos, and empty Recently Deleted. Skip the last two and the photos are still in your library.
 
@@ -5393,13 +5386,27 @@ A: The same steps work. The free plan holds 10 videos per vault; Pro removes the
 # One-time payment photo vault for iPhone
 URL: https://hidyapp.com/guides/one-time-payment-photo-vault/
 Section: Guides
-Updated: 2026-10-28
+Updated: 2026-12-03
 
-A one-time payment photo vault charges once and keeps working, with no weekly or yearly renewal. Hidy Vault Pro offers a $39.99 lifetime plan alongside weekly and yearly options.
+Yes, you can buy a photo vault once. Hidy Vault Pro Lifetime is a $39.99 one-time purchase on the US App Store, with no monthly fee. The free tier covers 3 vaults if you do not need more.
 
 Quick answer:
-- Lifetime plan: Hidy Vault Pro costs $39.99 once on the web; App Store prices may differ.
-- Free tier: 3 vaults, 100 photos and 10 videos per vault, encryption and backups included.
+- Lifetime: $39.99 once on the US App Store (checked 3 December 2026). Prices vary by country.
+- Subscriptions, if you prefer: $1.99 per week or $19.99 per year.
+- Free tier: 3 vaults, 100 photos and 10 videos per vault, with encryption and backups included.
+
+## Hidy Vault's prices
+
+PlanUS App Store priceRenews?What you get
+
+Free$0No3 vaults, 100 photos and 10 videos per vault, documents, notes, recovery, backups
+Weekly$1.99Every weekAll Pro features
+Yearly$19.99 (7-day trial for eligible users)Every yearAll Pro features
+Lifetime$39.99No, pay onceAll Pro features
+
+Pro means unlimited vaults, photos and videos, sync across devices, vault sharing, a decoy vault and disguised app icons. Lifetime costs about the same as two years of the yearly plan.
+
+Get Hidy Vault on the App Store
 
 ## What does "one-time payment" mean for a photo vault?
 
@@ -5417,21 +5424,15 @@ Most iPhone photo vaults sell subscriptions because storage and sync cost money 
 
 Read the plan page before you pay.
 
-## Hidy Vault's prices
-
-Hidy Vault is available on the App Store. Web prices for Pro are:
-
-PlanPriceBest for
-Free$03 vaults, 100 photos and 10 videos per vault
-Weekly$1.99Short-term use, like a trip or a move
-Yearly$19.99 (7-day trial for eligible users)Ongoing use without a big upfront cost
-Lifetime$39.99 oncePaying once and forgetting about it
-
-App Store prices may differ from these web prices.
-
 ## When a one-time price is the right choice
 
-Choose weekly or yearly if you need the vault for a short period, or if you want to test Pro features before committing.
+- Buy once if you expect to keep private files in a vault for more than two years.
+
+- Pay yearly if you want to try Pro with the 7-day trial first.
+
+- Pay weekly only for a short need, such as a trip or a phone move.
+
+- Stay free if 3 vaults with 100 photos and 10 videos each are enough.
 
 ## What the free tier already does
 
@@ -5467,9 +5468,11 @@ If you want to compare before paying, read are photo vault apps safe and the Kee
 
 FAQ:
 Q: Does Hidy Vault have a lifetime plan?
-A: Yes. Hidy Vault Pro is $39.99 as a one-time web purchase, next to $1.99 per week and $19.99 per year. App Store prices may differ.
+A: Yes. Hidy Vault Pro Lifetime is a one-time purchase of $39.99 on the US App Store. Prices in other countries differ.
+Q: Is there a photo vault with no monthly fee?
+A: Hidy Vault has a free tier with no fee at all, and a one-time Lifetime purchase for Pro. Neither renews.
 Q: What happens to my photos if I never pay?
-A: In Hidy, the free tier keeps working: 3 vaults, 100 photos and 10 videos per vault, plus encryption, notes, documents and backups. Pro adds unlimited storage, sync, sharing, a decoy vault and disguised icons.
+A: The free tier keeps working: 3 vaults, 100 photos and 10 videos per vault, plus encryption, notes, documents and backups.
 
 ---
 
@@ -6258,7 +6261,7 @@ Read the sharing limits in Hidy's security model
 # How to share private photos from iPhone securely
 URL: https://hidyapp.com/guides/share-private-photos-iphone/
 Section: Guides
-Updated: 2026-11-21
+Updated: 2026-12-03
 
 Every way of sending a photo leaves a readable copy with the other person, and often in chat backups too. Secure sharing means fewer copies, no location data, and a way to stop sharing future photos.
 
@@ -6275,6 +6278,8 @@ Messages or chat appsBoth chat histories, their backups, often their libraryNo
 AirDropOne file on their deviceNo
 Shared albumA copy for every member, syncedRemove members; saved copies stay
 Hidy shared vault (Pro)An encrypted copy in their Hidy VaultStop future syncing; existing copies stay
+
+See also password album sharing on iPhone: why Shared Albums have no password.
 
 ## Before you send anything
 
