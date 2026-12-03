@@ -1,11 +1,11 @@
 # Hidy Vault backlog (one per run, top first; GSC opportunities override)
-- [ ] guides/lock-photo-album-iphone (How to lock one photo album on iPhone: say plainly what Photos can and cannot lock, then the vault option. Do not repeat guides/lock-photos-iphone; link to it.)
 - [ ] guides/apps-to-hide-photos-iphone (How to choose an app that hides photos: a checklist, not a how-to. Do not repeat guides/hide-photos-iphone; link to it.)
-- [ ] guides/video-hider-app-iphone (topic signal: Vaultaire)
-- [ ] guides/exif-metadata-iphone-photos (topic signal: Vaultaire)
-- [ ] guides/calculator-app-to-hide-photos-iphone (What calculator-style vault apps do and what to check. Hidy has a disguised icon but is not a working calculator. Link compare/hidy-vs-calculator-vault-apps.)
-- [ ] guides/turn-off-photo-location-sharing-iphone (topic signal: Vaultaire)
 - [ ] guides/private-photo-sharing-app-iphone (How to choose a private way to share photos. Do not repeat guides/share-private-photos-iphone; link to it.)
+- [ ] guides/calculator-app-to-hide-photos-iphone (What calculator-style vault apps do and what to check. Hidy has a disguised icon but is not a working calculator. Link compare/hidy-vs-calculator-vault-apps.)
+- [ ] guides/lock-photo-album-iphone (How to lock one photo album on iPhone: say plainly what Photos can and cannot lock, then the vault option. Do not repeat guides/lock-photos-iphone; link to it.)
+- [ ] guides/video-hider-app-iphone (topic signal: Vaultaire)
+- [ ] guides/turn-off-photo-location-sharing-iphone (topic signal: Vaultaire)
+- [ ] guides/exif-metadata-iphone-photos (topic signal: Vaultaire)
 - [x] 2026-10-22 guides/hidden-album-vs-vault-app — skipped (covered by compare/hidy-vs-apple-hidden-album); published guides/secret-folder-iphone instead
 - [x] 2026-10-22 guides/hide-videos-iphone
 - [x] 2026-10-22 guides/are-hidden-photos-saved-to-icloud
@@ -20,7 +20,7 @@
 - [!] 2026-10-28 needs-facts guides/lock-files-app-iphone
 - [!] 2026-10-28 needs-facts guides/stop-whatsapp-photos-saving-camera-roll
 - [x] 2026-10-28 guides/one-time-payment-photo-vault (Lifetime plan; prices from homepage only)
-- [ ] guides/offline-photo-vault-no-account
+- [ ] guides/what-is-a-private-browser (topic signal: Keepsafe)
 - [!] 2026-10-29 needs-facts guides/what-is-exif-data (link tools/photo-metadata-remover)
 - [!] 2026-10-29 needs-facts guides/aes-256-encryption-explained
 - [x] 2026-10-30 guides/end-to-end-encryption-photos
@@ -28,7 +28,7 @@
 - [x] 2026-10-31 guides/which-apps-can-see-your-photos (Limited Photos Access)
 - [!] 2026-11-01 needs-facts scenarios/coworker-saw-photos-work-phone
 - [x] 2026-11-01 scenarios/kids-using-parents-iphone
-- [ ] scenarios/medical-photos-on-iphone
+- [ ] guides/vault-password-recovery (topic signal: Vaultaire)
 - [x] 2026-11-02 scenarios/screenshots-of-private-chats
 - [x] 2026-11-03 guides/turn-off-shared-library-iphone (topic signal: Vaultaire)
 - [!] 2026-11-04 needs-facts guides/unsubscribe-shared-album-notify-iphone (topic signal: Vaultaire)
@@ -36,13 +36,13 @@
 - [!] 2026-11-06 needs-facts compare/hidy-vs-hide-it-pro (App Store listing id523488488)
 - [!] 2026-11-06 needs-facts compare/hidy-vs-icloud-shared-library
 - [!] 2026-11-06 needs-facts compare/hidy-vs-google-photos-locked-folder
-- [ ] guides/photo-vault-screenshot-protection-iphone (topic signal: Vaultaire)
+- [ ] guides/offline-photo-vault-no-account
 - [x] 2026-11-12 guides/photo-privacy-work-managed-iphone (topic signal: Vaultaire)
 - [x] 2026-11-13 guides/set-up-second-iphone-without-photos (topic signal: Vaultaire)
-- [ ] guides/end-to-end-encrypted-cloud-storage (topic signal: Vaultaire)
-- [ ] guides/gallery-safe-app-alternative-iphone (topic signal: Vaultaire)
+- [ ] scenarios/medical-photos-on-iphone
+- [ ] guides/photo-vault-screenshot-protection-iphone (topic signal: Vaultaire)
 - [x] 2026-11-20 guides/metadata-cleaner-app-remove-c2pa (topic signal: Vaultaire)
-- [ ] guides/vault-password-recovery (topic signal: Vaultaire)
+- [ ] guides/end-to-end-encrypted-cloud-storage (topic signal: Vaultaire)
 - [!] 2026-11-24 needs-facts guides/hdr-to-sdr-photo-converter (topic signal: Vaultaire)
 - [x] 2026-11-24 guides/lighten-dark-photos-online-free (topic signal: Vaultaire)
 - [ ] tools/ (second tool: face/blur or image compressor — PROPOSE first, don't build unasked)
@@ -50,16 +50,16 @@
 
 ## Competitor topic pool (seeded once; ideas only, write from Hidy facts)
 - [x] 2026-11-07 guides/apple-intelligence-photo-scanning (topic signal: Vaultaire)
-- [ ] guides/can-hackers-access-your-cloud-photos (topic signal: Vaultaire)
+- [ ] guides/gallery-safe-app-alternative-iphone (topic signal: Vaultaire)
 - [!] 2026-11-08 needs-facts guides/change-hidden-album-password-iphone (topic signal: Vaultaire)
-- [ ] guides/cloud-photo-storage-privacy (topic signal: Vaultaire)
+- [ ] guides/can-hackers-access-your-cloud-photos (topic signal: Vaultaire)
 - [-] 2026-11-10 dropped guides/did-someone-open-my-hidden-album-iphone (topic signal: Vaultaire; no Apple doc on Hidden album access history, every answer would be unsupported)
 - [-] 2026-11-10 dropped guides/does-carplay-show-your-photos (topic signal: Vaultaire; no Apple CarPlay/Photos fact, too thin for 800 words)
 - [x] 2026-11-10 guides/delete-photos-iphone-keep-icloud (topic signal: Vaultaire)
-- [ ] guides/does-factory-reset-erase-icloud-photos (topic signal: Vaultaire)
+- [ ] guides/cloud-photo-storage-privacy (topic signal: Vaultaire)
 - [x] 2026-11-11 guides/wipe-iphone-data-before-trade-in (topic signal: Vaultaire)
+- [ ] guides/does-factory-reset-erase-icloud-photos (topic signal: Vaultaire)
 - [ ] guides/protect-photos-before-iphone-repair (topic signal: Vaultaire)
-- [ ] guides/icloud-shared-album-privacy (topic signal: Vaultaire)
 - [x] 2026-11-15 guides/iphone-photo-recovery-after-delete (topic signal: Vaultaire)
 - [x] 2026-11-16 guides/gallery-lock-photo-locker (topic signal: Vaultaire)
 - [x] 2026-11-17 guides/hidden-album-face-id-bypass-iphone (topic signal: Vaultaire)
@@ -72,23 +72,24 @@
 - [!] 2026-11-25 needs-facts guides/iphone-clipboard-privacy (topic signal: Vaultaire)
 - [!] 2026-11-25 needs-facts guides/iphone-guest-mode (topic signal: Vaultaire)
 - [!] 2026-11-26 needs-facts guides/iphone-keychain-vs-vault (topic signal: Vaultaire)
-- [ ] guides/iphone-photo-backup-encryption (topic signal: Vaultaire)
+- [ ] guides/icloud-shared-album-privacy (topic signal: Vaultaire)
 - [x] 2026-11-26 guides/iphone-safari-private-browsing (topic signal: Vaultaire)
+- [ ] guides/iphone-photo-backup-encryption (topic signal: Vaultaire)
 - [ ] guides/lockdown-mode-photos-iphone (topic signal: Vaultaire)
-- [ ] guides/photo-vault-full-resolution-iphone (topic signal: Vaultaire)
 - [x] 2026-11-27 guides/secret-photo-album-iphone (topic signal: Vaultaire)
 - [!] 2026-11-28 needs-facts guides/share-with-app-developers-iphone (topic signal: Vaultaire)
 - [x] 2026-11-28 guides/signal-disappearing-messages-iphone (topic signal: Vaultaire)
 - [!] 2026-11-29 needs-facts guides/signs-someone-went-through-your-photos-iphone (topic signal: Vaultaire)
 - [!] 2026-11-29 needs-facts guides/spot-fake-calculator-app-iphone (topic signal: Vaultaire)
-- [ ] guides/stolen-device-protection-photos (topic signal: Vaultaire)
+- [ ] guides/photo-vault-full-resolution-iphone (topic signal: Vaultaire)
 - [x] 2026-11-30 guides/stop-sharing-photos-with-family-iphone (topic signal: Vaultaire)
+- [ ] guides/stolen-device-protection-photos (topic signal: Vaultaire)
 - [ ] guides/store-crypto-seed-phrase-iphone (topic signal: Vaultaire)
-- [ ] guides/store-intimate-photos-iphone (topic signal: Vaultaire)
 - [x] 2026-12-01 guides/switch-from-photo-vault (topic signal: Vaultaire)
 - [!] 2026-12-01 needs-facts guides/unhide-person-people-album-iphone (topic signal: Vaultaire)
 - [x] 2026-12-01 guides/what-shows-in-iphone-photo-memories (topic signal: Vaultaire)
 - [x] 2026-12-02 guides/zero-knowledge-encryption (topic signal: Vaultaire)
+- [ ] guides/store-intimate-photos-iphone (topic signal: Vaultaire)
 - [ ] scenarios/abortion-reproductive-health-records-iphone (topic signal: Vaultaire)
 - [ ] scenarios/adult-creator-content-iphone-privacy (topic signal: Vaultaire)
 - [ ] scenarios/client-child-photos-iphone-privacy (topic signal: Vaultaire)
@@ -112,7 +113,6 @@
 - [ ] scenarios/therapist-client-notes-iphone (topic signal: Vaultaire)
 - [ ] scenarios/workplace-retaliation-union-harassment-screenshots-iphone (topic signal: Vaultaire)
 - [ ] guides/keep-your-pictures-search-history-and-data-safe-when-you (topic signal: Keepsafe)
-- [ ] guides/what-is-a-private-browser (topic signal: Keepsafe)
 - [ ] guides/protect-nude-photos-on-your-phone (topic signal: Keepsafe)
 - [ ] guides/give-people-the-photo-privacy-controls-they-want (topic signal: Keepsafe)
 - [ ] guides/protect-yourself-from-icloud-hacks (topic signal: Keepsafe)
