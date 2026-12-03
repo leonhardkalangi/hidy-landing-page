@@ -10,6 +10,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
+import { fitting, editorReview, passes, summary, revise } from "./editor.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const rel = (...p) => path.join(ROOT, ...p);
@@ -114,7 +115,7 @@ function covered(query, all) {
     return qw.length && qw.filter((w) => tw.has(w)).length / qw.length >= 0.75;
   });
 }
-function pick(all, rows, skip = []) {
+function opportunities(all, rows) {
   const byQuery = new Map();
   for (const r of rows) {
     const [query, page] = r.keys;
@@ -127,8 +128,25 @@ function pick(all, rows, skip = []) {
   }
   const opps = [...byQuery.values()]
     .filter((o) => o.impressions >= 20 && o.position >= 8 && o.position <= 60 && o.clicks / o.impressions < 0.02 && !/hidy/i.test(o.query))
-    .filter((o) => !covered(o.query, all) && !skip.includes(o.query))
+    .filter((o) => !covered(o.query, all))
     .sort((a, b) => b.impressions - a.impressions);
+  return opps;
+}
+// Only Search Console queries the product actually answers may jump ahead of the backlog.
+async function triage(opps) {
+  const top = opps.slice(0, 30);
+  try {
+    const yes = await fitting(top.map((o) => o.query));
+    const parked = top.filter((o) => !yes.has(o.query)).map((o) => o.query);
+    if (parked.length) run.notes.push(`product fit: parked ${parked.join("; ")}`.slice(0, 400));
+    return top.filter((o) => yes.has(o.query));
+  } catch (e) {
+    run.notes.push(`product fit unavailable (${e.message}): using the backlog`);
+    return [];
+  }
+}
+function pick(fitted, skip = []) {
+  const opps = fitted.filter((o) => !skip.includes(o.query));
   if (opps.length) return { kind: "gsc", topic: opps[0].query, evidence: opps[0] };
   const backlog = read("docs/seo-backlog.md").split("\n");
   const i = backlog.findIndex((l) => l.startsWith("- [ ] ") && !/PROPOSE first/i.test(l));
@@ -196,7 +214,7 @@ OUTPUT: a JSON object {"section","slug","meta","body","link_from"}.
 - section: one of guides|scenarios|compare|features. slug: lowercase-hyphen.
 - meta: {"title","description","h1","lead","card","quick":[3 short HTML bullets],"faq":[[q,a] x3-5],"related":[4 existing URLs],"sources":[[label,url]],"order":30,"howto"?:{"name","totalTime":"PT5M","steps":[[name,text]]}} (howto only for step-by-step guides; "short" for features/compare).
 - lead: answers the query directly in 1-2 sentences.
-- body: 800-1400 words of HTML: <h2> question-led sections, <ol> for steps, <ul>, <p>, a short table if comparing, one honest "limits" section. No <h1>, no FAQ (meta.faq renders it), no CTA box (the template adds it).
+- body: 600-1000 words of HTML, stop when the question is answered, never say the same thing twice (FAQ only asks what the body does not answer): <h2> question-led sections, <ol> for steps, <ul>, <p>, a short table if comparing, one honest "limits" section. No <h1>, no FAQ (meta.faq renders it), no CTA box (the template adds it).
 - link_from: [{"url": existing page URL that best relates, "sentence": "one sentence of HTML containing <a href=\\"NEW_URL\\">keyword anchor</a>"}] x1-2.
 
 EXAMPLE FILE (format reference only):
@@ -224,7 +242,7 @@ async function gate(page, all) {
   if (!m.description || m.description.length > 160) errs.push("description missing or > 160 chars");
   const text = (page.body || "").replace(/<[^>]+>/g, " ");
   const n = text.split(/\s+/).filter(Boolean).length;
-  if (n < 600) errs.push(`body only ${n} words (need 800+)`);
+  if (n < 500) errs.push(`body only ${n} words (need 600+)`);
   if (!page.body?.includes("{{app}}")) errs.push("body must contain {{app}} once");
   const all_text = JSON.stringify(m) + page.body;
   for (const re of FORBIDDEN) if (re.test(all_text)) errs.push(`forbidden claim pattern ${re}`);
@@ -289,7 +307,7 @@ function cutClaims(page, bad) {
 // Deterministic linters score AI-writing tells; a rewrite may only change style, and must pass the
 // fact-check again. "unlock"/"key" are real terms in a security niche, so they are neutralised for
 // scoring only.
-const SLOP_TARGET = 60, ORWELL_TARGET = 60, SLOP_FLOOR = 45, ORWELL_FLOOR = 50;
+const SLOP_TARGET = 60, ORWELL_TARGET = 60, SLOP_FLOOR = 25, ORWELL_FLOOR = 50; // the editor gate judges quality
 function slopScore(page) {
   const dir = process.env.SLOPBETH_DIR;
   if (!dir || !fs.existsSync(path.join(dir, "scripts/deslop_lint.py"))) return null;
@@ -349,15 +367,51 @@ Return the same JSON shape {"section","slug","meta","body","link_from"} with onl
   return best;
 }
 
+// ---------- EDITOR + READER (stricter model; a page that does not pass is not published) ----------
+async function editorGate(page, all, choice, res) {
+  const facts = `HIDY FACTS:\n${read("docs/hidy-facts.md")}\nAPPLE FACTS:\n${read("docs/apple-facts.md")}\nRESEARCH:\n${res.text || "(none)"}`;
+  let best = page;
+  let verdict = await editorReview(best, choice.topic, facts);
+  for (let round = 1; round <= 3 && !passes(verdict); round++) {
+    run.notes.push(`editor round ${round}: ${summary(verdict)}`);
+    let candidate = await revise(best, choice.topic, verdict, facts);
+    candidate.section = page.section;
+    candidate.slug = page.slug;
+    candidate.link_from = page.link_from;
+    if ((await gate(candidate, all)).length) continue;
+    const bad = await review(candidate);
+    if (bad.length) {
+      candidate = cutClaims(candidate, bad);
+      if ((await gate(candidate, all)).length || (await review(candidate)).length) continue;
+    }
+    best = candidate;
+    verdict = await editorReview(best, choice.topic, facts);
+  }
+  // Last resort that can only shrink the page: cut what the editor still doubts, then ask again.
+  for (let cut = 1; cut <= 2 && !passes(verdict) && verdict.fact_problems?.length; cut++) {
+    const candidate = cutClaims(structuredClone(best), verdict.fact_problems.filter((f) => f.quote));
+    if (candidate.body === best.body && JSON.stringify(candidate.meta) === JSON.stringify(best.meta)) break;
+    if ((await gate(candidate, all)).length) break;
+    best = candidate;
+    verdict = await editorReview(best, choice.topic, facts);
+    run.notes.push(`editor after cut ${cut}: ${summary(verdict)}`);
+  }
+  run.editor = summary(verdict);
+  run.notes.push(`editor final: ${run.editor}; reader: ${verdict.reader || ""}`.slice(0, 500));
+  if (!passes(verdict)) throw new Rejected(`editor: ${summary(verdict)}`);
+  return best;
+}
+
 // ---------- MAIN ----------
 const all = pages();
 const measured = await gsc().catch((e) => ({ rows: [], note: `GSC error: ${e.message}` }));
 run.gsc = { rows: measured.rows.length, week: measured.week, note: measured.note };
 let choice, res, page, messages;
+const fitted = await triage(opportunities(all, measured.rows));
 run.rejected = [];
 for (let tries = 0; tries < 3; tries++) {
-  choice = pick(all, measured.rows, run.rejected.map((r) => r.topic));
-  if (!choice) await finish(run.rejected.length ? "rejected" : "skipped", { reason: run.rejected.length ? "all candidate topics failed the fact check" : "backlog empty and no GSC opportunity" });
+  choice = pick(fitted, run.rejected.map((r) => r.topic));
+  if (!choice) await finish(run.rejected.length ? "rejected" : "skipped", { reason: run.rejected.length ? "all candidate topics failed the checks" : "backlog empty and no GSC opportunity" });
   run.choice = choice;
   res = await research(choice.topic).catch((e) => ({ text: "", sources: [], note: `Perplexity error: ${e.message}` }));
   run.notes.push(`topic ${tries + 1}: ${choice.topic} — ${res.note}`);
@@ -370,13 +424,13 @@ for (let tries = 0; tries < 3; tries++) {
     run.rejected.push({ topic: choice.topic, reason: e.reason });
     if (choice.kind === "backlog") {
       const b = read("docs/seo-backlog.md").split("\n");
-      b[choice.line] = b[choice.line].replace("- [ ] ", `- [!] ${today} needs-facts `);
+      b[choice.line] = b[choice.line].replace("- [ ] ", `- [!] ${today} ${String(e.reason).startsWith("editor") ? "needs-quality" : "needs-facts"} `);
       fs.writeFileSync(rel("docs/seo-backlog.md"), b.join("\n"));
     }
     page = null;
   }
 }
-if (!page) await finish("rejected", { reason: "3 topics in a row failed the fact check" });
+if (!page) await finish("rejected", { reason: "3 topics in a row failed the fact or quality check" });
 delete run.research;
 
 async function attempt(choice, res) {
@@ -419,8 +473,8 @@ const user = `TOPIC: ${choice.topic}
     errs = await gate(page, all);
     if (errs.length) (() => { throw new Rejected(errs); })();
   }
-  delete run.research;
-    page = await styleGate(page, all);
+  page = await styleGate(page, all);
+  page = await editorGate(page, all, choice, res);
   return { page, messages };
   
   
@@ -465,6 +519,6 @@ if (choice.kind === "backlog") {
 }
 fs.appendFileSync(
   rel("docs/SEO-LOG.md"),
-  `| ${today} | ${choice.topic} | ${url} | ${measured.rows.length} GSC rows${choice.kind === "gsc" ? `; ${choice.evidence.impressions} impr` : ""} | ${(page.link_from || []).map((l) => l.url).join(", ")} | cloud loop (DeepSeek); ${res.note}; style slop ${run.style?.slop ?? "n/a"} / orwell ${run.style?.orwell ?? "n/a"} |\n`
+  `| ${today} | ${choice.topic} | ${url} | ${measured.rows.length} GSC rows${choice.kind === "gsc" ? `; ${choice.evidence.impressions} impr` : ""} | ${(page.link_from || []).map((l) => l.url).join(", ")} | cloud loop (DeepSeek); ${res.note}; style slop ${run.style?.slop ?? "n/a"} / orwell ${run.style?.orwell ?? "n/a"}; editor ${run.editor ?? "n/a"} |\n`
 );
 await finish("published", { url, title: meta.title, links_from: (page.link_from || []).map((l) => l.url), touched: touched.map((t) => path.relative(ROOT, t)) });
