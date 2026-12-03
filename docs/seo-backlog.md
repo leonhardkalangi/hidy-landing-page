@@ -1,4 +1,11 @@
 # Hidy Vault backlog (one per run, top first; GSC opportunities override)
+- [ ] guides/lock-photo-album-iphone (How to lock one photo album on iPhone: say plainly what Photos can and cannot lock, then the vault option. Do not repeat guides/lock-photos-iphone; link to it.)
+- [ ] guides/apps-to-hide-photos-iphone (How to choose an app that hides photos: a checklist, not a how-to. Do not repeat guides/hide-photos-iphone; link to it.)
+- [ ] guides/video-hider-app-iphone (topic signal: Vaultaire)
+- [ ] guides/exif-metadata-iphone-photos (topic signal: Vaultaire)
+- [ ] guides/calculator-app-to-hide-photos-iphone (What calculator-style vault apps do and what to check. Hidy has a disguised icon but is not a working calculator. Link compare/hidy-vs-calculator-vault-apps.)
+- [ ] guides/turn-off-photo-location-sharing-iphone (topic signal: Vaultaire)
+- [ ] guides/private-photo-sharing-app-iphone (How to choose a private way to share photos. Do not repeat guides/share-private-photos-iphone; link to it.)
 - [x] 2026-10-22 guides/hidden-album-vs-vault-app — skipped (covered by compare/hidy-vs-apple-hidden-album); published guides/secret-folder-iphone instead
 - [x] 2026-10-22 guides/hide-videos-iphone
 - [x] 2026-10-22 guides/are-hidden-photos-saved-to-icloud
@@ -52,10 +59,8 @@
 - [ ] guides/does-factory-reset-erase-icloud-photos (topic signal: Vaultaire)
 - [x] 2026-11-11 guides/wipe-iphone-data-before-trade-in (topic signal: Vaultaire)
 - [ ] guides/protect-photos-before-iphone-repair (topic signal: Vaultaire)
-- [ ] guides/turn-off-photo-location-sharing-iphone (topic signal: Vaultaire)
 - [ ] guides/icloud-shared-album-privacy (topic signal: Vaultaire)
 - [x] 2026-11-15 guides/iphone-photo-recovery-after-delete (topic signal: Vaultaire)
-- [ ] guides/exif-metadata-iphone-photos (topic signal: Vaultaire)
 - [x] 2026-11-16 guides/gallery-lock-photo-locker (topic signal: Vaultaire)
 - [x] 2026-11-17 guides/hidden-album-face-id-bypass-iphone (topic signal: Vaultaire)
 - [!] 2026-11-18 needs-facts guides/hide-apps-screen-time-iphone (topic signal: Vaultaire)
@@ -82,7 +87,6 @@
 - [ ] guides/store-intimate-photos-iphone (topic signal: Vaultaire)
 - [x] 2026-12-01 guides/switch-from-photo-vault (topic signal: Vaultaire)
 - [!] 2026-12-01 needs-facts guides/unhide-person-people-album-iphone (topic signal: Vaultaire)
-- [ ] guides/video-hider-app-iphone (topic signal: Vaultaire)
 - [x] 2026-12-01 guides/what-shows-in-iphone-photo-memories (topic signal: Vaultaire)
 - [x] 2026-12-02 guides/zero-knowledge-encryption (topic signal: Vaultaire)
 - [ ] scenarios/abortion-reproductive-health-records-iphone (topic signal: Vaultaire)
