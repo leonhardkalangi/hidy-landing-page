@@ -2521,7 +2521,7 @@ A: Yes. The in-app camera saves photos and videos directly to the vault without 
 # Screenshots of private chats: what your iPhone can and can't stop
 URL: https://hidyapp.com/scenarios/screenshots-of-private-chats/
 Section: Scenarios
-Updated: 2026-11-28
+Updated: 2026-12-03
 
 Your iPhone cannot stop the other person from taking a screenshot of your chat, and it won't notify you when they do. Apple's screenshot instructions describe no private-chat exception and no alert. What you can control is what you send, and where the sensitive copies live on your own phone.
 
@@ -3144,7 +3144,7 @@ A: They are controlled in iOS Settings > Notifications > Show Previews.
 # Apple Intelligence photo scanning on iPhone
 URL: https://hidyapp.com/guides/apple-intelligence-photo-scanning/
 Section: Guides
-Updated: 2026-11-18
+Updated: 2026-12-03
 
 Apple Intelligence lets you search your Photos library with a plain description, like "Maya skateboarding in a tie-dye shirt." It reads your library to answer, and it runs on iPhone 16 models, iPhone 15 Pro and iPhone 15 Pro Max with iOS 18.1 or later.
 
@@ -3723,7 +3723,7 @@ A: Photos you delete in the Photos app stay in Recently Deleted for 30 days. Aft
 # End-to-end encryption for photos on iPhone
 URL: https://hidyapp.com/guides/end-to-end-encryption-photos/
 Section: Guides
-Updated: 2026-12-02
+Updated: 2026-12-03
 
 iCloud Photos is not end-to-end encrypted by default. Turning on Advanced Data Protection in iCloud settings adds end-to-end encryption to Photos, along with most other iCloud data. It needs two-factor authentication, updated software, and a recovery method.
 
@@ -4021,7 +4021,7 @@ A: In Hidy Vault, a 12-word recovery phrase can reopen the vault. Hidy cannot re
 # Your first encrypted vault in Hidy
 URL: https://hidyapp.com/guides/get-started/
 Section: Guides
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 A pattern opens a space. Files you add are encrypted inside it.
 
@@ -6041,7 +6041,7 @@ A: Yes, Hidy's default Optimized import removes location data from photos and vi
 # How to make a secret folder on iPhone
 URL: https://hidyapp.com/guides/secret-folder-iphone/
 Section: Guides
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 iPhone has no single secret folder. Photos has a locked Hidden album, Notes can lock individual notes, and on iOS 18 and later you can make the Files app require Face ID. All three open with your iPhone passcode. For one folder that holds photos, documents and notes behind its own secret, use an encrypted vault app.
 
@@ -6252,7 +6252,7 @@ A: Apple says deleting an app removes the app and its data from the iPhone. Our 
 # How to set up a second iPhone without photos
 URL: https://hidyapp.com/guides/set-up-second-iphone-without-photos/
 Section: Guides
-Updated: 2026-11-13
+Updated: 2026-12-03
 
 Set up the new iPhone as a fresh device and skip the data transfer or backup restore. Apple's setup screens do not offer a way to copy everything except Photos, so the clean route is the only reliable one.
 
@@ -6856,7 +6856,7 @@ A: Yes. Hidy Vault is on the App Store for iPhone on iOS 16 or later.
 # How to transfer a photo vault to a new iPhone
 URL: https://hidyapp.com/guides/transfer-vault-new-iphone/
 Section: Guides
-Updated: 2026-11-11
+Updated: 2026-12-03
 
 Back up each vault on the old iPhone, then on the new one choose Restore from iCloud or Restore from a backup file on Hidy's lock screen and enter that vault's recovery phrase. Check every vault opens before you erase the old phone.
 
@@ -7120,7 +7120,7 @@ A: Anyone who can open Photos on an unlocked iPhone can browse Memories. Locking
 # Which apps can see your photos on iPhone?
 URL: https://hidyapp.com/guides/which-apps-can-see-your-photos/
 Section: Guides
-Updated: 2026-11-28
+Updated: 2026-12-03
 
 Go to Settings > Privacy & Security > Photos to see every app that has asked for photo access. Tap an app to change what it can see. The App Privacy Report shows when apps used that access in the past 7 days.
 
