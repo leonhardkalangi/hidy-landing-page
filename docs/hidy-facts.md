@@ -70,3 +70,16 @@ is not here, leave it out. Update this file by hand when the app changes.
 
 ## Site
 - Existing pages are listed in content/**. Link only to URLs that exist.
+
+## Added 2026-12-03 (checked in app code: UI/SettingsView, ShareVaultView, RecoveryViews, VaultGridView, MediaOptimizer, Core/Crypto)
+- Key derivation: PBKDF2-HMAC-SHA256 with 310,000 iterations, combined with the Keychain secret.
+- Screenshots: Hidy has no screenshot blocking and no screenshot detection. While a vault is open, what is on screen can be captured. Never claim screenshot protection.
+- Videos: import from Photos or record with Hidy's camera; they play inside Hidy. With "Optimized" import quality a video is re-encoded to HEVC at up to 1920x1080 with sharing-safe metadata filtering, and the original is kept if re-encoding fails or is not smaller. "Original" keeps the file as it is.
+- Photos picker: up to 50 photos or videos per import.
+- Deleting a file inside Hidy cannot be undone; originals outside Hidy are not affected. Hidy has no Recently Deleted of its own.
+- Settings has a "Show pattern while drawing" toggle.
+- Recovery phrase: anyone who has the 12 words and that vault's backup can open it, so keep the words on paper somewhere safe.
+- Turning off iCloud backup offers two choices: keep the iCloud copy or delete it. Other devices syncing the vault keep their own copy.
+- Sharing a vault (Pro): the owner sends a 12-word invite privately; the other person picks "Join a shared vault" on the lock screen. Each invite expires after 48 hours; one per person. Everyone invited sees and adds to the same files through iCloud, end-to-end encrypted. Removing someone stops future syncing; what they already have stays on their device.
+- Decoy vault (Pro): only one vault can be the decoy; the deletion it triggers cannot be undone.
+- Disguised icons are Calculator, Notes, Weather and Tasks. The name under the icon stays "Hidy Vault".

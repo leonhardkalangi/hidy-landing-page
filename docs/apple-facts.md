@@ -96,3 +96,24 @@ support.apple.com citation. Cite the URL in "sources".
   Protection = end-to-end, keys on trusted devices.
 - Even with Advanced Data Protection, some Photos metadata stays under standard protection, including the raw
   byte checksum and whether an item is marked favorite, hidden or deleted.
+
+## Added 2026-12-03 — Lockdown Mode (https://support.apple.com/en-us/105120)
+- Optional, extreme protection for the very few people who might be targeted by highly sophisticated attacks; iOS 16 or later. Most people are never targeted.
+- In Lockdown Mode, shared photos exclude location information, shared albums are removed from the Photos app and new Shared Album invitations are blocked.
+- iPhone: Settings > Privacy & Security > Lockdown Mode > Turn On Lockdown Mode > Turn On & Restart, then enter the passcode. It is turned on separately on iPhone, iPad and Mac.
+
+## Added 2026-12-03 — Computer backups (https://support.apple.com/en-us/108353)
+- A backup on a computer is not encrypted by default. Turn on "Encrypt local backup" in Finder, the Apple Devices app or iTunes and set a password.
+- Encrypted backups can include saved passwords, Wi-Fi settings, website history, Health data and call history that unencrypted ones don't. They don't include Face ID, Touch ID or passcode data.
+- If you reset a forgotten backup password you can't use previous encrypted backups.
+
+## Added 2026-12-03 — Shared Albums (https://support.apple.com/en-us/108314)
+- Turn on: Settings > [your name] > iCloud > Photos > Shared Albums (iOS 27 or later also needs iCloud Photos on).
+- iOS 27 or later: the owner chooses whether only invited or approved people get access, or anyone with the link; full-resolution sharing; people can join on the web without an Apple Account.
+- iOS 26 or earlier: turning on Public Website publishes the album to a website anyone can see.
+- Deleting a shared album removes it from subscribers' devices and permanently deletes its photos.
+- Shared Albums are not end-to-end encrypted even with Advanced Data Protection (https://support.apple.com/en-us/108756).
+
+## Added 2026-12-03 — Compromised Apple Account (https://support.apple.com/en-us/102560)
+- Warning signs: unrecognised activity alerts, verification codes you didn't request, a password that no longer works, unfamiliar trusted devices, deleted items you didn't delete, your device locked or put in Lost Mode by someone else.
+- Apple says: change the password (or reset it), review account details at account.apple.com, remove unrecognised devices, check you control every email and phone number on the account, and set up two-factor authentication. If you can't sign in, use iforgot.apple.com.

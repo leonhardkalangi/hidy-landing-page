@@ -142,6 +142,32 @@ Copies on synced or shared devicesNot touched
 
 - It can't stop someone who already has your other patterns. It protects vaults; it doesn't protect patterns you've told someone.
 
+## Prepare for being forced to unlock
+
+Situations
+
+- Someone forces you to unlock your phone
+
+- Phone searches at a border
+
+- Your partner knows your passcode
+
+Keeping the vault out of sight
+
+- Separate vaults for each pattern
+
+- Disguised app icons
+
+- How to hide a vault app on iPhone
+
+- Hidy Vault and calculator vault apps
+
+Before you rely on it
+
+- Recovery phrases
+
+- How the pattern protects a vault
+
 FAQ:
 Q: Can deleted vaults be recovered after the decoy is used?
 A: Not on that iPhone. If you made an encrypted iCloud backup or a backup file of a vault, you can restore it with that vault's recovery phrase.
@@ -290,6 +316,26 @@ File names encrypted by the appYesNot applicableNot applicable
 
 - Notes are plain text. There's no rich formatting or attachments inside a note.
 
+## Private documents, by situation
+
+Documents
+
+- Store sensitive documents
+
+- Keep ID documents
+
+- Medical photos and records
+
+- Password protect a PDF
+
+Keeping a way back in
+
+- Recovery phrases
+
+- Encrypted iCloud backup
+
+- Backup and recovery
+
 FAQ:
 Q: Which file types can I store?
 A: Any file you can pick in the Files app. Hidy previews common types such as PDFs and images, and you can share a readable copy to another app to open the rest.
@@ -317,6 +363,8 @@ Quick answer:
 ## Why a vault needs its own backup
 
 A vault lives inside Hidy's encrypted storage on your iPhone. If the phone is lost, broken or reset, that storage goes with it. A backup is the only way back, and it has to stay as private as the vault itself.
+
+Part of our guide to private documents and notes on iPhone.
 
 ## Two kinds of backup
 
@@ -586,6 +634,10 @@ Because the pattern is part of the key, nobody else holds a copy. There's no acc
 
 For how this compares with the iPhone passcode and Face ID, read pattern lock vs PIN vs Face ID.
 
+The recovery design is the clearest test of a zero-knowledge claim, which is why zero-knowledge encryption is worth reading alongside this page.
+
+Part of our guide to decoy vaults and forced unlocking.
+
 ## Set it up
 
 - Install Hidy Vault and confirm that you understand Hidy can't reset your pattern.
@@ -741,6 +793,10 @@ The words come from a fixed list of 2,048 words, so they're easy to write and ty
 
 Moving to a new iPhone? The phrase is what restores a backup there. See back up and recover a vault.
 
+Part of our guide to decoy vaults and forced unlocking.
+
+Part of our guide to private documents and notes on iPhone.
+
 ## Keep it safe
 
 - Treat it like a key. Anyone with the phrase and a backup of that vault can open the backup.
@@ -798,6 +854,8 @@ Quick answer:
 Every photo you take with the iPhone Camera app lands in your library first. From there it can appear in Memories, widgets, search, shared albums and iCloud Photos, before you've had a chance to move it. Even after you import it into a vault and delete it, iOS keeps the original in Recently Deleted for up to 30 days.
 
 Hidy's camera skips all of that. The photo exists only inside the vault.
+
+Part of our guide to how to hide photos on iPhone.
 
 ## How it works
 
@@ -966,6 +1024,8 @@ For the step-by-step version of each option, read gallery lock photo locker.
 If you are wondering whether there is a Hidden album Face ID bypass, the short answer is no.
 
 For the step-by-step version of the Hidden album setup, read our secret photo album guide.
+
+Part of our guide to how to hide photos on iPhone.
 
 ## Where it falls short
 
@@ -1787,6 +1847,8 @@ Drawing the decoy's pattern permanently deletes every other vault on that iPhone
 
 If the phone is already gone, see lost or stolen iPhone private photos for the steps to take now.
 
+Part of our guide to decoy vaults and forced unlocking.
+
 ## When not to use a decoy
 
 - If you'd ever draw it by accident.
@@ -1911,6 +1973,8 @@ Quick answer:
 An ID scan gives someone your full name, date of birth, document number and photo in one image. That's enough to open accounts or pass identity checks in many places. Unlike a password, you can't change your passport number after a leak.
 
 A Files lock is documented to stop edits and deletion, not reading, so see password protect a PDF on iPhone for what it does and does not cover.
+
+Part of our guide to private documents and notes on iPhone.
 
 ## Where they hide on a typical iPhone
 
@@ -2234,6 +2298,8 @@ Questions for the doctorA note in the same folderNotes are plain text and encryp
 ## Limits
 A vault doesn't replace your clinic's patient portal, and health apps or records stored elsewhere keep their own rules.
 
+Part of our guide to private documents and notes on iPhone.
+
 FAQ:
 Q: Is this medical advice?
 A: No. This page is about keeping files private, not about health decisions.
@@ -2297,6 +2363,8 @@ Almost every built-in lock on iPhone falls back to the same passcode. That's con
 If you're worried about being monitored or controlled, Apple's Personal Safety User Guide explains Safety Check, which reviews and resets what you share. Changing what's on your phone can be noticed, so think about your safety first.
 
 If you were looking for a way to share photos with a password, see password album sharing and what iOS actually offers.
+
+Part of our guide to decoy vaults and forced unlocking.
 
 ## What falls back to the passcode
 
@@ -2728,6 +2796,8 @@ Make a vault just for "photos I show people". Put the photo there, open it, hand
 
 Guided Access in Accessibility settings locks the iPhone to one app until you enter a passcode. It's built for kids and kiosks. In Photos, it still allows swiping through the whole library, so combine it with option 2 if that matters (Apple: Use Guided Access).
 
+Part of our guide to how to hide photos on iPhone.
+
 ## What not to rely on
 
 - "I'll just hold the phone." One tap on their side and you're scrolling together.
@@ -2997,6 +3067,8 @@ HomeLease, warranties, receiptsTake new ones with Hidy’s camera
 ## Limits
 A vault protects stored copies. Documents you email or upload elsewhere are outside it, and the recovery phrase is the only way back if you forget the pattern.
 
+Part of our guide to private documents and notes on iPhone.
+
 FAQ:
 Q: Does Hidy store PDFs?
 A: Yes. You can import documents and PDFs, create folders, and write notes.
@@ -3162,7 +3234,7 @@ A: Apple says some server-side features, including Intelligent Photo Editing Too
 # Are hidden photos saved to iCloud?
 URL: https://hidyapp.com/guides/are-hidden-photos-saved-to-icloud/
 Section: Guides
-Updated: 2026-11-10
+Updated: 2026-12-03
 
 Yes. A hidden photo is still a photo in your library, so with iCloud Photos on it uploads to iCloud and appears in the Hidden album on your other devices. Hiding changes where a photo shows up, not whether it is backed up.
 
@@ -3245,6 +3317,8 @@ If you want to stop the sync instead of just hiding a photo, see stop iCloud Pho
 If you want the iCloud copy itself protected, see end-to-end encryption for photos.
 
 The same sync rule applies to hidden photos, and the space-saving route is covered in deleting photos from iPhone while keeping iCloud copies.
+
+Part of our guide to how to hide photos on iPhone.
 
 FAQ:
 Q: Do hidden photos take up iCloud storage?
@@ -3329,7 +3403,7 @@ A: Not yet. Hidy has functional regression tests but no independent cryptographi
 # Back up and recover a Hidy Vault
 URL: https://hidyapp.com/guides/backup-and-recovery/
 Section: Guides
-Updated: 2026-10-24
+Updated: 2026-12-03
 
 A backup protects the copy. Your recovery phrase protects access to it.
 
@@ -3358,6 +3432,8 @@ The optional Pro decoy pattern permanently removes other local vaults when drawn
 Contact support if you are unsure which restore option to use
 
 If you plan to uninstall, check whether deleting the app deletes your photos first.
+
+Part of our guide to private documents and notes on iPhone.
 
 ---
 
@@ -3415,6 +3491,8 @@ A separate encrypted vault is a different model. In Hidy Vault, you import a pho
 To keep the photo out of iCloud Photos too, delete the original after importing and empty Recently Deleted. Limits to know: an open vault is readable on screen, there is no independent cryptographic audit yet, and Hidy cannot reset a forgotten pattern. A recovery phrase is your way back.
 
 Related reading: end-to-end encryption for photos and iCloud Photos and end-to-end encryption.
+
+Part of our guide to how to hide photos on iPhone.
 
 FAQ:
 Q: Can Apple read my hidden photos?
@@ -3645,7 +3723,7 @@ A: Photos you delete in the Photos app stay in Recently Deleted for 30 days. Aft
 # End-to-end encryption for photos on iPhone
 URL: https://hidyapp.com/guides/end-to-end-encryption-photos/
 Section: Guides
-Updated: 2026-11-19
+Updated: 2026-12-02
 
 iCloud Photos is not end-to-end encrypted by default. Turning on Advanced Data Protection in iCloud settings adds end-to-end encryption to Photos, along with most other iCloud data. It needs two-factor authentication, updated software, and a recovery method.
 
@@ -3750,6 +3828,8 @@ For the iCloud side, start with Apple's iCloud data security overview and the Ad
 
 If you use iCloud, see iCloud Photos and end-to-end encryption for what Apple's Advanced Data Protection does and does not cover.
 
+If you want the stricter version of that idea, read about zero-knowledge encryption and where iCloud actually delivers it.
+
 FAQ:
 Q: Are my iPhone photos end-to-end encrypted by default?
 A: No. Apple says Standard Data Protection is the default, and iCloud Photos is not in the set of categories that are end-to-end encrypted by default. Advanced Data Protection adds end-to-end encryption to Photos and most other iCloud data.
@@ -3823,7 +3903,7 @@ A: No. Deleting the app can delete the local vaults and the Keychain secret they
 # Gallery lock photo locker: how to lock your photos on iPhone
 URL: https://hidyapp.com/guides/gallery-lock-photo-locker/
 Section: Guides
-Updated: 2026-11-16
+Updated: 2026-12-03
 
 A gallery lock photo locker keeps private photos behind a check before they open. On iPhone you have three real options: the Hidden album, a locked Photos app, or an encrypted vault app like Hidy Vault.
 
@@ -3924,6 +4004,8 @@ Honesty matters more than a sales pitch here.
 
 Start with the free options. Lock the Photos app if you are on iOS 18 or later, and hide the few photos you never want in the grid. If your threat is someone who knows your passcode, or you want the files encrypted and out of your library, use a vault. Check any vault app before you trust it with anything that matters.
 
+Part of our guide to how to hide photos on iPhone.
+
 FAQ:
 Q: What is a gallery lock photo locker?
 A: Any app or setting that asks for Face ID, Touch ID, a passcode or a pattern before your photos open. On iPhone that can be the Hidden album, a locked Photos app, or a separate vault app.
@@ -3976,7 +4058,7 @@ Continue to backups and recovery
 # Hidden album Face ID bypass on iPhone
 URL: https://hidyapp.com/guides/hidden-album-face-id-bypass-iphone/
 Section: Guides
-Updated: 2026-11-17
+Updated: 2026-12-03
 
 There is no Apple-documented way to bypass Face ID on the Hidden album. Apple's documented unlock methods are Face ID, Touch ID or the iPhone passcode, and the album is locked by default on iOS 16 and later.
 
@@ -4063,6 +4145,8 @@ For a longer comparison, see Hidy Vault vs the iPhone Hidden album.
 
 If you want to try it, the Hidy Vault app is on the App Store. The free tier includes 3 vaults, 100 photos and 10 videos per vault, with encryption, notes, documents and backups.
 
+Part of our guide to how to hide photos on iPhone.
+
 FAQ:
 Q: Can I open the Hidden album without Face ID?
 A: Yes, with the iPhone passcode. Apple documents Face ID, Touch ID or the passcode as the unlock methods. There is no separate Hidden album password.
@@ -4078,7 +4162,7 @@ A: We can't verify any such method, and we don't recommend one. A bypass that wo
 # How to hide photos on iPhone in 2026: the complete guide
 URL: https://hidyapp.com/guides/hide-photos-iphone/
 Section: Guides
-Updated: 2026-12-01
+Updated: 2026-12-03
 
 To hide a photo on iPhone, touch and hold it in Photos and tap Hide. It moves to the Hidden album, which is locked with Face ID. To also hide the album, turn off Show Hidden Album in Settings. For photos your passcode shouldn't open, move them into an encrypted vault.
 
@@ -4159,6 +4243,38 @@ If you want a space that does not open with your iPhone passcode, see how to bui
 
 Before you hide anything, check what shows in iPhone photo memories, because those collections are built from the same library.
 
+## More ways to hide photos and videos
+
+How-to guides
+
+- Hide videos
+
+- Lock photos
+
+- Make a secret photo album
+
+- Make a secret folder
+
+- Gallery locks and photo lockers
+
+- Hide a person from the People album
+
+Limits of the Hidden album
+
+- Hidden album and Face ID
+
+- Are hidden photos saved to iCloud?
+
+- Can Apple see hidden photos?
+
+- Hidy Vault and the Hidden album
+
+Everyday moments
+
+- Show one photo without swiping
+
+- Take photos straight into a vault
+
 FAQ:
 Q: Where do hidden photos go on iPhone?
 A: To the Hidden album, under Utilities in Collections. They don't appear in the Library, other albums or the Photos widget.
@@ -4174,7 +4290,7 @@ A: Open the Hidden album, unlock it, touch and hold the photo and tap Unhide.
 # How to hide someone from the People album on iPhone
 URL: https://hidyapp.com/guides/hide-someone-from-people-album-iphone/
 Section: Guides
-Updated: 2026-12-01
+Updated: 2026-12-03
 
 You cannot remove a person from the People & Pets album, but you can stop their face appearing in Memories, Featured Photos and the Photos widget. Open the person in People & Pets, tap the … button, and choose Feature This Person Less or Never Feature This Person.
 
@@ -4288,6 +4404,8 @@ If someone else regularly uses your iPhone, read someone wants to borrow your ph
 
 The same library also feeds automatic collections, so it helps to know what shows in iPhone photo memories.
 
+Part of our guide to how to hide photos on iPhone.
+
 FAQ:
 Q: Does this delete the person's photos?
 A: No. Their photos stay in your library and in the People & Pets album. The setting only affects where their face is featured.
@@ -4303,7 +4421,7 @@ A: Yes. You can reset all suggestions: in Photos, open Collections, tap your acc
 # How to hide a vault app on iPhone
 URL: https://hidyapp.com/guides/hide-vault-app-iphone/
 Section: Guides
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 On iOS 18 and later, touch and hold the app and choose Hide and Require Face ID. It disappears from the Home Screen, App Library and search, and moves to a locked Hidden folder. Hidy Vault Pro can also use a Calculator, Notes, Weather or Tasks icon.
 
@@ -4342,6 +4460,8 @@ In Hidy's Settings > App icon, choose Calculator, Notes, Weather or Tasks. The n
 
 Hiding the app is camouflage. What protects the files is the vault's encryption: in Hidy Vault, nothing opens without a vault's pattern.
 
+Part of our guide to decoy vaults and forced unlocking.
+
 FAQ:
 Q: Can I hide any app on iPhone?
 A: Only apps you downloaded from the App Store. Built-in apps like Photos can be locked but not hidden.
@@ -4355,7 +4475,7 @@ A: No. App Store purchase history and Screen Time can still show the app.
 # How to hide videos on iPhone
 URL: https://hidyapp.com/guides/hide-videos-iphone/
 Section: Guides
-Updated: 2026-10-22
+Updated: 2026-12-03
 
 On iOS 16 and later, the Hidden album is locked by default. Touch and hold a video, tap Hide, and it moves out of your Library into that locked album. For videos you want encrypted, not just tucked away, use a vault app like Hidy Vault.
 
@@ -4439,6 +4559,8 @@ The Hidden album is the fastest option. A locked note is fine for a single clip.
 - Forgotten patterns. Hidy cannot reset a forgotten pattern. Set up a recovery phrase for each vault you care about. See recovery phrase.
 
 Hiding is camouflage. Encryption is what protects the file. For videos you would not want a partner, a repair technician, or a border officer to see, move them into a vault rather than just hiding them.
+
+Part of our guide to how to hide photos on iPhone.
 
 FAQ:
 Q: Does hiding a video delete it?
@@ -5216,6 +5338,8 @@ If you are weighing a pattern against a PIN or Face ID, see pattern lock vs PIN 
 
 If you want the wider picture, see our guide to a gallery lock photo locker and how it differs from a simple album lock.
 
+Part of our guide to how to hide photos on iPhone.
+
 FAQ:
 Q: Can I put a password on a single photo on iPhone?
 A: Not one photo at a time. iOS locks the whole Hidden album or the whole Photos app. To give a set of photos its own lock, move them into a vault app with a separate code or pattern.
@@ -5572,7 +5696,7 @@ A: Use a vault app that encrypts the files themselves. Hidy Vault opens with a d
 # How to password protect a PDF on iPhone
 URL: https://hidyapp.com/guides/password-protect-pdf-iphone/
 Section: Guides
-Updated: 2026-10-27
+Updated: 2026-12-03
 
 Open the PDF in the Files app, tap More (…), tap Lock, enter the password twice, then tap Apply. Keep an unlocked copy first, because the lock is meant to stop edits and deletion.
 
@@ -5648,6 +5772,8 @@ Documents preview inside Hidy. Each vault can have its own 12-word recovery phra
 - Sharing a file out of Hidy gives the recipient a readable copy.
 
 For a PDF you only need to protect from edits, the Files lock is quick and built in. For a PDF you do not want read, put it in an encrypted vault and keep the password or pattern to yourself.
+
+Part of our guide to private documents and notes on iPhone.
 
 FAQ:
 Q: Does locking a PDF stop someone from opening it?
@@ -7190,6 +7316,110 @@ Q: What happens to my eSIM when I erase?
 A: If the iPhone uses an eSIM, you are asked whether to erase it. If you erase the eSIM, contact your carrier for a new plan later.
 Q: Does erasing delete my iCloud data?
 A: No. Apple says erasing the iPhone does not delete data stored in iCloud. Your iCloud Photos, backups and other synced data stay in your account.
+
+---
+
+# Zero-knowledge encryption on iPhone
+URL: https://hidyapp.com/guides/zero-knowledge-encryption/
+Section: Guides
+Updated: 2026-12-02
+
+Zero-knowledge encryption means the service holding your data cannot read it, because the keys never leave your devices. On iPhone you get it in a few places, and you have to turn some of them on yourself.
+
+Quick answer:
+- Zero-knowledge = the provider stores your data but holds no key that opens it.
+- iCloud gives it only with Advanced Data Protection on, and not for every category.
+- Check a vault app by its recovery design: if support can reset your pattern, they can read your files.
+
+## What does zero-knowledge encryption actually mean?
+
+Zero-knowledge means the company storing your data has no way to read it. The encryption keys live on your devices, derived from something only you know. The server holds ciphertext and nothing that opens it.
+
+The practical test is recovery. If a provider can reset your password and hand your files back, it holds a key. That is convenient, and it is not zero-knowledge. If a provider genuinely cannot reset anything, a lost key means lost data. Both models are honest. The problem is when a product claims the first and behaves like the second, or the reverse.
+
+Zero-knowledge is also narrower than people expect. It describes data at rest on a server. It says nothing about an unlocked phone in someone's hand, a screenshot, or a file you shared out.
+
+## Where does iCloud give you zero-knowledge encryption?
+
+Not by default. Apple's standard data protection encrypts iCloud data, but the keys sit in Apple data centers so Apple can help with account recovery. Only certain categories are end-to-end encrypted out of the box.
+
+Advanced Data Protection changes that for most of the account. Apple says it end-to-end encrypts most iCloud data, including iCloud Backup, Photos and Notes, and that only your trusted devices hold the keys. To turn it on:
+
+- Open Settings and tap your name.
+
+- Tap iCloud, then Advanced Data Protection.
+
+- Tap Turn On Advanced Data Protection and follow the steps.
+
+- If you have no recovery contact or recovery key, set up Account Recovery when asked.
+
+Two caveats matter. First, it applies to the whole account, so every device signed in needs a recent enough OS. Second, some things stay outside it. Apple says Shared Albums and "anyone with the link" sharing are not end-to-end encrypted even with Advanced Data Protection on.
+
+Even inside Photos, Apple notes that some metadata stays under standard protection, including the raw byte checksum and whether an item is marked favorite, hidden or deleted. So "zero-knowledge iCloud Photos" is close to true with the setting on, not exactly true.
+
+## What about the rest of the iPhone?
+
+Several Apple features reduce what leaves the device or who can act on it. None of them is zero-knowledge encryption, but they belong in the same conversation.
+
+- Stolen Device Protection (iOS 17.3 or later) must be on before a loss. Away from familiar locations, some actions need Face ID or Touch ID with no passcode fallback, and some security changes wait an hour.
+
+- Lockdown Mode narrows attack surface for people at elevated risk. It is a hardening switch, not an encryption model.
+
+- iCloud Private Relay hides your IP address from websites in Safari. It protects browsing metadata, not stored files.
+
+Each one is worth enabling for its own reason. None of them makes Apple unable to read your photo library. Only Advanced Data Protection does that, and only for the categories Apple lists.
+
+## How do you check a vault app's zero-knowledge claim?
+
+Marketing pages are easy to write. The design is harder to fake. Ask these questions before you trust a photo vault with anything.
+
+- Can support reset your passcode? If yes, they can reach your data. That is not zero-knowledge, whatever the page says.
+
+- Where is the key derived from? A pattern or password alone is weaker than one combined with a secret stored on the device.
+
+- What does the recovery phrase do? A phrase that reopens your vault is fine. A phrase the company also holds is not.
+
+- Does the app run its own server for vaults? A server that stores ciphertext is acceptable. A server that stores keys is not.
+
+- Has anyone independent checked the code? No audit is not proof of a flaw. It does mean the claim rests on the developer's word.
+
+Our own answers, for comparison, are on the pattern encryption page. Hidy derives the key from your pattern plus a device secret in the iPhone Keychain, and runs no Hidy server that stores vaults. Hidy cannot reset a forgotten pattern. That is the cost of the design, and it is also the evidence for it.
+
+## What Hidy Vault does and does not claim
+
+Hidy is an encrypted vault for iPhone, on the App Store. AES-256-GCM encrypts file contents, file names, thumbnails, folders and notes, and large videos are encrypted in authenticated chunks. Each valid pattern opens its own vault, so one phone can hold several separate spaces.
+
+Recovery is per vault. A 12-word phrase, shown once, reopens that vault if the pattern is forgotten and opens its encrypted backups on any iPhone. iCloud backup is encrypted on the iPhone before upload and stored in your own iCloud. The phrase is the only way back in, which is what makes the design zero-knowledge in practice.
+
+What Hidy does not claim: an independent cryptographic audit. There isn't one yet. If that matters to you, weigh it honestly against the alternatives rather than against a marketing line.
+
+## Where zero-knowledge stops helping
+
+This is the section most pages skip. Encryption at rest does not cover everything.
+
+- An open vault is readable on screen. Hidy locks when the app goes to the background and covers the app switcher, but while a vault is open, someone looking over your shoulder sees the files.
+
+- Storage metadata is visible. Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+- Sharing creates a readable copy. A file shared out of Hidy is readable by the recipient. Encryption protected it inside the vault, not after.
+
+- Backups depend on the phrase. Lose the 12 words and the pattern, and the backup is gone. That is the design working as intended.
+
+- iCloud has gaps too. Shared Albums stay outside end-to-end encryption, and some Photos metadata stays under standard protection even with Advanced Data Protection on.
+
+Zero-knowledge encryption answers one question well: can the company read my files? It does not answer who is holding your phone right now. For that, read how to check a vault app, and start with Hidy Vault if the design above fits how you want to work.
+
+FAQ:
+Q: Is iCloud zero-knowledge by default?
+A: No. Apple's standard data protection keeps iCloud encryption keys in Apple data centers, so Apple can help with recovery. Advanced Data Protection is the optional setting that moves most categories to end-to-end encryption.
+Q: Does Advanced Data Protection cover everything in iCloud?
+A: No. Apple lists iCloud Backup, Photos, Notes, iCloud Drive and others as protected. Shared Albums and "anyone with the link" sharing stay outside end-to-end encryption even with it on.
+Q: Is Hidy Vault zero-knowledge?
+A: By design, yes: your pattern plus a device secret in the iPhone Keychain derive the key, and Hidy runs no server that stores vaults. But Hidy has not had an independent cryptographic audit, so treat that as a design claim, not a verified one.
+Q: Can I get my files back if I forget my Hidy pattern?
+A: Only with that vault's 12-word recovery phrase. Hidy cannot reset a forgotten pattern, which is the same reason it cannot read your vault.
+Q: Does zero-knowledge encryption protect a phone someone is holding?
+A: No. It protects data at rest on a server. An unlocked phone with the vault open shows readable files on screen, so lock behavior matters just as much.
 
 ---
 
