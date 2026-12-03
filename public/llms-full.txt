@@ -7580,16 +7580,39 @@ A: Each side can be up to 8000 pixels.
 
 ---
 
-# Photo metadata viewer and remover
+# Remove EXIF data and metadata from a photo
 URL: https://hidyapp.com/tools/photo-metadata-remover/
 Section: Tools
-Updated: 2026-11-20
+Updated: 2026-12-03
 
 Open a photo to see the location, camera and time data hidden inside it. Then save a clean copy with all of it removed. Everything runs in your browser: the photo never leaves your device.
 
 Choose a photo or drop it here
 
 Save clean copy
+
+## How to remove EXIF data from a photo
+
+- Choose a photo above, or drop it on the box.
+
+- Read what the file carries. For JPEG files the page lists the metadata it finds, including location.
+
+- Tap Save clean copy, then share that copy instead of the original.
+
+To check a JPEG, open the clean copy in the same tool. It should report no location and no EXIF metadata.
+
+## What the viewer can show
+
+GroupDetails listed for JPEG files
+LocationGPS coordinates, and altitude when present
+TimeDate taken, date modified, time zone
+CameraMake, model, lens, lens make, serial number, unique image ID
+File historySoftware, artist, copyright
+Other blocksWhether XMP or IPTC / Photoshop data is present
+
+## What it does not remove
+
+Removing metadata does not change what is visible in the picture. Faces, street signs, documents and screen contents stay. To cover faces, use the face blur tool.
 
 ## What photos hide
 
@@ -7628,3 +7651,9 @@ Q: Does it work with iPhone HEIC photos?
 A: The metadata is read from JPEG files. Safari can open HEIC photos to make a clean copy; other browsers may not. In the iPhone share sheet, Options > Location off also removes location.
 Q: Does re-encoding reduce quality?
 A: JPEG copies are saved at high quality (92%). PNG and WebP keep their format. For most sharing, the difference isn't visible.
+Q: Is removing EXIF data the same as removing location?
+A: Location is one part of the metadata. This tool's clean copy drops the location and also the camera details, timestamps and other embedded blocks.
+Q: Can I clean several photos at once?
+A: No. The tool handles one photo at a time.
+Q: Does it change my original photo?
+A: No. It makes a new copy for you to save. The original file stays as it was, so share the clean copy.

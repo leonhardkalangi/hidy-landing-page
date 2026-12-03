@@ -122,4 +122,4 @@ Full text of every page in one file: https://hidyapp.com/llms-full.txt
 - [Blur faces and private details in a photo](https://hidyapp.com/tools/face-blur/): Blur or cover faces, plates and addresses in a photo. Drag a box over each one. Runs in your browser, nothing is uploaded, free.
 - [Image compressor](https://hidyapp.com/tools/image-compressor/): Compress JPEG, PNG and WebP photos in your browser. Pick quality and size, then save. Nothing is uploaded. Free, no sign-up.
 - [Image resizer](https://hidyapp.com/tools/image-resizer/): Resize a photo to exact pixel width and height in your browser. Keep proportions, save as JPEG, PNG or WebP. No upload, free.
-- [Photo metadata viewer and remover](https://hidyapp.com/tools/photo-metadata-remover/): See a photo's hidden location, camera and time data, then save a clean copy without it. Runs in your browser; the photo is never uploaded. Free, no sign-up.
+- [Remove EXIF data and metadata from a photo](https://hidyapp.com/tools/photo-metadata-remover/): Remove EXIF data, GPS location and camera details from a photo in your browser. See what's hidden, save a clean copy. No upload, no sign-up, free.

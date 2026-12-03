@@ -1,9 +1,9 @@
 ---
 {
- "title": "Free Photo Metadata Remover: See and Remove EXIF and GPS",
+ "title": "Remove EXIF Data From Photos: Free Metadata Remover",
  "order": 1,
- "description": "See a photo's hidden location, camera and time data, then save a clean copy without it. Runs in your browser; the photo is never uploaded. Free, no sign-up.",
- "h1": "Photo metadata viewer and remover",
+ "description": "Remove EXIF data, GPS location and camera details from a photo in your browser. See what's hidden, save a clean copy. No upload, no sign-up, free.",
+ "h1": "Remove EXIF data and metadata from a photo",
  "lead": "Open a photo to see the location, camera and time data hidden inside it. Then save a clean copy with all of it removed. Everything runs in your browser: the photo never leaves your device.",
  "card": "See a photo's hidden GPS, camera and time data, and save a clean copy. No upload.",
  "scripts": [
@@ -25,6 +25,18 @@
   [
    "Does re-encoding reduce quality?",
    "JPEG copies are saved at high quality (92%). PNG and WebP keep their format. For most sharing, the difference isn't visible."
+  ],
+  [
+   "Is removing EXIF data the same as removing location?",
+   "Location is one part of the metadata. This tool's clean copy drops the location and also the camera details, timestamps and other embedded blocks."
+  ],
+  [
+   "Can I clean several photos at once?",
+   "No. The tool handles one photo at a time."
+  ],
+  [
+   "Does it change my original photo?",
+   "No. It makes a new copy for you to save. The original file stays as it was, so share the clean copy."
   ]
  ],
  "related": [
@@ -35,7 +47,7 @@
   "/guides/metadata-cleaner-app-remove-c2pa/"
  ],
  "published": "2026-10-22",
- "updated": "2026-11-20"
+ "updated": "2026-12-03"
 }
 ---
 <div class="tool-panel">
@@ -50,6 +62,27 @@
 <p class="status" id="mr-status" role="status"></p>
 </div>
 </div>
+
+<h2>How to remove EXIF data from a photo</h2>
+<ol>
+<li>Choose a photo above, or drop it on the box.</li>
+<li>Read what the file carries. For JPEG files the page lists the metadata it finds, including location.</li>
+<li>Tap <strong>Save clean copy</strong>, then share that copy instead of the original.</li>
+</ol>
+<p>To check a JPEG, open the clean copy in the same tool. It should report no location and no EXIF metadata.</p>
+
+<h2>What the viewer can show</h2>
+<table class="compare">
+<tr><th>Group</th><th>Details listed for JPEG files</th></tr>
+<tr><td>Location</td><td>GPS coordinates, and altitude when present</td></tr>
+<tr><td>Time</td><td>Date taken, date modified, time zone</td></tr>
+<tr><td>Camera</td><td>Make, model, lens, lens make, serial number, unique image ID</td></tr>
+<tr><td>File history</td><td>Software, artist, copyright</td></tr>
+<tr><td>Other blocks</td><td>Whether XMP or IPTC / Photoshop data is present</td></tr>
+</table>
+
+<h2>What it does not remove</h2>
+<p>Removing metadata does not change what is visible in the picture. Faces, street signs, documents and screen contents stay. To cover faces, use the <a href="/tools/face-blur/">face blur tool</a>.</p>
 
 <h2>What photos hide</h2>
 <ul>
