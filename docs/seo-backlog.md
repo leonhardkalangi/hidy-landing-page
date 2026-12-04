@@ -1,6 +1,6 @@
 # Hidy Vault backlog (one per run, top first; GSC opportunities override)
-- [ ] guides/apps-to-hide-photos-iphone (How to choose an app that hides photos: a checklist, not a how-to. Do not repeat guides/hide-photos-iphone; link to it.)
-- [ ] guides/private-photo-sharing-app-iphone (How to choose a private way to share photos. Do not repeat guides/share-private-photos-iphone; link to it.)
+- [!] 2026-12-04 needs-quality guides/apps-to-hide-photos-iphone (How to choose an app that hides photos: a checklist, not a how-to. Do not repeat guides/hide-photos-iphone; link to it.)
+- [x] 2026-12-04 guides/private-photo-sharing-app-iphone (How to choose a private way to share photos. Do not repeat guides/share-private-photos-iphone; link to it.)
 - [ ] guides/calculator-app-to-hide-photos-iphone (What calculator-style vault apps do and what to check. Hidy has a disguised icon but is not a working calculator. Link compare/hidy-vs-calculator-vault-apps.)
 - [ ] guides/lock-photo-album-iphone (How to lock one photo album on iPhone: say plainly what Photos can and cannot lock, then the vault option. Do not repeat guides/lock-photos-iphone; link to it.)
 - [ ] guides/video-hider-app-iphone (topic signal: Vaultaire)
