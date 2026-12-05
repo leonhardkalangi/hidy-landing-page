@@ -913,7 +913,7 @@ A: You can share a readable copy from the vault, for example to save it. That co
 # Secure sharing: one vault, shared with one person at a time
 URL: https://hidyapp.com/features/secure-sharing/
 Section: Features
-Updated: 2026-12-03
+Updated: 2026-12-04
 
 Share a single vault, not your whole photo library. You create a 12-word invite, tell it to the other person privately, and they join from Hidy's lock screen. Files stay end-to-end encrypted: iCloud and Hidy can't read them.
 
@@ -951,6 +951,8 @@ Sending photos through Messages or a shared album puts readable copies in more p
 - Tell the person the 12 words. Make a new invite for each person.
 
 The step-by-step version is in share a vault with Hidy Vault Pro.
+
+Not sure whether a shared vault fits your case? Our guide to private photo sharing apps compares it with links and AirDrop.
 
 ## Ways to give someone a photo
 
@@ -1425,7 +1427,7 @@ A: No. Hidy Vault is for iPhone (iOS 16 or later).
 # Hidy Vault vs Private Photo Vault
 URL: https://hidyapp.com/compare/hidy-vs-private-photo-vault/
 Section: Compare
-Updated: 2026-10-22
+Updated: 2026-12-05
 
 Private Photo Vault (Pic Safe) is a feature-rich vault that has been on the App Store since 2011: PIN or pattern lock, break-in reports, a decoy password and a private browser. Hidy Vault does fewer things, with vault keys derived from your pattern and free encrypted backup.
 
@@ -3144,7 +3146,7 @@ A: They are controlled in iOS Settings > Notifications > Show Previews.
 # Apple Intelligence photo scanning on iPhone
 URL: https://hidyapp.com/guides/apple-intelligence-photo-scanning/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-05
 
 Apple Intelligence lets you search your Photos library with a plain description, like "Maya skateboarding in a tie-dye shirt." It reads your library to answer, and it runs on iPhone 16 models, iPhone 15 Pro and iPhone 15 Pro Max with iOS 18.1 or later.
 
@@ -4895,7 +4897,7 @@ A: Apple's page states no time or quantity limit for opting out or for the Share
 # iPhone photo recovery after delete
 URL: https://hidyapp.com/guides/iphone-photo-recovery-after-delete/
 Section: Guides
-Updated: 2026-11-15
+Updated: 2026-12-05
 
 Open Photos, scroll to Utilities, tap Recently Deleted, unlock it, then tap the photo and Recover. Deleted photos stay there for 30 days. After that they are permanently deleted and cannot be recovered.
 
@@ -5510,7 +5512,7 @@ A: The same steps work. The free plan holds 10 videos per vault; Pro removes the
 # One-time payment photo vault for iPhone
 URL: https://hidyapp.com/guides/one-time-payment-photo-vault/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-05
 
 Yes, you can buy a photo vault once. Hidy Vault Pro Lifetime is a $39.99 one-time purchase on the US App Store, with no monthly fee. The free tier covers 3 vaults if you do not need more.
 
@@ -5980,6 +5982,108 @@ A: Yes. Open the shared album, tap the album options button, tap the album name,
 
 ---
 
+# Private photo sharing app for iPhone: how to choose one
+URL: https://hidyapp.com/guides/private-photo-sharing-app-iphone/
+Section: Guides
+Updated: 2026-12-04
+
+A private photo sharing app should limit who can open a photo, keep the file encrypted in transit and at rest, and tell you plainly what the recipient can save or forward. Compare how each method handles access, recipient copies, and the copy left on your iPhone.
+
+Quick answer:
+- Ask first: can the recipient save, forward or screenshot the photo?
+- Check the link: does it expire, and can it be opened by anyone who finds it?
+- Check the copy: does the photo stay in your camera roll and iCloud after sending?
+
+## What does "private" mean when you share a photo?
+
+Three questions decide it: who can open the photo, what the recipient keeps after opening it, and what stays on your own phone once it is sent. A sharing method can be strong on one and weak on another, so decide which one matters most before you pick.
+
+If you only need the mechanics of sending one photo, our guide to sharing private photos from iPhone covers that. This page is about choosing the tool.
+
+## Who can open it?
+
+Apple's Shared Albums ask the owner to choose between invited people and anyone with the link, on iOS 27 or later. On iOS 26 or earlier, turning on Public Website publishes the album to a website anyone can see. Shared Albums are not end-to-end encrypted, even with Advanced Data Protection turned on.
+
+For holiday photos that is workable, but a photo you would not want indexed or forwarded needs a different method. A link that anyone can open is a link that can travel.
+
+iCloud Shared Photo Library is different: up to five other people, and every member can view, edit and delete the photos. That arrangement shares a household, not a single private send.
+
+## What does the recipient keep?
+
+Assume the recipient gets a full copy they can save, forward, or show to someone else. Hidy is honest about this too: sharing a file out of Hidy gives the recipient a readable copy.
+
+Plan for that second copy. If the photo must not circulate, do not send it through a tool that hands over a full-resolution file.
+
+## What stays on your phone?
+
+If the photo lives in your camera roll, it also syncs to iCloud Photos when that is on. With iCloud Photos on, deleting it on your iPhone also removes it from iCloud and every device signed in with the same Apple Account; Recently Deleted keeps it 30 days. Sending it through another app does not change that copy.
+
+In Hidy Vault, photos are encrypted with AES-256-GCM, including file names and thumbnails. After importing from Photos, Hidy offers to delete the originals; iOS asks you to confirm and keeps them in Recently Deleted up to 30 days. The offer can be turned off in Settings.
+
+## A short checklist before you install anything
+
+- Who can open the link or invite? Named people, or anyone who has it?
+
+- Does it expire? A link that lives forever is a link you have lost control of.
+
+- What does the recipient keep? Assume a full copy unless the app says otherwise in plain words.
+
+- Is the photo still in your camera roll? If yes, the share did not make it private.
+
+- Is the app's own storage encrypted? Check whether the vendor says how, not just that it does.
+
+- Does it need an account? If it does, ask what the provider could see or hold.
+
+## How to verify an app's encryption claims
+
+A vendor's word is a start, not proof. Look for a named cipher and a described key path, not just the phrase "encrypted." Hidy, for example, says AES-256-GCM encrypts file contents, file names, thumbnails, folders and notes, and that PBKDF2-HMAC-SHA256 with 310,000 iterations combines your pattern with a device secret in the iPhone Keychain to derive the key.
+
+Look too for what the vendor does not claim. Hidy has no independent cryptographic audit yet, and an open vault is readable on screen. Knowing where the protection stops is the core of choosing a private photo sharing app for iPhone.
+
+## How Hidy's sharing works
+
+Hidy Vault Pro shares a whole vault, not a single photo. The owner sends a 12-word invite privately, and the other person chooses "Join a shared vault" on the lock screen and picks their own pattern. Each invite expires after 48 hours, and there is one per person.
+
+Everyone invited sees and adds to the same files through the owner's iCloud, end-to-end encrypted. Removing someone stops future syncing, but what they already have stays on their device. Any tool that has already delivered a file faces the same limit.
+
+For a single photo you want to send once, Hidy is not the right shape. Use it when you want a small group to keep working from the same encrypted set of files over time. See secure sharing and the step-by-step share a vault guide.
+
+Hidy is free for three vaults, 100 photos and 10 videos per vault, with documents, notes, recovery, backups, camera and on-device encryption included. Pro adds unlimited vaults, photos and videos, sync, sharing a vault, a decoy vault and disguised app icons. US App Store prices are $1.99 per week, $19.99 per year with a 7-day trial for eligible users, or $39.99 lifetime; other countries differ. Pro is sold only inside the app.
+
+## Which method for which job?
+
+- One photo, one person, once: a method where you can limit access to named people and, if possible, set an expiry.
+
+- A family album over months: Shared Albums fit, as long as you accept that they are not end-to-end encrypted; iCloud Shared Photo Library adds editing and deleting for up to five other people.
+
+- A long-term encrypted set of files a small group works from: a shared Hidy vault, with the invite limit and the fact that copies stay with people you remove.
+
+## What about locking the Photos app itself?
+
+On iOS 18 and later you can touch and hold the Photos app, choose Require Face ID, and lock it. Built-in apps can be locked but not hidden. That keeps a borrower out of your library. It does nothing about a photo you have already sent.
+
+## Limits worth knowing
+
+- Hidy has no screenshot blocking or detection. While a vault is open, what is on screen can be captured.
+
+- An open vault is readable on screen. Hidy has no independent cryptographic audit yet.
+
+- Hidy's pattern cannot be reset if forgotten. Each vault can have a 12-word recovery phrase, shown once, so keep it on paper.
+
+- Do not uninstall Hidy to troubleshoot. Local vaults and the Keychain secret can be lost.
+
+- Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+FAQ:
+Q: Can any app stop a recipient from screenshotting a photo?
+A: No app can prevent a person from capturing a screen with another device. Hidy has no screenshot blocking or detection; while a vault is open, what is on screen can be captured.
+Q: Is AirDrop private?
+A: AirDrop is not covered by the Apple documentation we rely on here, so we do not make claims about how it delivers files or what the recipient keeps.
+Q: Does deleting a photo from my phone delete the copy I sent?
+A: Not necessarily. With Shared Albums, deleting an album permanently deletes its photos from subscribers' devices. With a file shared out of Hidy, the recipient has a readable copy that stays.
+
+---
+
 # How to remove location from iPhone photos
 URL: https://hidyapp.com/guides/remove-location-from-iphone-photos/
 Section: Guides
@@ -6387,7 +6491,7 @@ Read the sharing limits in Hidy's security model
 # How to share private photos from iPhone securely
 URL: https://hidyapp.com/guides/share-private-photos-iphone/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-04
 
 Every way of sending a photo leaves a readable copy with the other person, and often in chat backups too. Secure sharing means fewer copies, no location data, and a way to stop sharing future photos.
 
@@ -6422,6 +6526,8 @@ For a set of photos you keep adding to, a shared vault avoids the camera roll on
 Hidy Vault sharing is part of Pro.
 
 Before you send anything, check your iPhone AirDrop privacy settings so only the people you expect can offer you a file.
+
+If you are still deciding which tool to use, see our guide to choosing a private photo sharing app on iPhone.
 
 FAQ:
 Q: Is there a way to unsend a photo?
@@ -6520,7 +6626,7 @@ A: It deletes verification codes after AutoFill uses them. Apple documents it fo
 # How to stop iCloud Photos syncing to other devices
 URL: https://hidyapp.com/guides/stop-icloud-photos-syncing-other-devices/
 Section: Guides
-Updated: 2026-11-13
+Updated: 2026-12-05
 
 To stop this iPhone from syncing, go to Settings > [your name] > iCloud > Photos and turn off Sync this iPhone. That affects only this iPhone. Turning iCloud Photos off for the whole Apple Account is a separate, bigger step.
 
