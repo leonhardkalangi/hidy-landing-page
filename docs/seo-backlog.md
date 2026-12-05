@@ -4,7 +4,7 @@
 - [!] 2026-12-05 needs-facts guides/organize-photo-vault-folders-iphone (topic signal: Vaultaire)
 - [!] 2026-12-05 needs-quality guides/calculator-app-to-hide-photos-iphone (What calculator-style vault apps do and what to check. Hidy has a disguised icon but is not a working calculator. Link compare/hidy-vs-calculator-vault-apps.)
 - [x] 2026-12-05 guides/lock-photo-album-iphone (How to lock one photo album on iPhone: say plainly what Photos can and cannot lock, then the vault option. Do not repeat guides/lock-photos-iphone; link to it.)
-- [ ] guides/video-hider-app-iphone (topic signal: Vaultaire)
+- [x] 2026-12-05 guides/video-hider-app-iphone (topic signal: Vaultaire)
 - [ ] guides/turn-off-photo-location-sharing-iphone (topic signal: Vaultaire)
 - [ ] guides/exif-metadata-iphone-photos (topic signal: Vaultaire)
 - [x] 2026-10-22 guides/hidden-album-vs-vault-app — skipped (covered by compare/hidy-vs-apple-hidden-album); published guides/secret-folder-iphone instead
