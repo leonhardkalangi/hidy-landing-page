@@ -1,0 +1,93 @@
+---
+{
+ "title": "EXIF Metadata on iPhone Photos: View and Remove It",
+ "description": "See what EXIF metadata an iPhone photo carries, how to view it in Photos, remove location, and what Hidy Vault strips on import.",
+ "h1": "EXIF metadata on iPhone photos",
+ "lead": "An iPhone photo carries EXIF metadata: the camera, lens, date and time, and often the GPS location. You can view it in Photos by tapping the photo and the info button, and remove location with Adjust Location.",
+ "card": "What an iPhone photo records about where and how it was taken, how to view it, and how to strip the location.",
+ "quick": [
+  "<strong>View:</strong> open the photo in Photos and tap the <strong>ⓘ</strong> button.",
+  "<strong>Remove location:</strong> ⓘ &gt; Adjust Info &gt; Adjust Location &gt; <strong>No Location</strong>.",
+  "<strong>Stop it at the source:</strong> Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Camera &gt; Never."
+ ],
+ "faq": [
+  [
+   "Can Photos remove EXIF fields other than location?",
+   "Apple's pages describe adjusting date and time and adjusting location. They do not describe a built-in step that clears every other field."
+  ],
+  [
+   "Does Hidy Vault remove all EXIF metadata?",
+   "With Optimized import quality, Hidy removes location data from photos and videos. Original keeps the file exactly as it is."
+  ],
+  [
+   "Does the Hidden album strip metadata?",
+   "Apple's pages do not say that hiding a photo changes its metadata."
+  ]
+ ],
+ "related": [
+  "/guides/remove-location-from-iphone-photos/",
+  "/features/location-removal/",
+  "/tools/photo-metadata-remover/",
+  "/guides/hide-photos-iphone/"
+ ],
+ "sources": [
+  [
+   "Apple: See photo and video information on iPhone",
+   "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+  ],
+  [
+   "Apple: Manage location metadata in Photos",
+   "https://support.apple.com/guide/personal-safety/manage-location-metadata-in-photos-ips0d7a5df82/web"
+  ],
+  [
+   "Apple: iCloud data security overview",
+   "https://support.apple.com/en-us/102651"
+  ]
+ ],
+ "order": 30,
+ "published": "2026-12-06",
+ "updated": "2026-12-06"
+}
+---
+<h2>What EXIF metadata does an iPhone photo carry?</h2>
+<p>EXIF is the block of information a camera writes into a photo file. On iPhone, Apple's photo information screen lists the device, the date and time, and camera details such as lens, shutter speed and file size. Photos taken with location services on can also carry where they were taken.</p>
+<p>A photo of your living room can say which street the living room is on.</p>
+
+<h2>How do I view a photo's metadata on iPhone?</h2>
+<ol>
+<li>Open the photo or video in Photos.</li>
+<li>Tap the <strong>ⓘ</strong> button, or swipe up.</li>
+<li>Read the details Apple shows: device, date and time, and camera information.</li>
+</ol>
+<p>Apple's page describes this screen as photo and video information. It lists device, date and time, and camera details. You can also adjust date and time or location from the same info screen.</p>
+
+<h2>How do I remove location from an iPhone photo?</h2>
+<p>Apple's Personal Safety guide gives a direct route for one item:</p>
+<ol>
+<li>Open the photo in Photos.</li>
+<li>Tap <strong>ⓘ</strong>.</li>
+<li>Tap <strong>Adjust Info</strong>, then <strong>Adjust Location</strong>.</li>
+<li>Choose <strong>No Location</strong>.</li>
+</ol>
+<p>You can also change the date and time the same way, and revert either change later from the same menu. For several photos, select the thumbnails in Photos first, then make the adjustment. Apple's cited pages do not specify a numeric limit for viewing or editing EXIF metadata; batch changes are described without a stated item-count limit.</p>
+<p>To stop the Camera recording location in the first place, go to Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Camera and choose <strong>Never</strong>. Photos you take after that start without a location.</p>
+
+<h2>How do I check what metadata is left after the change?</h2>
+<p>Reopen the photo, tap <strong>ⓘ</strong>, and open <strong>Adjust Info</strong> to see the date and location fields.</p>
+
+<h2>How do I share a photo without its location?</h2>
+<p>When you share from Photos, tap <strong>Options</strong> in the share sheet and turn <strong>Location</strong> off.</p>
+
+<h2>What does Hidy Vault do with metadata?</h2>
+<p>Hidy imports photos and videos from Photos, and its default import quality is <strong>Optimized</strong>. In that mode Hidy removes location data from photos and videos and stores smaller files. If optimizing fails, the original is stored instead.</p>
+<p><strong>Original</strong> quality keeps files exactly as they are, location included. Choose it only when you need the untouched file.</p>
+<p>Hidy's own camera saves photos straight into the vault, so they never reach the Photos library. Hidy encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM. The pattern you draw, combined with a device secret in the iPhone Keychain, derives the key.</p>
+<p>If you want a vault for photos you would rather not have on your camera roll, <a href="{{app}}">Hidy Vault is on the App Store</a>.</p>
+
+<h2>What EXIF metadata can you not remove on iPhone?</h2>
+
+
+<h2>Limits worth knowing</h2>
+<p>Removing location is not the same as removing every field. Apple's pages describe location, date and time, and camera information; they do not describe a step that clears every other tag in the file.</p>
+<p>Hidy's Optimized import removes location data. Hidy has no independent cryptographic audit yet, and an open vault is readable on screen. Hidy also has no screenshot blocking, so a photo on screen can be captured.</p>
+<p>For a broader walkthrough, see <a href="/guides/remove-location-from-iphone-photos/">removing location from iPhone photos</a>. For what Hidy strips on import, see <a href="/features/location-removal/">location removal</a>.</p>
