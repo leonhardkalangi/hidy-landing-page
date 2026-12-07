@@ -21,7 +21,7 @@
 - [!] 2026-10-28 needs-facts guides/lock-files-app-iphone
 - [!] 2026-10-28 needs-facts guides/stop-whatsapp-photos-saving-camera-roll
 - [x] 2026-10-28 guides/one-time-payment-photo-vault (Lifetime plan; prices from homepage only)
-- [ ] guides/offline-photo-vault-no-account
+- [!] 2026-12-07 needs-quality guides/offline-photo-vault-no-account
 - [!] 2026-10-29 needs-facts guides/what-is-exif-data (link tools/photo-metadata-remover)
 - [!] 2026-10-29 needs-facts guides/aes-256-encryption-explained
 - [x] 2026-10-30 guides/end-to-end-encryption-photos
@@ -29,7 +29,7 @@
 - [x] 2026-10-31 guides/which-apps-can-see-your-photos (Limited Photos Access)
 - [!] 2026-11-01 needs-facts scenarios/coworker-saw-photos-work-phone
 - [x] 2026-11-01 scenarios/kids-using-parents-iphone
-- [ ] scenarios/medical-photos-on-iphone
+- [!] 2026-12-07 needs-quality scenarios/medical-photos-on-iphone
 - [x] 2026-11-02 scenarios/screenshots-of-private-chats
 - [x] 2026-11-03 guides/turn-off-shared-library-iphone (topic signal: Vaultaire)
 - [!] 2026-11-04 needs-facts guides/unsubscribe-shared-album-notify-iphone (topic signal: Vaultaire)
@@ -37,7 +37,7 @@
 - [!] 2026-11-06 needs-facts compare/hidy-vs-hide-it-pro (App Store listing id523488488)
 - [!] 2026-11-06 needs-facts compare/hidy-vs-icloud-shared-library
 - [!] 2026-11-06 needs-facts compare/hidy-vs-google-photos-locked-folder
-- [ ] guides/photo-vault-screenshot-protection-iphone (topic signal: Vaultaire)
+- [!] 2026-12-07 needs-quality guides/photo-vault-screenshot-protection-iphone (topic signal: Vaultaire)
 - [x] 2026-11-12 guides/photo-privacy-work-managed-iphone (topic signal: Vaultaire)
 - [x] 2026-11-13 guides/set-up-second-iphone-without-photos (topic signal: Vaultaire)
 - [ ] guides/gallery-safe-app-alternative-iphone (topic signal: Vaultaire)
