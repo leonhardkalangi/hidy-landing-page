@@ -1,0 +1,100 @@
+---
+{
+ "title": "Gallery Safe app alternative for iPhone: what to use instead",
+ "description": "A Gallery Safe alternative for iPhone: what iOS can lock on its own, what a vault app adds, and how Hidy Vault handles patterns, backups and limits.",
+ "h1": "Gallery Safe app alternative for iPhone",
+ "lead": "If Gallery Safe is gone from your iPhone or you no longer trust it, you have two real options: lock things with iOS itself, or move private photos into an encrypted vault app. This page covers each option, and where Hidy Vault stops.",
+ "card": "What iOS can lock on its own, what a vault adds, and where Hidy Vault stops.",
+ "quick": [
+  "<strong>Free, built in:</strong> hide single photos in the Hidden album; locking the Photos app itself needs iOS 18 or later.",
+  "<strong>Vault app:</strong> files are encrypted with a key derived from your pattern plus a Keychain device secret, not just hidden behind a screen."
+ ],
+ "faq": [
+  [
+   "Is Gallery Safe still available on the App Store?",
+   "Check the App Store yourself before relying on it. This page compares iOS and Hidy Vault against facts we can verify and makes no claim about Gallery Safe."
+  ],
+  [
+   "Can I compare Hidy Vault to Gallery Safe feature by feature?",
+   "This page compares iOS and Hidy Vault using facts we can verify, and makes no claim about Gallery Safe's features."
+  ],
+  [
+   "Can I use Hidy Vault for free?",
+   "Yes. Free covers 3 vaults, 100 photos and 10 videos per vault, plus documents, notes, recovery and backups. Pro adds unlimited vaults, photos and videos, sync, sharing, a decoy vault and disguised icons."
+  ],
+  [
+   "What happens if I forget my Hidy pattern?",
+   "Use that vault's 12-word recovery phrase to reopen it and choose a new pattern. Hidy cannot reset a forgotten pattern for you."
+  ],
+  [
+   "Does Hidy work on iPad?",
+   "Hidy Vault is built for iPhone and needs iOS 16 or later. This page makes no claim about iPad support."
+  ]
+ ],
+ "related": [
+  "/guides/are-photo-vault-apps-safe/",
+  "/guides/switch-from-photo-vault/",
+  "/guides/lock-photos-iphone/",
+  "/compare/hidy-vs-apple-hidden-album/"
+ ],
+ "sources": [
+  [
+   "Apple: Lock or hide an app on iPhone",
+   "https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios"
+  ],
+  [
+   "Apple: Delete or hide photos and videos",
+   "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+  ],
+  [
+   "Apple: Hidden album",
+   "https://support.apple.com/en-us/104987"
+  ]
+ ],
+ "order": 30,
+ "published": "2026-12-08",
+ "updated": "2026-12-08"
+}
+---
+<h2>First, what iOS can lock without any app</h2>
+<p>Before you install anything, know what the iPhone already does. Locking or hiding an app is an iOS 18 or later feature, as Apple's guide on <a href="https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios">locking or hiding an app</a> describes: touch and hold the app, tap <strong>Require Face ID</strong>, authenticate, then tap <strong>Hide and Require Face ID</strong>. Hidden apps move to a Hidden folder in the App Library.</p>
+<p>For single items, open Photos, touch and hold a photo or video, tap <strong>Hide</strong>, then confirm. Hidden items go to the Hidden collection, which on iOS 16 and later is locked by default and needs Face ID, Touch ID or the passcode. Apple's <a href="https://support.apple.com/en-us/104987">Hidden album page</a> shows the path: Collections &gt; Utilities &gt; Hidden &gt; View Album. You can remove the collection from view in Settings &gt; Apps &gt; Photos by turning off <strong>Show Hidden Album</strong>. With iCloud Photos on, hiding on one device hides the item on the others.</p>
+
+
+<h2>What a vault app adds that iOS does not</h2>
+<p>A vault app stores a copy of the file encrypted. In Hidy Vault, AES-256-GCM encrypts file contents, file names, thumbnails, folders and notes. Large videos are encrypted in authenticated chunks.</p>
+<p>The key comes from your pattern plus a device secret held in the iPhone Keychain, derived with PBKDF2-HMAC-SHA256 at 310,000 iterations. The pattern is not a password screen in front of a folder; it is part of the key. Our page on <a href="/features/pattern-encryption/">pattern encryption</a> explains the difference.</p>
+<p>You unlock by drawing a pattern on a 5×5 grid with at least 6 different dots. Each valid pattern opens its own vault, so one pattern can hold work documents and another can hold personal photos. There is no list of vaults on the lock screen and no wrong-pattern message. An unused pattern opens a new, empty vault that is saved once you add the first item.</p>
+
+<h2>Migrating from another vault app</h2>
+<p>You add photos and videos from Photos, or any file from Files, and one import takes up to 50 photos or videos. So the practical route is to export your private media out of the old app into Photos or Files first, then import it into Hidy. Whether your old app can do that export is something you will need to check in that app before you remove it.</p>
+
+<h2>Moving photos in, and what happens to the originals</h2>
+<ol>
+<li>Open Hidy and draw a pattern. An unused pattern opens a new, empty vault.</li>
+<li>Add photos or videos from Photos, or any file from Files.</li>
+<li>Choose import quality. <strong>Optimized</strong> is the default: smaller files (HEIC or JPEG, up to 3,024 px) and location data removed from photos and videos. <strong>Original</strong> keeps files exactly.</li>
+<li>After an import from Photos, Hidy offers to delete the originals. iOS asks you to confirm, and the photos stay in Recently Deleted up to 30 days.</li>
+</ol>
+<p>For video, Optimized re-encodes to HEVC at up to 1920×1080 with sharing-safe metadata filtering, and the original is kept if re-encoding fails or is not smaller. Original keeps the file as it is.</p>
+<p>You can turn that delete offer off in Settings. If you would rather keep the camera roll untouched, use Hidy's own camera instead: photos taken with it save straight into the vault and never reach the Photos library. Deleting a file inside Hidy cannot be undone, and Hidy keeps no Recently Deleted of its own.</p>
+
+<h2>Where Hidy Vault is weaker than you might expect</h2>
+<ul>
+<li><strong>No Face ID or Touch ID unlock.</strong> The pattern is the way in.</li>
+<li><strong>No screenshot blocking or detection.</strong> While a vault is open, anyone can capture what is on screen.</li>
+
+<li><strong>An open vault is readable on screen.</strong> Hidy locks when the app goes to the background and covers the app switcher, but a vault you leave open is visible.</li>
+<li><strong>Storage is partly visible.</strong> Someone examining the app's storage can see approximate file sizes and how many vault folders exist, not contents or names.</li>
+<li><strong>Sharing out makes a readable copy.</strong> If you share a file out of Hidy, the recipient gets a readable copy.</li>
+</ul>
+
+<h2>Backups decide whether a vault is worth it</h2>
+<p>Each Hidy vault can have its own 12-word recovery phrase, shown once. It reopens the vault if you forget the pattern, and it opens that vault's encrypted backups on any iPhone.</p>
+<p>iCloud backup is per vault and needs the phrase first. Hidy encrypts files on the iPhone before upload and stores them in your own iCloud through CloudKit, updated after every change. You can also export a backup file to Files, iCloud Drive or AirDrop, and restore it from the lock screen with <strong>Restore from iCloud</strong> or <strong>Restore from a backup file</strong> and then the phrase.</p>
+<p>Keep the words on paper somewhere safe. Anyone with the 12 words and that vault's backup can open it. And do not uninstall Hidy to troubleshoot: you can lose local vaults and the Keychain secret. Our <a href="/guides/backup-and-recovery/">backup and recovery guide</a> walks through it.</p>
+
+<h2>Free vs Pro, and who should skip Hidy</h2>
+<p>Free covers 3 vaults, 100 photos and 10 videos per vault, plus documents, notes, recovery, backups, the camera and on-device encryption. Pro adds unlimited vaults, photos and videos, sync across devices, sharing a vault, a decoy vault and disguised app icons. US prices are $1.99 a week, $19.99 a year with a 7-day trial for eligible users, or $39.99 lifetime. Other countries differ.</p>
+<p>Skip Hidy if you want Face ID unlock or screenshot protection, or a working fake calculator. Hidy's disguised icons are Calculator, Notes, Weather and Tasks, but the name under the icon stays "Hidy Vault", and Hidy is not a working fake calculator.</p>
+<p>If you mainly want to stop a casual glance, iOS alone may be enough. If you want the files themselves encrypted and out of the library, install <a href="{{app}}">Hidy Vault from the App Store</a> and start with one vault.</p>
