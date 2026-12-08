@@ -524,7 +524,7 @@ A: No. An unknown pattern opens an empty vault that is only saved once you add t
 # Location removal: photos stored without where they were taken
 URL: https://hidyapp.com/features/location-removal/
 Section: Features
-Updated: 2026-12-03
+Updated: 2026-12-06
 
 By default, Hidy imports photos and videos in Optimized quality. That saves space and removes location data from them. If you need files exactly as they were, switch the import setting to Original.
 
@@ -556,6 +556,8 @@ One honest limit: if a file can't be optimized, Hidy stores the original rather 
 ## Removing location before sharing
 
 Hidy's setting protects what's in the vault. For a photo you're about to post or send, use the free photo metadata remover. It runs in your browser and doesn't upload the file. Or follow how to remove location from iPhone photos using iOS's own options.
+
+For the wider view of what a photo file carries, read EXIF metadata on iPhone photos.
 
 ## Optimized or Original
 
@@ -987,7 +989,7 @@ A: No, sharing a vault is part of Pro.
 # Hidy Vault vs the iPhone Hidden album
 URL: https://hidyapp.com/compare/hidy-vs-apple-hidden-album/
 Section: Compare
-Updated: 2026-12-03
+Updated: 2026-12-05
 
 The Hidden album is free, built in and good at keeping photos out of a casual scroll. It unlocks with your iPhone passcode and stays in your photo library. Hidy Vault keeps encrypted copies outside the library, behind a pattern your passcode doesn't open.
 
@@ -1028,6 +1030,8 @@ If you are wondering whether there is a Hidden album Face ID bypass, the short a
 For the step-by-step version of the Hidden album setup, read our secret photo album guide.
 
 Part of our guide to how to hide photos on iPhone.
+
+For the full breakdown of where each one stores the file, see this guide to video hider apps for iPhone.
 
 ## Where it falls short
 
@@ -3846,6 +3850,88 @@ A: They solve different problems. Advanced Data Protection protects iCloud data 
 
 ---
 
+# EXIF metadata on iPhone photos
+URL: https://hidyapp.com/guides/exif-metadata-iphone-photos/
+Section: Guides
+Updated: 2026-12-06
+
+An iPhone photo carries EXIF metadata: the camera, lens, date and time, and often the GPS location. You can view it in Photos by tapping the photo and the info button, and remove location with Adjust Location.
+
+Quick answer:
+- View: open the photo in Photos and tap the ⓘ button.
+- Remove location: ⓘ > Adjust Info > Adjust Location > No Location.
+- Stop it at the source: Settings > Privacy & Security > Location Services > Camera > Never.
+
+## What EXIF metadata does an iPhone photo carry?
+
+EXIF is the block of information a camera writes into a photo file. On iPhone, Apple's photo information screen lists the device, the date and time, and camera details such as lens, shutter speed and file size. Photos taken with location services on can also carry where they were taken.
+
+A photo of your living room can say which street the living room is on.
+
+## How do I view a photo's metadata on iPhone?
+
+- Open the photo or video in Photos.
+
+- Tap the ⓘ button, or swipe up.
+
+- Read the details Apple shows: device, date and time, and camera information.
+
+Apple's page describes this screen as photo and video information. It lists device, date and time, and camera details. You can also adjust date and time or location from the same info screen.
+
+## How do I remove location from an iPhone photo?
+
+Apple's Personal Safety guide gives a direct route for one item:
+
+- Open the photo in Photos.
+
+- Tap ⓘ.
+
+- Tap Adjust Info, then Adjust Location.
+
+- Choose No Location.
+
+You can also change the date and time the same way, and revert either change later from the same menu. For several photos, select the thumbnails in Photos first, then make the adjustment. Apple's cited pages do not specify a numeric limit for viewing or editing EXIF metadata; batch changes are described without a stated item-count limit.
+
+To stop the Camera recording location in the first place, go to Settings > Privacy & Security > Location Services > Camera and choose Never. Photos you take after that start without a location.
+
+## How do I check what metadata is left after the change?
+
+Reopen the photo, tap ⓘ, and open Adjust Info to see the date and location fields.
+
+## How do I share a photo without its location?
+
+When you share from Photos, tap Options in the share sheet and turn Location off.
+
+## What does Hidy Vault do with metadata?
+
+Hidy imports photos and videos from Photos, and its default import quality is Optimized. In that mode Hidy removes location data from photos and videos and stores smaller files. If optimizing fails, the original is stored instead.
+
+Original quality keeps files exactly as they are, location included. Choose it only when you need the untouched file.
+
+Hidy's own camera saves photos straight into the vault, so they never reach the Photos library. Hidy encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM. The pattern you draw, combined with a device secret in the iPhone Keychain, derives the key.
+
+If you want a vault for photos you would rather not have on your camera roll, Hidy Vault is on the App Store.
+
+## What EXIF metadata can you not remove on iPhone?
+
+## Limits worth knowing
+
+Removing location is not the same as removing every field. Apple's pages describe location, date and time, and camera information; they do not describe a step that clears every other tag in the file.
+
+Hidy's Optimized import removes location data. Hidy has no independent cryptographic audit yet, and an open vault is readable on screen. Hidy also has no screenshot blocking, so a photo on screen can be captured.
+
+For a broader walkthrough, see removing location from iPhone photos. For what Hidy strips on import, see location removal.
+
+FAQ:
+Q: Can Photos remove EXIF fields other than location?
+A: Apple's pages describe adjusting date and time and adjusting location. They do not describe a built-in step that clears every other field.
+Q: Does Hidy Vault remove all EXIF metadata?
+A: With Optimized import quality, Hidy removes location data from photos and videos. Original keeps the file exactly as it is.
+Q: Does the Hidden album strip metadata?
+A: Apple's pages do not say that hiding a photo changes its metadata.
+
+---
+
 # Forgot your vault pattern? What you can still do
 URL: https://hidyapp.com/guides/forgot-vault-pattern/
 Section: Guides
@@ -3905,7 +3991,7 @@ A: No. Deleting the app can delete the local vaults and the Keychain secret they
 # Gallery lock photo locker: how to lock your photos on iPhone
 URL: https://hidyapp.com/guides/gallery-lock-photo-locker/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-08
 
 A gallery lock photo locker keeps private photos behind a check before they open. On iPhone you have three real options: the Hidden album, a locked Photos app, or an encrypted vault app like Hidy Vault.
 
@@ -4423,7 +4509,7 @@ A: Yes. You can reset all suggestions: in Photos, open Collections, tap your acc
 # How to hide a vault app on iPhone
 URL: https://hidyapp.com/guides/hide-vault-app-iphone/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-08
 
 On iOS 18 and later, touch and hold the app and choose Hide and Require Face ID. It disappears from the Home Screen, App Library and search, and moves to a locked Hidden folder. Hidy Vault Pro can also use a Calculator, Notes, Weather or Tasks icon.
 
@@ -4477,7 +4563,7 @@ A: No. App Store purchase history and Screen Time can still show the app.
 # How to hide videos on iPhone
 URL: https://hidyapp.com/guides/hide-videos-iphone/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-05
 
 On iOS 16 and later, the Hidden album is locked by default. Touch and hold a video, tap Hide, and it moves out of your Library into that locked album. For videos you want encrypted, not just tucked away, use a vault app like Hidy Vault.
 
@@ -4563,6 +4649,8 @@ The Hidden album is the fastest option. A locked note is fine for a single clip.
 Hiding is camouflage. Encryption is what protects the file. For videos you would not want a partner, a repair technician, or a border officer to see, move them into a vault rather than just hiding them.
 
 Part of our guide to how to hide photos on iPhone.
+
+If you want the video out of Photos entirely, a video hider app stores it encrypted inside the app instead.
 
 FAQ:
 Q: Does hiding a video delete it?
@@ -5017,7 +5105,7 @@ A: No. Deleting an item from Recovered skips Recently Deleted, happens immediate
 # iPhone Safari Private Browsing: What It Hides and What It Doesn't
 URL: https://hidyapp.com/guides/iphone-safari-private-browsing/
 Section: Guides
-Updated: 2026-11-26
+Updated: 2026-12-08
 
 Open Safari, tap the More button (…), then New Private Tab. Private Browsing stops Safari from saving your history, searches and AutoFill details on that iPhone. It does not hide your activity from your network, your employer or your carrier.
 
@@ -5251,10 +5339,108 @@ A: Apple says server-side Apple Intelligence features have daily usage limits th
 
 ---
 
+# How to lock a photo album on iPhone
+URL: https://hidyapp.com/guides/lock-photo-album-iphone/
+Section: Guides
+Updated: 2026-12-05
+
+You cannot lock an ordinary album in the Photos app. Apple's lock covers only the Hidden and Recently Deleted albums, and it opens with Face ID, Touch ID or your passcode. To keep one album's photos behind a separate lock, move them into an encrypted vault.
+
+Quick answer:
+- Photos: only the Hidden and Recently Deleted albums lock, with Face ID, Touch ID or passcode.
+- Your own albums: Photos offers no separate lock.
+- Real option: move the album's photos into an encrypted vault and delete the originals.
+
+## Can you lock one album in Photos?
+
+No. Apple's documented lock covers the Hidden and Recently Deleted albums. Your own albums, the ones you create and name, have no separate lock in the Photos app.
+
+So there are two honest routes: fold the photos into the Hidden album, or move them into an encrypted vault. The rest of this page covers both, starting with what Photos actually locks.
+
+## What Photos can lock
+
+On iOS 16 and later, the Hidden and Recently Deleted albums come locked by default. They open with Face ID, Touch ID or your passcode.
+
+To view the Hidden album: open Photos, tap Collections, scroll to Utilities, tap Hidden, then View Album, and authenticate.
+
+To hide a photo or video, touch and hold it and tap Hide, then confirm. To hide several, tap Select in the Photos grid, pick the items, tap More, then Hide.
+
+Apple says hiding moves a photo out of the Library, other albums and the Photos widget. It lands in the Hidden album. With iCloud Photos on, hidden on one device means hidden on your other devices using the same Apple Account.
+
+You can also remove the Hidden album from view. Go to Settings > Apps > Photos and turn off Show Hidden Album.
+
+## Change the lock setting
+
+The Hidden and Recently Deleted albums can also be unlocked rather than locked. Go to Settings > Apps > Photos and turn off Use Face ID, Use Touch ID or Use Passcode, as applicable. That changes the default from locked to unlocked for the protected albums.
+
+## Why the Hidden album is not an album lock
+
+Apple's documented lock is a property of the Hidden and Recently Deleted albums, not of a user-created album. The Hidden album also opens with your iPhone passcode, so anyone who knows that passcode can get in, which matters if the person you are hiding from is a partner or family member who knows your code.
+
+The Hidden album remains part of your photo library. Even with Advanced Data Protection, Apple says some Photos metadata stays under standard protection, including whether an item is marked hidden.
+
+For a fuller comparison of the Hidden album and a vault, see Hidy Vault vs the iPhone Hidden album.
+
+## An encrypted vault instead
+
+A vault app stores files encrypted on the iPhone. Hidy Vault encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM. The key derives from a pattern you draw on a 5×5 grid, at least 6 different dots, combined with a device secret in the iPhone Keychain.
+
+Hidy shows no list of vaults and no wrong-pattern message. Each valid pattern opens its own vault. An unused pattern opens a new, empty vault, saved only once you add the first item.
+
+## Move one album into a vault
+
+- Install Hidy Vault from the App Store.
+
+- Draw a pattern with at least 6 different dots. That pattern opens this vault.
+
+- Import the album's photos and videos from Photos. Hidy takes up to 50 items per import.
+
+- Leave import quality on Optimized to remove location data and shrink files, or choose Original to keep files exactly as they are.
+
+- After the import, Hidy offers to delete the originals. iOS asks you to confirm and keeps them in Recently Deleted up to 30 days. You can turn this offer off in Settings.
+
+- Set up the vault's 12-word recovery phrase. It reopens the vault if you forget the pattern.
+
+Deleting the originals removes them from every album in Photos, not just the one you moved. With iCloud Photos on, the deletion also reaches every device signed in with the same Apple Account, and Recently Deleted holds them for 30 days before they are gone for good. If iCloud storage is over its limit, deleted photos are removed immediately and do not go to Recently Deleted.
+
+If you would rather keep the photos in Photos and just hide them, read how to lock photos on iPhone for the three ways compared.
+
+## Limits to know first
+
+- Hidy has no Face ID or Touch ID unlock. The pattern is the way in.
+
+- Hidy cannot reset a forgotten pattern. The recovery phrase is your only way back.
+
+- An open vault is readable on screen. Hidy has no screenshot blocking or detection.
+
+- Sharing a file out of Hidy gives the recipient a readable copy.
+
+- Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+- No independent cryptographic audit of Hidy has been done yet.
+
+- Do not uninstall Hidy to troubleshoot. You can lose local vaults and the Keychain secret.
+
+The free version allows 3 vaults, 100 photos and 10 videos per vault. Pro adds unlimited vaults and photos, sync, sharing, a decoy vault and disguised icons.
+
+FAQ:
+Q: Can I lock a Shared Album?
+A: No. Apple's documented album lock covers only the Hidden and Recently Deleted albums. Shared Albums are also not end-to-end encrypted, even with Advanced Data Protection.
+Q: Does hiding a photo remove it from my other albums?
+A: Yes. Apple says hiding moves the photo out of the Library, other albums and the Photos widget, into the Hidden album.
+Q: Can I change what unlocks the Hidden album?
+A: Yes. Go to Settings > Apps > Photos and turn off Use Face ID, Use Touch ID or Use Passcode as needed. That changes the default from locked to unlocked for the protected albums.
+Q: What happens if I forget the vault pattern?
+A: Hidy cannot reset it. A vault's 12-word recovery phrase reopens it, so keep those words on paper.
+Q: Does the Hidden album lock work on an older iPhone?
+A: The Hidden album lock needs iOS 16 or later.
+
+---
+
 # How to lock photos on iPhone in 2026: 3 ways compared
 URL: https://hidyapp.com/guides/lock-photos-iphone/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-05
 
 To lock photos on iPhone, hide them: they move to the Hidden album, which iOS locks with Face ID by default. To lock them with something other than your iPhone passcode, move them into an encrypted vault app.
 
@@ -5341,6 +5527,8 @@ If you are weighing a pattern against a PIN or Face ID, see pattern lock vs PIN 
 If you want the wider picture, see our guide to a gallery lock photo locker and how it differs from a simple album lock.
 
 Part of our guide to how to hide photos on iPhone.
+
+If you want to protect one album rather than single photos, see how to lock a photo album on iPhone.
 
 FAQ:
 Q: Can I put a password on a single photo on iPhone?
@@ -6087,7 +6275,7 @@ A: Not necessarily. With Shared Albums, deleting an album permanently deletes it
 # How to remove location from iPhone photos
 URL: https://hidyapp.com/guides/remove-location-from-iphone-photos/
 Section: Guides
-Updated: 2026-11-24
+Updated: 2026-12-06
 
 Open the photo, tap the More button, then Adjust Info, Adjust Location and No Location. To send a photo without its location, tap Options in the share sheet and turn off Location. To stop recording location at all, set the Camera's Location Services to Never.
 
@@ -6131,6 +6319,8 @@ Hidy Vault imports photos in Optimized quality by default, which removes locatio
 Location is only one metadata field; see metadata cleaner apps and C2PA for what iPhone Photos does not strip.
 
 Editing brightness is separate from location data; for the free iPhone route, read lighten dark photos online free.
+
+If you want the full picture of what a photo records, see our guide to EXIF metadata on iPhone photos.
 
 FAQ:
 Q: Does the share sheet remove all metadata?
@@ -6254,7 +6444,7 @@ A: Yes, if it's the Hidden album, a locked note or a locked app; each accepts yo
 # Secret photo album on iPhone: what iOS hides and what it doesn't
 URL: https://hidyapp.com/guides/secret-photo-album-iphone/
 Section: Guides
-Updated: 2026-11-27
+Updated: 2026-12-08
 
 The closest thing to a secret photo album on iPhone is the Hidden album in Photos. It is locked by default, and you can hide the album itself in Settings. It is not a separate encrypted space, though: hidden photos still live in your photo library and follow iCloud Photos.
 
@@ -6340,6 +6530,8 @@ Remember the 30-day Recently Deleted window.
 - New on the App Store. Hidy is a young app, so it does not have a long record of ratings or reviews yet.
 
 If your concern is a partner or relative who knows your iPhone passcode, the Hidden album will not hold. A vault with its own pattern is a different barrier. Our comparison of Hidy Vault and the Hidden album goes through the trade-offs, and the full guide to hiding photos covers every iOS option.
+
+For locking a whole album instead of single photos, read lock a photo album on iPhone.
 
 FAQ:
 Q: Is the Hidden album a real secret photo album?
@@ -7113,6 +7305,95 @@ A: The organizer plus up to five other people, and one shared library at a time.
 
 ---
 
+# Video hider app for iPhone: what actually hides videos
+URL: https://hidyapp.com/guides/video-hider-app-iphone/
+Section: Guides
+Updated: 2026-12-05
+
+You can hide a video in the Photos Hidden album, lock the app that holds it, or move a copy into an encrypted vault app like Hidy Vault. Each does a different job, and the import step matters more than most guides admit.
+
+Quick answer:
+- Photos: open the video, tap More (…), then Hide. It moves to the Hidden collection.
+- Hidden album: locked by default on iOS 16 and later, opened with Face ID, Touch ID or the passcode.
+- Vault app: you import a copy of the video and it is stored encrypted inside the app; the Photos original stays until you delete it.
+
+## What does the iPhone do on its own?
+
+Apple's Photos app can hide a video without any extra app. Open the video, tap More (…), then Hide. The video moves to the Hidden collection and no longer appears in the library or other albums. To hide several at once, swipe down to the full grid, tap Select, pick the videos, then tap More (…) and Hide.
+
+On iOS 16 and later, the Hidden album locks by default. Opening it asks for Face ID, Touch ID or the passcode. To reach it, go to Collections, then Utilities, then Hidden, and tap View Album. To bring a video back, open the Hidden album, touch and hold the video, then tap Unhide. You can also turn off Show Hidden Album in Photos settings, which removes the album from view, and you can change the Hidden album lock in Settings, then Apps, then Photos, then Use Face ID.
+
+If iCloud Photos is on, hiding a video on one device also hides it on the other devices signed in to the same account. The lock is real, but it is a lock on a folder inside Photos.
+
+## What a video hider app adds
+
+A dedicated app changes where a copy of the video lives. You import it, and it is stored encrypted inside the app rather than in Photos behind a locked album.
+
+Hidy Vault works this way. You import a video from Photos, or record one with Hidy's own camera so the recording goes straight into the vault and never reaches the Photos library. The app encrypts the file with AES-256-GCM, along with its name, thumbnail and folder. Large videos are encrypted in authenticated chunks.
+
+Unlocking is by pattern on a 5×5 grid, at least six different dots. Each valid pattern opens its own vault, so one pattern can hold work videos and another can hold personal ones. There is no list of vaults and no wrong-pattern message. Hidy has no account, no analytics or advertising SDK, and no Hidy server that stores vaults.
+
+## Hidden album vs a vault app
+
+Photos Hidden albumHidy Vault
+Where the video livesInside PhotosEncrypted inside the app
+Opened withFace ID, Touch ID or passcodePattern on a 5×5 grid
+Separate spacesNoOne vault per pattern
+Photos original after importNot applicableStays until you delete it; Hidy offers to do that
+CostFreeFree tier, Pro for more
+
+Pick the Hidden album when a quick glance is the concern and you want nothing installed.
+
+## How to move a video into Hidy
+
+- Open Hidy and draw your pattern.
+
+- Use the add menu to import from Photos, or choose Take photo or video to record straight into the vault.
+
+- Pick up to 50 photos or videos in one import.
+
+- After importing, Hidy offers to delete the originals from Photos. iOS asks you to confirm, and the originals stay in Recently Deleted up to 30 days.
+
+Import quality defaults to Optimized. For videos that means re-encoding to HEVC at up to 1920×1080 with sharing-safe metadata filtering. Hidy keeps the original if re-encoding fails or is not smaller. Choose Original if you want the file exactly as it is.
+
+You can turn the delete offer off in Settings if you would rather clean up Photos yourself.
+
+## Hiding the app itself
+
+A vault icon on your Home Screen invites questions even when the contents are encrypted. On iOS 18 and later you can touch and hold the app, tap Require Face ID, then Hide and Require Face ID. Apple says the app moves to a Hidden folder in App Library and its content stays out of search, notification previews and Siri suggestions. You can hide only apps you downloaded.
+
+Hidy Vault Pro also offers disguised icons: Calculator, Notes, Weather or Tasks. The name under the icon stays Hidy Vault, and Hidy is not a working fake calculator.
+
+## Limits you should know
+
+- An open vault is readable on screen. Hidy has no screenshot blocking or detection, so nothing stops a screenshot taken while a video plays.
+
+- Hidy has no independent cryptographic audit yet.
+
+- Someone examining the app's storage can see approximate file sizes and the number of vault folders, but not contents or names.
+
+- Hidy cannot reset a forgotten pattern. Each vault can have a 12-word recovery phrase, shown once, that reopens it.
+
+- Do not uninstall Hidy to troubleshoot. You can lose local vaults and the Keychain secret.
+
+- Sharing a file out of Hidy gives the recipient a readable copy.
+
+The free tier allows 3 vaults, 100 photos and 10 videos per vault. Pro lifts those limits and adds sync, sharing, the decoy vault and disguised icons.
+
+If you want the built-in route first, see how to hide videos on iPhone. If you are choosing an app, Hidy Vault is on the App Store.
+
+FAQ:
+Q: Does hiding a video in Photos delete it?
+A: No. Hiding only moves the video to the Hidden collection. It stays on the iPhone until you delete it, and a deleted video sits in Recently Deleted for 30 days.
+Q: Can I hide a video without a third-party app?
+A: Yes. Photos ships with a Hidden album. It keeps the video out of the main library and other albums, and iOS 16 and later lock the album by default.
+Q: Is a video hider app the same as a video player with a lock?
+A: Not always. Some apps only hide their own library. Check whether the app encrypts the file and whether the Photos original is removed after import.
+Q: What happens to a vault video if I delete the app?
+A: Apple says deleting an app removes the app and its data from the iPhone. In Hidy, do not uninstall to troubleshoot, because you can lose local vaults and the Keychain secret.
+
+---
+
 # What shows in iPhone photo memories
 URL: https://hidyapp.com/guides/what-shows-in-iphone-photo-memories/
 Section: Guides
@@ -7689,7 +7970,7 @@ A: Each side can be up to 8000 pixels.
 # Remove EXIF data and metadata from a photo
 URL: https://hidyapp.com/tools/photo-metadata-remover/
 Section: Tools
-Updated: 2026-12-03
+Updated: 2026-12-08
 
 Open a photo to see the location, camera and time data hidden inside it. Then save a clean copy with all of it removed. Everything runs in your browser: the photo never leaves your device.
 
