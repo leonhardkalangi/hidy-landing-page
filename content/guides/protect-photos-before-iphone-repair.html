@@ -1,0 +1,135 @@
+---
+{
+ "title": "Protect Photos Before iPhone Repair: What to Do First",
+ "description": "Back up, lock down and strip your iPhone of private photos before a repair. What Apple's tools cover, what they don't, and where a vault fits.",
+ "h1": "Protect photos before iPhone repair",
+ "lead": "Back up your library, keep the iPhone locked, and decide which photos should not be on the device at all. Move those into an encrypted vault before a technician touches it.",
+ "card": "Back up, lock down, and decide what stays on the iPhone before a technician touches it.",
+ "quick": [
+  "<strong>Back up first:</strong> Apple says to back up before any repair, and the device may come back erased.",
+  "<strong>Decide what stays:</strong> a backup protects against loss, not against on-screen viewing.",
+  "<strong>Move what matters:</strong> an encrypted vault keeps private photos off the camera roll."
+ ],
+ "faq": [
+  [
+   "Will the repair erase my iPhone?",
+   "Apple says a device may come back erased after service, which is why a backup comes first. Newer iOS also has Ready for Repair in Find My. Ask the shop what they will do before you hand it over."
+  ],
+  [
+   "Is the Hidden album enough for a repair?",
+   "It keeps photos out of the main grid, and on iOS 16 and later it is locked. Hidden and Recently Deleted unlock with Face ID, Touch ID or passcode, so it still depends on who can unlock the iPhone."
+  ],
+  [
+   "What if I forget the vault pattern?",
+   "Hidy cannot reset a forgotten pattern. The 12-word recovery phrase for that vault is the way back in, so store it somewhere other than the iPhone."
+  ],
+  [
+   "What should I do after the repair?",
+   "Open the vault and confirm it unlocks, then check the Photos library. If the device came back without the vault, use Hidy's lock-screen restore: choose Restore from iCloud or Restore from a backup file, then enter that vault's 12-word recovery phrase."
+  ]
+ ],
+ "related": [
+  "/scenarios/phone-repair-private-photos/",
+  "/guides/backup-and-recovery/",
+  "/guides/hide-photos-iphone/",
+  "/guides/wipe-iphone-data-before-trade-in/"
+ ],
+ "sources": [
+  [
+   "Apple: Before you get your iPhone repaired",
+   "https://support.apple.com/en-us/109519"
+  ],
+  [
+   "Apple: iCloud Photos",
+   "https://support.apple.com/en-us/108782"
+  ],
+  [
+   "Apple: Advanced Data Protection",
+   "https://support.apple.com/en-us/108756"
+  ],
+  [
+   "Apple: Delete or hide photos and videos",
+   "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+  ]
+ ],
+ "order": 30,
+ "howto": {
+  "name": "Protect photos before iPhone repair",
+  "totalTime": "PT5M",
+  "steps": [
+   [
+    "Back up the iPhone",
+    "Make an iCloud Backup or an encrypted backup on a computer before the repair."
+   ],
+   [
+    "Decide what stays on the device",
+    "Export originals you want to keep elsewhere, and move photos you do not want on the camera roll into an encrypted vault."
+   ],
+   [
+    "Write down the recovery phrase",
+    "Store the vault's 12-word recovery phrase on paper, away from the iPhone."
+   ],
+   [
+    "Hand it over locked",
+    "Keep the iPhone locked and ask the shop, in writing, what they will do with the device."
+   ],
+   [
+    "Verify after the repair",
+    "Open the vault, check the Photos library, and restore the vault on the lock screen with its recovery phrase if needed."
+   ]
+  ]
+ },
+ "published": "2026-12-09",
+ "updated": "2026-12-09"
+}
+---
+<h2>Why a repair is a photo problem</h2>
+<p>A repair means your iPhone leaves your hands. Apple's own repair guidance says to back up first, because the device may come back erased.</p>
+<p>Keeping a copy is only half the job. The other half is deciding what stays readable on the device while someone else has it. A backup solves the first; only removing or encrypting files solves the second.</p>
+
+<h2>Step 1: Back up before anything else</h2>
+<p>Apple says to back up your iPhone before service. Two routes:</p>
+<ul>
+<li><strong>iCloud Backup.</strong> With iCloud Photos on, your photos sync to iCloud and are not part of the daily backup. Without it, the backup may include photos and videos.</li>
+<li><strong>Computer backup.</strong> A backup on a computer is not encrypted by default. Turn on "Encrypt local backup" in Finder or the Apple Devices app and set a password.</li>
+</ul>
+<p>If you use iCloud Photos, Apple recommends keeping your own backup copies of the library anyway. Open Photos, select the items, use Export Unmodified Originals, and save them to Files or a computer before the repair.</p>
+
+<h2>Step 2: Decide what stays on the iPhone</h2>
+<p>For photos you would rather not have on the iPhone during the repair, move them into an encrypted vault and delete the originals from Photos. In <a href="{{app}}">Hidy Vault</a>, imported photos are encrypted with AES-256-GCM, and file names and thumbnails are encrypted too. After an import from Photos, Hidy offers to delete the originals; iOS asks you to confirm and keeps them in Recently Deleted up to 30 days.</p>
+<p>Import quality matters here. The default "Optimized" setting produces smaller files and removes location data from photos and videos; "Original" keeps files exactly. Hidy's photo picker accepts up to 50 photos or videos per import. On the Free tier you get 3 vaults with 100 photos and 10 videos per vault, so check the limits before deleting a large library. Pro removes those caps.</p>
+<p><strong>Warning:</strong> with iCloud Photos on, deleting a photo or video on one device also removes it from iCloud and from every device signed in with the same Apple Account. Recently Deleted keeps it 30 days, then it is gone for good. Confirm your exported copy or vault import succeeded before you delete anything.</p>
+<p>Write down the vault's 12-word recovery phrase on paper and keep it away from the iPhone. Hidy cannot reset a forgotten pattern. Whoever holds those 12 words and that vault's backup can open it, so store them somewhere safe.</p>
+<p>If you would rather not use a vault at all, the export step above is your path: Export Unmodified Originals to Files or a computer, then delete what you do not want on the iPhone, accepting that iCloud Photos propagates the deletion everywhere.</p>
+
+<h2>Step 3: Tighten what is left</h2>
+<p>If some photos stay in Photos, the Hidden album is a reasonable second layer. Apple says hiding moves photos out of the Library, other albums and the Photos widget, and on iOS 16 and later the Hidden album is locked by default. Hidden and Recently Deleted unlock with Face ID, Touch ID or passcode, so the protection depends on who can unlock the iPhone.</p>
+<p>For iCloud, Advanced Data Protection end-to-end encrypts most iCloud data, including Photos and iCloud Backup, with keys held on your trusted devices. It protects the cloud copy, not the screen a technician is looking at.</p>
+<p>You can also remove location metadata: in Photos, More &gt; Adjust Info &gt; Adjust Location &gt; No Location, or set Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Camera &gt; Never.</p>
+
+<h2>Step 4: Hand it over</h2>
+<ul>
+<li>Keep the iPhone locked. Do not volunteer the passcode.</li>
+<li>Ask the shop to confirm in writing what they will do with the device.</li>
+
+<li>If the repair needs a full erase, erase it yourself first: Settings &gt; General &gt; Transfer or Reset iPhone &gt; Erase All Content and Settings. Apple notes this does not delete your iCloud data.</li>
+
+</ul>
+<p>Hidy locks as soon as the app goes to the background and covers the app switcher, so a technician who opens Hidy during the repair sees a locked vault, not an open one. An open vault is readable on screen, so close it yourself before handing the phone over.</p>
+
+<h2>What each option actually covers</h2>
+<table>
+<tr><th>Option</th><th>Protects against</th><th>Does not protect against</th></tr>
+<tr><td>iCloud or computer backup</td><td>Losing photos if the device is erased</td><td>Someone browsing the device during the repair</td></tr>
+<tr><td>Hidden album</td><td>Casual swiping in the main grid</td><td>Anyone who can unlock the iPhone</td></tr>
+<tr><td>Advanced Data Protection</td><td>Apple or a breach reading your iCloud Photos</td><td>On-screen viewing during the repair</td></tr>
+<tr><td>Encrypted vault</td><td>Photos sitting readable on the device</td><td>An open vault left on screen</td></tr>
+</table>
+
+<h2>Step 5: After the repair</h2>
+<p>When the iPhone comes back, open the vault and confirm it unlocks, then check the Photos library. If the vault is missing, use Hidy's lock-screen restore: choose "Restore from iCloud" or "Restore from a backup file", then enter that vault's 12-word recovery phrase. Check the Photos library before deleting anything else. If you used Hidy's import-and-delete offer, the originals are still in Recently Deleted for up to 30 days, so you can recover a file that did not make it into the vault.</p>
+
+<h2>Limits worth knowing</h2>
+<p>An open vault is readable on screen, and Hidy has no screenshot blocking. Someone examining the app's storage can see approximate file sizes and the number of vault folders, though not contents or names. Hidy has no independent cryptographic audit yet.</p>
+<p>If you use a decoy vault, remember its pattern permanently deletes every other vault on that iPhone. Do not set one up casually the night before a repair.</p>
+<p>For the broader picture, see <a href="/scenarios/phone-repair-private-photos/">sending your iPhone for repair with private photos on it</a> and <a href="/guides/backup-and-recovery/">back up and recover a Hidy Vault</a>.</p>
