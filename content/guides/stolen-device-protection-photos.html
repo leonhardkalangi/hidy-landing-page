@@ -1,0 +1,111 @@
+---
+{
+ "title": "Stolen Device Protection and Photos on iPhone: What It Covers",
+ "description": "Stolen Device Protection locks saved passwords and account changes behind Face ID, not your photo library. What it does for photos, and what to use instead.",
+ "h1": "Stolen Device Protection and photos on iPhone",
+ "lead": "Stolen Device Protection does not protect your photos. It guards account and device changes, like saved passwords and changing your Apple Account password, with Face ID and no passcode fallback. Browsing and deleting photos are not on Apple's list of protected actions.",
+ "card": "What Stolen Device Protection does for photos (little), and what to do instead.",
+ "quick": [
+  "<strong>Turn on:</strong> Settings > Face ID & Passcode > Stolen Device Protection.",
+  "It protects saved passwords, credit cards and changing your Apple Account password.",
+  "<strong>Photos:</strong> browsing, deleting and hiding are not protected actions."
+ ],
+ "faq": [
+  [
+   "Does Stolen Device Protection stop someone deleting my photos?",
+   "No. Deleting photos is not one of the actions Apple lists as protected, so the feature does not add a Face ID check there."
+  ]
+ ],
+ "related": [
+  "/scenarios/lost-or-stolen-iphone-private-photos/",
+  "/guides/hide-photos-iphone/",
+  "/guides/lock-photos-iphone/",
+  "/compare/hidy-vs-apple-hidden-album/"
+ ],
+ "sources": [
+  [
+   "Apple: Stolen Device Protection for iPhone",
+   "https://support.apple.com/en-us/120340"
+  ],
+  [
+   "Apple: Lock or hide an app on iPhone",
+   "https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios"
+  ],
+  [
+   "Apple: Delete or hide photos and videos",
+   "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+  ],
+  [
+   "Apple: Hidden album",
+   "https://support.apple.com/en-us/104987"
+  ]
+ ],
+ "order": 30,
+ "howto": {
+  "name": "Turn on Stolen Device Protection on iPhone",
+  "totalTime": "PT5M",
+  "steps": [
+   [
+    "Open the setting",
+    "Go to Settings > Face ID & Passcode (or Touch ID & Passcode) and enter your device passcode."
+   ],
+   [
+    "Turn it on",
+    "Tap Stolen Device Protection and switch it on."
+   ],
+   [
+    "Choose the scope",
+    "Pick Away from Familiar Locations to apply it away from home or work, or Always to apply it everywhere."
+   ]
+  ]
+ },
+ "published": "2026-12-11",
+ "updated": "2026-12-11"
+}
+---
+<h2>What does Stolen Device Protection actually protect?</h2>
+<p>Stolen Device Protection is available on iOS 17.3 or later. With it on, some actions need Face ID or Touch ID, and there is no passcode fallback.</p>
+<p>Photos are not among the actions Apple documents as protected.</p>
+
+<h2>Does it stop someone from opening my photos?</h2>
+<p>No. Browsing the library, opening an album, deleting a photo and hiding a photo are ordinary Photos actions. Apple does not document any of them as protected by Stolen Device Protection.</p>
+<p>Taking new photos is not a protected action either.</p>
+
+<h2>What about the Hidden album?</h2>
+<p>The Hidden album has its own lock, separate from Stolen Device Protection. On iOS 16 and later the album is locked by default. Apple says the Hidden album and Recently Deleted unlock with Face ID, Touch ID or passcode, and that Settings > Apps > Photos > Use Face ID toggles the lock.</p>
+<p>Note the passcode fallback. That lock is a good speed bump, not a wall against someone who knows your passcode. Our comparison of <a href="/compare/hidy-vs-apple-hidden-album/">Hidy Vault and the Hidden album</a> covers the difference in detail.</p>
+
+<h2>How do I turn Stolen Device Protection on?</h2>
+<p>You need a device passcode, Face ID or Touch ID, two-factor authentication for your Apple Account, and Significant Locations enabled through Location Services.</p>
+<ol>
+<li>Open Settings > Face ID & Passcode (or Touch ID & Passcode) and enter your device passcode.</li>
+<li>Tap <strong>Stolen Device Protection</strong> and turn it on.</li>
+<li>Choose <strong>Away from Familiar Locations</strong> to apply it away from home or work, or <strong>Always</strong> to apply it everywhere.</li>
+</ol>
+<p>Apple says it must be on before the loss, so you cannot enable it remotely once the phone is gone.</p>
+
+<h2>What is the Security Delay?</h2>
+<p>Away from familiar locations, some actions need Face ID or Touch ID with no passcode fallback, and some changes, such as changing your Apple Account password, need an hour's security delay.</p>
+
+<h2>How do I turn it off?</h2>
+<p>Go to Settings > Face ID & Passcode (or Touch ID & Passcode) > Stolen Device Protection and turn it off. If it is set to Always, or set to Away from Familiar Locations while you are away, Apple requires Start Security Delay and the one-hour delay.</p>
+
+<h2>So how do I protect the photos themselves?</h2>
+<p>Stolen Device Protection is about the account and the device. For the photos themselves, you have a few options:</p>
+<ul>
+<li><strong>Lock the Photos app.</strong> On iOS 18 or later, touch and hold the Photos app icon and choose Require Face ID. The app then relocks when you quit it. This is a built-in option for the app as a whole.</li>
+<li><strong>Use a separate encrypted vault.</strong> In <a href="{{app}}">Hidy Vault</a>, each pattern opens its own vault, and AES-256-GCM covers file contents, names, thumbnails, folders and notes. The pattern plus a device secret in the iPhone Keychain derive the key.</li>
+<li><strong>Move sensitive photos out of the camera roll.</strong> A vault only helps if the photos are actually inside it. Hidy imports from Photos and can offer to delete the originals afterward, with iOS asking you to confirm and keeping them in Recently Deleted up to 30 days.</li>
+<li><strong>Keep the library small and the passcode private.</strong> The fewer people who know your passcode, the fewer ways in.</li>
+</ul>
+
+<h2>What Stolen Device Protection and a vault each miss</h2>
+<ul>
+<li>Stolen Device Protection does not touch photo browsing, deleting or hiding, and it does not mention the Photos app in Apple's documentation.</li>
+<li>It only works if it was on before the phone was lost.</li>
+<li>Hidy has no Face ID or Touch ID unlock of its own. You draw a pattern.</li>
+<li>Hidy cannot reset a forgotten pattern. The 12-word recovery phrase is the way back in, so keep it on paper somewhere safe.</li>
+<li>An open vault is readable on screen, and Hidy has no screenshot blocking. Someone watching over your shoulder sees what you see.</li>
+<li>Hidy has no independent cryptographic audit yet.</li>
+</ul>
+<p>If the phone is already gone, start with <a href="/scenarios/lost-or-stolen-iphone-private-photos/">lost or stolen iPhone: what happens to your private photos</a>.</p>
