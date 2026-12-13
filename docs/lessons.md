@@ -3,8 +3,9 @@
 Maintained by scripts/seo-loop.mjs from claims the reviewer removed; fed into the writer's prompt.
 Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit by hand.
 
+- Don't claim Hidy's encryption, storage or app has been independently audited or verified.
 - Don't state what a setting, toggle or feature change does to existing or future items, or that it applies only to new imports or files already stored.
-- Don't name UI paths, buttons, menus or options beyond those in the allowed facts, such as an import quality option, a settings location, or a file info panel.
+- Don't name UI paths, buttons, menus or options beyond those in the allowed facts, such as an import quality option, a settings location, a file info panel, or a Photos privacy settings path.
 - Don't add setup requirements, prerequisites or iOS version numbers for Apple features beyond the allowed facts, such as Significant Locations, two-factor authentication, or a minimum iOS version.
 - Don't describe the steps, delays or biometric checks of Apple security features beyond the allowed facts, such as a security delay flow, a second biometric check, or how to turn a feature off.
 - Don't list protected actions or scenarios for Apple security features beyond the allowed facts, such as passkeys, AutoFill, Lost Mode, erasing the device, or changing the Apple Account password.
@@ -25,6 +26,5 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim Hidy's encryption does or does not re-encode, recompress or alter the file.
 - Don't claim whether the Hidden album or hidden photos are encrypted, or how they are stored on the device.
 - Don't claim that hidden photos can be found, recovered or accessed with tools or by someone with device access.
-- Don't claim that unhiding and deleting removes photos from the Hidden album or any other iOS behaviour beyond the allowed facts.
-- Don't claim that the iPhone passcode alone is enough to open the Hidden album or Recently Deleted.
-- Don't claim that the Photos app cannot be deleted, or what happens to the Photos app when deleted.
+- Don't claim that hiding moves photos out of the Library, other albums or the Photos widget, or that hidden photos remain in the library.
+- Don't claim that the iPhone passcode alone is enough to open the Hidden album or Recently Deleted, or which biometrics open them.

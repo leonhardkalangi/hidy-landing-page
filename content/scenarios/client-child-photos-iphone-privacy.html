@@ -1,0 +1,126 @@
+---
+{
+ "title": "Client Child Photos on iPhone: Privacy for Photographers",
+ "description": "Photographers: keep client child photos out of the camera roll and limit app access. Use a locked vault, check Recently Deleted, and know what iOS can't hide.",
+ "h1": "Client child photos on iPhone: keeping them private",
+ "lead": "Keep client child photos in a locked, encrypted vault instead of your camera roll, and limit which apps can see your Photos library. iOS helps, but it does not cover everything.",
+ "card": "Client child photos need a separate, encrypted home and tight app permissions, not just a hidden album.",
+ "quick": [
+  "<strong>Limit app access:</strong> Settings &gt; Privacy &amp; Security &gt; Photos &gt; app &gt; Limited Access.",
+  "<strong>Vault them:</strong> import into <a href=\"{{app}}\">Hidy Vault</a> and delete the originals from Photos.",
+  "<strong>Know the gaps:</strong> the Hidden album can be locked but is not a vault, and screenshots are not blocked."
+ ],
+ "faq": [
+  [
+   "Is it legal to store client child photos on my iPhone?",
+   "That depends on your contract, consent forms and local law. Write down what parents agreed to, how long you keep the images and when you delete them. Hidy encrypts files on the device, but it does not create consent or replace a written agreement."
+  ],
+  [
+   "Can I share a client gallery straight from Hidy?",
+   "Sharing a file out of Hidy gives the recipient a readable copy, so it leaves the encrypted vault. For delivery, export only the photos the client needs and send them through a service that lets you set an expiry and revoke access."
+  ],
+  [
+   "What happens if I forget the vault pattern?",
+   "Hidy cannot reset it. A 12-word recovery phrase, set per vault, reopens the vault and its encrypted backups. Keep those words on paper somewhere safe, because anyone with the words and that vault's backup can open it. Without either, the files stay locked."
+  ],
+  [
+   "Does Hidy stop someone from taking a screenshot?",
+   "No. Hidy has no screenshot blocking or detection. While a vault is open, anyone can capture what is on screen."
+  ]
+ ],
+ "related": [
+  "/guides/which-apps-can-see-your-photos/",
+  "/guides/are-photo-vault-apps-safe/",
+  "/features/secure-camera/",
+  "/scenarios/private-reference-photos-iphone/"
+ ],
+ "sources": [
+  [
+   "Apple: Control access to information in apps on iPhone",
+   "https://support.apple.com/guide/iphone/iph251e92810/ios"
+  ],
+  [
+   "Apple: Set up parental controls to manage your child's iPhone or iPad",
+   "https://support.apple.com/en-us/105121"
+  ],
+  [
+   "Apple: Check for sensitive images and videos on your child's device",
+   "https://support.apple.com/guide/child-safety/check-for-sensitive-images-and-videos-y9m439p34b0x/web"
+  ],
+  [
+   "Apple: Use Screen Time on your iPhone or iPad",
+   "https://support.apple.com/en-us/108806"
+  ],
+  [
+   "Apple: Delete or hide photos and videos",
+   "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+  ]
+ ],
+ "order": 30,
+ "published": "2026-12-13",
+ "updated": "2026-12-13"
+}
+---
+<h2>Why the camera roll is the wrong place for client child photos</h2>
+<p>Your camera roll is a shared surface. A family member borrowing your phone can swipe through it. Client child photos deserve a smaller room with a lock.</p>
+<p>Two jobs follow: limit which apps can see your library, and move client work into an encrypted vault with the originals removed from Photos.</p>
+
+<h2>Step 1: Limit which apps can see your photos</h2>
+<ol>
+<li>Open <strong>Settings &gt; Privacy &amp; Security &gt; Photos</strong>.</li>
+<li>Tap an app that does not need your library.</li>
+<li>Choose <strong>None</strong>, <strong>Limited Access</strong> or <strong>Full Access</strong>. With Limited Access, pick only the photos and videos that app may use.</li>
+</ol>
+<p>Apple says apps ask the first time they want your photos, and you can change the choice later in Settings. Do this for social apps, editors and anything you installed once and forgot.</p>
+<p>This limits app access. It does not hide photos from the Photos app itself, from someone holding your unlocked phone, or from your own swipes.</p>
+
+<h2>Step 2: Move client work into an encrypted vault</h2>
+<p><a href="{{app}}">Hidy Vault</a> is an encrypted vault for iPhone. You unlock it by drawing a pattern on a 5×5 grid, at least 6 different dots. Each valid pattern opens its own vault, so you can keep one client's session apart from another's. The pattern plus a device secret in the iPhone Keychain derive the key.</p>
+<ol>
+<li>Import the client photos from Photos, up to 50 per import.</li>
+<li>Let Hidy offer to delete the originals. iOS asks you to confirm and keeps them in Recently Deleted up to 30 days.</li>
+<li>Set a recovery phrase for that vault and write the 12 words on paper.</li>
+</ol>
+<p>With the default Optimized import quality, Hidy stores photos smaller (HEIC or JPEG, up to 3,024 px) and removes location data from photos and videos. Original keeps files exactly as they are. Hidy encrypts file contents, names, thumbnails, folders and notes with AES-256-GCM.</p>
+<p>For a shoot where the photos should never touch the camera roll at all, use Hidy's own camera from the add menu. Those photos save straight into the vault and never reach the Photos library.</p>
+
+<h2>Step 3: Verify the originals are actually gone</h2>
+<p>The delete offer from Hidy sends originals to Recently Deleted, not straight to oblivion. Before you treat a shoot as vaulted only:</p>
+<ol>
+
+<li>Check for the client's frames. Apple says Recently Deleted unlocks with Face ID, Touch ID or your passcode.</li>
+
+</ol>
+<p>Apple notes that if your iCloud storage is over its limit, deleted photos and videos are removed immediately and do not go to Recently Deleted.</p>
+
+<h2>Step 4: Close the gaps iOS does not close</h2>
+<ul>
+<li><strong>Hidden album:</strong> hiding a photo moves it out of the Library, other albums and the Photos widget, and on iOS 16 or later the Hidden album is locked by default. It is a lock, not a vault: Hidy's AES-256-GCM vault is the encrypted home.</li>
+<li><strong>Sharing:</strong> a file shared out of Hidy reaches the recipient as a readable copy. Send only what the client asked for, through a delivery service you can revoke.</li>
+
+<li><strong>Context-switching:</strong> each client on its own pattern keeps one family's shoot out of another's vault.</li>
+</ul>
+
+<h2>If the phone is also used by your own children</h2>
+<p>Apple's Screen Time controls can keep a child's device away from photo access changes. On the parent's iPhone, go to <strong>Settings &gt; Family &gt; [child's name] &gt; Content &amp; Privacy Restrictions</strong>, enter the Screen Time passcode if asked, tap <strong>Privacy Restrictions</strong>, then choose <strong>Photos</strong> and Allow or Don't Allow. The same area can stop apps from requesting photo access at all.</p>
+<p>Communication Safety is a separate setting under <strong>Settings &gt; Family &gt; [child's name] &gt; Communication Safety</strong>. Apple says it can detect suspected nudity in images and videos before they are sent or received, including in Messages, AirDrop, the Photos picker and shared albums. Apple also states it does not have access to the photos or videos analyzed.</p>
+<p>These controls protect a child's device. They do not encrypt your client files. That is still the vault's job.</p>
+
+<h2>What Hidy does not do</h2>
+<ul>
+<li>No Face ID or Touch ID unlock for Hidy itself; you draw the pattern, and tap controls exist.</li>
+<li>No screenshot blocking or detection. Anyone can capture an open vault on screen.</li>
+<li>No reset for a forgotten pattern. The recovery phrase is the way back.</li>
+<li>No independent cryptographic audit yet. The encryption is real, but no external party has reviewed it.</li>
+<li>Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.</li>
+</ul>
+<p>Hidy locks as soon as the app goes to the background and covers the app switcher, with a separate privacy window over open viewers while inactive. Temporary decrypted files are cleared on lock. That closes the gap between apps, not the view while the vault is open in your hand.</p>
+
+<h2>A short checklist before you hand the phone to anyone</h2>
+<ul>
+
+<li>Unneeded apps set to Limited Access or None.</li>
+<li>Recovery phrase written down and stored away from the phone.</li>
+<li>Contract, consent and deletion dates recorded for each client.</li>
+</ul>
+<p>Privacy for client child photos is a set of habits: the vault holds the files, the permissions and the paperwork hold the rest.</p>
