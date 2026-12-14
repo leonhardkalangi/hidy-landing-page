@@ -4,6 +4,7 @@ Maintained by scripts/seo-loop.mjs from claims the reviewer removed; fed into th
 Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit by hand.
 
 - Don't claim Hidy's encryption, storage or app has been independently audited or verified.
+- Don't claim what happens to photos on a device when iCloud Photos is turned off on that one device, or whether photos already stored there are removed or kept.
 - Don't state what a setting, toggle or feature change does to existing or future items, or that it applies only to new imports or files already stored.
 - Don't name UI paths, buttons, menus or options beyond those in the allowed facts, such as an import quality option, a settings location, a file info panel, or a Photos privacy settings path.
 - Don't add setup requirements, prerequisites or iOS version numbers for Apple features beyond the allowed facts, such as Significant Locations, two-factor authentication, or a minimum iOS version.
@@ -27,4 +28,3 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim whether the Hidden album or hidden photos are encrypted, or how they are stored on the device.
 - Don't claim that hidden photos can be found, recovered or accessed with tools or by someone with device access.
 - Don't claim that hiding moves photos out of the Library, other albums or the Photos widget, or that hidden photos remain in the library.
-- Don't claim that the iPhone passcode alone is enough to open the Hidden album or Recently Deleted, or which biometrics open them.
