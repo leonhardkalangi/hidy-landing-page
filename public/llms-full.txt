@@ -683,7 +683,7 @@ A: Yes. Open the vault, then change its pattern in Settings. If you forgot it, u
 # Auto-lock and privacy screen: nothing left open behind you
 URL: https://hidyapp.com/features/privacy-screen/
 Section: Features
-Updated: 2026-12-03
+Updated: 2026-12-14
 
 Hidy locks the vault the moment the app goes to the background. While it's inactive, a privacy screen covers its content, including the app switcher preview and any photo or document viewer that was open.
 
@@ -1629,6 +1629,110 @@ A: A backup file saved somewhere you can reach is the other route. Either one st
 
 ---
 
+# Client child photos on iPhone: keeping them private
+URL: https://hidyapp.com/scenarios/client-child-photos-iphone-privacy/
+Section: Scenarios
+Updated: 2026-12-13
+
+Keep client child photos in a locked, encrypted vault instead of your camera roll, and limit which apps can see your Photos library. iOS helps, but it does not cover everything.
+
+Quick answer:
+- Limit app access: Settings > Privacy & Security > Photos > app > Limited Access.
+- Vault them: import into Hidy Vault and delete the originals from Photos.
+- Know the gaps: the Hidden album can be locked but is not a vault, and screenshots are not blocked.
+
+## Why the camera roll is the wrong place for client child photos
+
+Your camera roll is a shared surface. A family member borrowing your phone can swipe through it. Client child photos deserve a smaller room with a lock.
+
+Two jobs follow: limit which apps can see your library, and move client work into an encrypted vault with the originals removed from Photos.
+
+## Step 1: Limit which apps can see your photos
+
+- Open Settings > Privacy & Security > Photos.
+
+- Tap an app that does not need your library.
+
+- Choose None, Limited Access or Full Access. With Limited Access, pick only the photos and videos that app may use.
+
+Apple says apps ask the first time they want your photos, and you can change the choice later in Settings. Do this for social apps, editors and anything you installed once and forgot.
+
+This limits app access. It does not hide photos from the Photos app itself, from someone holding your unlocked phone, or from your own swipes.
+
+## Step 2: Move client work into an encrypted vault
+
+Hidy Vault is an encrypted vault for iPhone. You unlock it by drawing a pattern on a 5×5 grid, at least 6 different dots. Each valid pattern opens its own vault, so you can keep one client's session apart from another's. The pattern plus a device secret in the iPhone Keychain derive the key.
+
+- Import the client photos from Photos, up to 50 per import.
+
+- Let Hidy offer to delete the originals. iOS asks you to confirm and keeps them in Recently Deleted up to 30 days.
+
+- Set a recovery phrase for that vault and write the 12 words on paper.
+
+With the default Optimized import quality, Hidy stores photos smaller (HEIC or JPEG, up to 3,024 px) and removes location data from photos and videos. Original keeps files exactly as they are. Hidy encrypts file contents, names, thumbnails, folders and notes with AES-256-GCM.
+
+For a shoot where the photos should never touch the camera roll at all, use Hidy's own camera from the add menu. Those photos save straight into the vault and never reach the Photos library.
+
+## Step 3: Verify the originals are actually gone
+
+The delete offer from Hidy sends originals to Recently Deleted, not straight to oblivion. Before you treat a shoot as vaulted only:
+
+- Check for the client's frames. Apple says Recently Deleted unlocks with Face ID, Touch ID or your passcode.
+
+Apple notes that if your iCloud storage is over its limit, deleted photos and videos are removed immediately and do not go to Recently Deleted.
+
+## Step 4: Close the gaps iOS does not close
+
+- Hidden album: hiding a photo moves it out of the Library, other albums and the Photos widget, and on iOS 16 or later the Hidden album is locked by default. It is a lock, not a vault: Hidy's AES-256-GCM vault is the encrypted home.
+
+- Sharing: a file shared out of Hidy reaches the recipient as a readable copy. Send only what the client asked for, through a delivery service you can revoke.
+
+- Context-switching: each client on its own pattern keeps one family's shoot out of another's vault.
+
+## If the phone is also used by your own children
+
+Apple's Screen Time controls can keep a child's device away from photo access changes. On the parent's iPhone, go to Settings > Family > [child's name] > Content & Privacy Restrictions, enter the Screen Time passcode if asked, tap Privacy Restrictions, then choose Photos and Allow or Don't Allow. The same area can stop apps from requesting photo access at all.
+
+Communication Safety is a separate setting under Settings > Family > [child's name] > Communication Safety. Apple says it can detect suspected nudity in images and videos before they are sent or received, including in Messages, AirDrop, the Photos picker and shared albums. Apple also states it does not have access to the photos or videos analyzed.
+
+These controls protect a child's device. They do not encrypt your client files. That is still the vault's job.
+
+## What Hidy does not do
+
+- No Face ID or Touch ID unlock for Hidy itself; you draw the pattern, and tap controls exist.
+
+- No screenshot blocking or detection. Anyone can capture an open vault on screen.
+
+- No reset for a forgotten pattern. The recovery phrase is the way back.
+
+- No independent cryptographic audit yet. The encryption is real, but no external party has reviewed it.
+
+- Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+Hidy locks as soon as the app goes to the background and covers the app switcher, with a separate privacy window over open viewers while inactive. Temporary decrypted files are cleared on lock. That closes the gap between apps, not the view while the vault is open in your hand.
+
+## A short checklist before you hand the phone to anyone
+
+- Unneeded apps set to Limited Access or None.
+
+- Recovery phrase written down and stored away from the phone.
+
+- Contract, consent and deletion dates recorded for each client.
+
+Privacy for client child photos is a set of habits: the vault holds the files, the permissions and the paperwork hold the rest.
+
+FAQ:
+Q: Is it legal to store client child photos on my iPhone?
+A: That depends on your contract, consent forms and local law. Write down what parents agreed to, how long you keep the images and when you delete them. Hidy encrypts files on the device, but it does not create consent or replace a written agreement.
+Q: Can I share a client gallery straight from Hidy?
+A: Sharing a file out of Hidy gives the recipient a readable copy, so it leaves the encrypted vault. For delivery, export only the photos the client needs and send them through a service that lets you set an expiry and revoke access.
+Q: What happens if I forget the vault pattern?
+A: Hidy cannot reset it. A 12-word recovery phrase, set per vault, reopens the vault and its encrypted backups. Keep those words on paper somewhere safe, because anyone with the words and that vault's backup can open it. Without either, the files stay locked.
+Q: Does Hidy stop someone from taking a screenshot?
+A: No. Hidy has no screenshot blocking or detection. While a vault is open, anyone can capture what is on screen.
+
+---
+
 # Private photos on a work phone, or a work colleague who saw them
 URL: https://hidyapp.com/scenarios/coworker-saw-photos-work-phone/
 Section: Scenarios
@@ -2151,7 +2255,7 @@ A: Only if the vault itself is locked. In Hidy Vault, nothing opens without a va
 # Lost or stolen iPhone: what happens to your private photos
 URL: https://hidyapp.com/scenarios/lost-or-stolen-iphone-private-photos/
 Section: Scenarios
-Updated: 2026-11-15
+Updated: 2026-12-11
 
 If your iPhone is lost or stolen, your private photos are only as safe as the locks you set up beforehand. Here is what to do now, and what iOS can and cannot protect.
 
@@ -2241,6 +2345,8 @@ If someone is forcing you to unlock, see forced to unlock your phone. If you are
 None of this makes a stolen iPhone safe. It raises the cost of getting in, and it buys you time to act.
 
 For photos you deleted yourself, the steps are in iPhone photo recovery after delete.
+
+Stolen Device Protection is worth turning on, but it does not cover your photo library, as our guide to Stolen Device Protection and photos explains.
 
 FAQ:
 Q: Can someone see my hidden photos if my iPhone is stolen?
@@ -2405,7 +2511,7 @@ A: A decoy vault (Pro) opens normally and permanently deletes your other vaults 
 # Sending your iPhone for repair with private photos on it
 URL: https://hidyapp.com/scenarios/phone-repair-private-photos/
 Section: Scenarios
-Updated: 2026-12-03
+Updated: 2026-12-14
 
 Apple asks you to back up before a service appointment, and says your device might come back erased. For private photos, that's two risks: someone seeing them during the repair, and losing them if the phone is wiped.
 
@@ -2450,6 +2556,8 @@ Private photos in the libraryMove into a vault, clear Recently DeletedNothing to
 - Do not erase the phone unless Apple or the repairer requires it and you accept the loss.
 
 - Ask what the technician needs to access and why.
+
+The step-by-step version is in protect photos before iPhone repair.
 
 FAQ:
 Q: Will my Hidy vaults survive an erase?
@@ -2629,7 +2737,7 @@ A: Apple's documentation describes screenshot restrictions only for managed devi
 # Before you sell or trade in your iPhone
 URL: https://hidyapp.com/scenarios/selling-old-iphone/
 Section: Scenarios
-Updated: 2026-12-03
+Updated: 2026-12-14
 
 Apple's checklist ends with Erase All Content and Settings, which removes everything on the device. The risk for private photos is the other way round: forgetting to bring your vaults to the new phone before you erase the old one.
 
@@ -3343,7 +3451,7 @@ A: If they can sign in to your Apple Account, they can reach your iCloud Photos,
 # Are photo vault apps safe? 7 checks before you trust one
 URL: https://hidyapp.com/guides/are-photo-vault-apps-safe/
 Section: Guides
-Updated: 2026-12-08
+Updated: 2026-12-13
 
 Some photo vault apps encrypt your files with a key only you hold. Others put a PIN screen in front of readable files, show ads, or keep a way to reset your access. Seven questions, answered from the App Store page and the app's own documentation, tell them apart.
 
@@ -3398,6 +3506,8 @@ Before you trust any app with your photos, check which apps can see your photos 
 
 Our Gallery Safe alternative guide applies the same checks to one app in detail.
 
+If the photos are client work, especially of children, read keeping client child photos private on iPhone.
+
 FAQ:
 Q: Is "military-grade encryption" a meaningful claim?
 A: It usually means AES, which is good, but says nothing about where the key comes from or who can reset it. Look for those details.
@@ -3411,7 +3521,7 @@ A: Not yet. Hidy has functional regression tests but no independent cryptographi
 # Back up and recover a Hidy Vault
 URL: https://hidyapp.com/guides/backup-and-recovery/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-09
 
 A backup protects the copy. Your recovery phrase protects access to it.
 
@@ -3442,6 +3552,8 @@ Contact support if you are unsure which restore option to use
 If you plan to uninstall, check whether deleting the app deletes your photos first.
 
 Part of our guide to private documents and notes on iPhone.
+
+If the repair ends with a new iPhone, see protecting photos before a repair for what to do first.
 
 ---
 
@@ -5429,7 +5541,7 @@ A: Apple says server-side Apple Intelligence features have daily usage limits th
 # How to lock a photo album on iPhone
 URL: https://hidyapp.com/guides/lock-photo-album-iphone/
 Section: Guides
-Updated: 2026-12-05
+Updated: 2026-12-14
 
 You cannot lock an ordinary album in the Photos app. Apple's lock covers only the Hidden and Recently Deleted albums, and it opens with Face ID, Touch ID or your passcode. To keep one album's photos behind a separate lock, move them into an encrypted vault.
 
@@ -5527,7 +5639,7 @@ A: The Hidden album lock needs iOS 16 or later.
 # How to lock photos on iPhone in 2026: 3 ways compared
 URL: https://hidyapp.com/guides/lock-photos-iphone/
 Section: Guides
-Updated: 2026-12-05
+Updated: 2026-12-11
 
 To lock photos on iPhone, hide them: they move to the Hidden album, which iOS locks with Face ID by default. To lock them with something other than your iPhone passcode, move them into an encrypted vault app.
 
@@ -5616,6 +5728,8 @@ If you want the wider picture, see our guide to a gallery lock photo locker and 
 Part of our guide to how to hide photos on iPhone.
 
 If you want to protect one album rather than single photos, see how to lock a photo album on iPhone.
+
+If you want the account-level protection too, see Stolen Device Protection and photos on iPhone.
 
 FAQ:
 Q: Can I put a password on a single photo on iPhone?
@@ -5729,7 +5843,7 @@ A: Hidy does not claim to strip C2PA. Its Optimized import removes location data
 # How to move photos into a vault app on iPhone
 URL: https://hidyapp.com/guides/move-photos-to-vault-app/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-14
 
 Moving photos into a vault takes three steps: import copies into the vault, delete the originals from Photos, and empty Recently Deleted. Skip the last two and the photos are still in your library.
 
@@ -6359,6 +6473,96 @@ A: Not necessarily. With Shared Albums, deleting an album permanently deletes it
 
 ---
 
+# Protect photos before iPhone repair
+URL: https://hidyapp.com/guides/protect-photos-before-iphone-repair/
+Section: Guides
+Updated: 2026-12-09
+
+Back up your library, keep the iPhone locked, and decide which photos should not be on the device at all. Move those into an encrypted vault before a technician touches it.
+
+Quick answer:
+- Back up first: Apple says to back up before any repair, and the device may come back erased.
+- Decide what stays: a backup protects against loss, not against on-screen viewing.
+- Move what matters: an encrypted vault keeps private photos off the camera roll.
+
+## Why a repair is a photo problem
+
+A repair means your iPhone leaves your hands. Apple's own repair guidance says to back up first, because the device may come back erased.
+
+Keeping a copy is only half the job. The other half is deciding what stays readable on the device while someone else has it. A backup solves the first; only removing or encrypting files solves the second.
+
+## Step 1: Back up before anything else
+
+Apple says to back up your iPhone before service. Two routes:
+
+- iCloud Backup. With iCloud Photos on, your photos sync to iCloud and are not part of the daily backup. Without it, the backup may include photos and videos.
+
+- Computer backup. A backup on a computer is not encrypted by default. Turn on "Encrypt local backup" in Finder or the Apple Devices app and set a password.
+
+If you use iCloud Photos, Apple recommends keeping your own backup copies of the library anyway. Open Photos, select the items, use Export Unmodified Originals, and save them to Files or a computer before the repair.
+
+## Step 2: Decide what stays on the iPhone
+
+For photos you would rather not have on the iPhone during the repair, move them into an encrypted vault and delete the originals from Photos. In Hidy Vault, imported photos are encrypted with AES-256-GCM, and file names and thumbnails are encrypted too. After an import from Photos, Hidy offers to delete the originals; iOS asks you to confirm and keeps them in Recently Deleted up to 30 days.
+
+Import quality matters here. The default "Optimized" setting produces smaller files and removes location data from photos and videos; "Original" keeps files exactly. Hidy's photo picker accepts up to 50 photos or videos per import. On the Free tier you get 3 vaults with 100 photos and 10 videos per vault, so check the limits before deleting a large library. Pro removes those caps.
+
+Warning: with iCloud Photos on, deleting a photo or video on one device also removes it from iCloud and from every device signed in with the same Apple Account. Recently Deleted keeps it 30 days, then it is gone for good. Confirm your exported copy or vault import succeeded before you delete anything.
+
+Write down the vault's 12-word recovery phrase on paper and keep it away from the iPhone. Hidy cannot reset a forgotten pattern. Whoever holds those 12 words and that vault's backup can open it, so store them somewhere safe.
+
+If you would rather not use a vault at all, the export step above is your path: Export Unmodified Originals to Files or a computer, then delete what you do not want on the iPhone, accepting that iCloud Photos propagates the deletion everywhere.
+
+## Step 3: Tighten what is left
+
+If some photos stay in Photos, the Hidden album is a reasonable second layer. Apple says hiding moves photos out of the Library, other albums and the Photos widget, and on iOS 16 and later the Hidden album is locked by default. Hidden and Recently Deleted unlock with Face ID, Touch ID or passcode, so the protection depends on who can unlock the iPhone.
+
+For iCloud, Advanced Data Protection end-to-end encrypts most iCloud data, including Photos and iCloud Backup, with keys held on your trusted devices. It protects the cloud copy, not the screen a technician is looking at.
+
+You can also remove location metadata: in Photos, More > Adjust Info > Adjust Location > No Location, or set Settings > Privacy & Security > Location Services > Camera > Never.
+
+## Step 4: Hand it over
+
+- Keep the iPhone locked. Do not volunteer the passcode.
+
+- Ask the shop to confirm in writing what they will do with the device.
+
+- If the repair needs a full erase, erase it yourself first: Settings > General > Transfer or Reset iPhone > Erase All Content and Settings. Apple notes this does not delete your iCloud data.
+
+Hidy locks as soon as the app goes to the background and covers the app switcher, so a technician who opens Hidy during the repair sees a locked vault, not an open one. An open vault is readable on screen, so close it yourself before handing the phone over.
+
+## What each option actually covers
+
+OptionProtects againstDoes not protect against
+iCloud or computer backupLosing photos if the device is erasedSomeone browsing the device during the repair
+Hidden albumCasual swiping in the main gridAnyone who can unlock the iPhone
+Advanced Data ProtectionApple or a breach reading your iCloud PhotosOn-screen viewing during the repair
+Encrypted vaultPhotos sitting readable on the deviceAn open vault left on screen
+
+## Step 5: After the repair
+
+When the iPhone comes back, open the vault and confirm it unlocks, then check the Photos library. If the vault is missing, use Hidy's lock-screen restore: choose "Restore from iCloud" or "Restore from a backup file", then enter that vault's 12-word recovery phrase. Check the Photos library before deleting anything else. If you used Hidy's import-and-delete offer, the originals are still in Recently Deleted for up to 30 days, so you can recover a file that did not make it into the vault.
+
+## Limits worth knowing
+
+An open vault is readable on screen, and Hidy has no screenshot blocking. Someone examining the app's storage can see approximate file sizes and the number of vault folders, though not contents or names. Hidy has no independent cryptographic audit yet.
+
+If you use a decoy vault, remember its pattern permanently deletes every other vault on that iPhone. Do not set one up casually the night before a repair.
+
+For the broader picture, see sending your iPhone for repair with private photos on it and back up and recover a Hidy Vault.
+
+FAQ:
+Q: Will the repair erase my iPhone?
+A: Apple says a device may come back erased after service, which is why a backup comes first. Newer iOS also has Ready for Repair in Find My. Ask the shop what they will do before you hand it over.
+Q: Is the Hidden album enough for a repair?
+A: It keeps photos out of the main grid, and on iOS 16 and later it is locked. Hidden and Recently Deleted unlock with Face ID, Touch ID or passcode, so it still depends on who can unlock the iPhone.
+Q: What if I forget the vault pattern?
+A: Hidy cannot reset a forgotten pattern. The 12-word recovery phrase for that vault is the way back in, so store it somewhere other than the iPhone.
+Q: What should I do after the repair?
+A: Open the vault and confirm it unlocks, then check the Photos library. If the device came back without the vault, use Hidy's lock-screen restore: choose Restore from iCloud or Restore from a backup file, then enter that vault's 12-word recovery phrase.
+
+---
+
 # How to remove location from iPhone photos
 URL: https://hidyapp.com/guides/remove-location-from-iphone-photos/
 Section: Guides
@@ -6821,7 +7025,7 @@ A: It stops their future syncing. What they already have stays on their device.
 # Signal disappearing messages on iPhone
 URL: https://hidyapp.com/guides/signal-disappearing-messages-iphone/
 Section: Guides
-Updated: 2026-11-28
+Updated: 2026-12-14
 
 Signal's disappearing messages delete a chat's messages after a timer you set, for everyone in that conversation. Apple's Messages app has no equivalent timer, so the two apps behave very differently on the same iPhone.
 
@@ -6899,6 +7103,90 @@ Q: Do Signal disappearing messages delete photos from my iPhone?
 A: The message disappears from the chat. Treat the underlying file as a separate question and check Signal's own documentation for how it handles media.
 Q: What is Delete After Use in Settings?
 A: It deletes verification codes after AutoFill uses them. Apple documents it for codes only, not for normal texts.
+
+---
+
+# Stolen Device Protection and photos on iPhone
+URL: https://hidyapp.com/guides/stolen-device-protection-photos/
+Section: Guides
+Updated: 2026-12-11
+
+Stolen Device Protection does not protect your photos. It guards account and device changes, like saved passwords and changing your Apple Account password, with Face ID and no passcode fallback. Browsing and deleting photos are not on Apple's list of protected actions.
+
+Quick answer:
+- Turn on: Settings > Face ID & Passcode > Stolen Device Protection.
+- It protects saved passwords, credit cards and changing your Apple Account password.
+- Photos: browsing, deleting and hiding are not protected actions.
+
+## What does Stolen Device Protection actually protect?
+
+Stolen Device Protection is available on iOS 17.3 or later. With it on, some actions need Face ID or Touch ID, and there is no passcode fallback.
+
+Photos are not among the actions Apple documents as protected.
+
+## Does it stop someone from opening my photos?
+
+No. Browsing the library, opening an album, deleting a photo and hiding a photo are ordinary Photos actions. Apple does not document any of them as protected by Stolen Device Protection.
+
+Taking new photos is not a protected action either.
+
+## What about the Hidden album?
+
+The Hidden album has its own lock, separate from Stolen Device Protection. On iOS 16 and later the album is locked by default. Apple says the Hidden album and Recently Deleted unlock with Face ID, Touch ID or passcode, and that Settings > Apps > Photos > Use Face ID toggles the lock.
+
+Note the passcode fallback. That lock is a good speed bump, not a wall against someone who knows your passcode. Our comparison of Hidy Vault and the Hidden album covers the difference in detail.
+
+## How do I turn Stolen Device Protection on?
+
+You need a device passcode, Face ID or Touch ID, two-factor authentication for your Apple Account, and Significant Locations enabled through Location Services.
+
+- Open Settings > Face ID & Passcode (or Touch ID & Passcode) and enter your device passcode.
+
+- Tap Stolen Device Protection and turn it on.
+
+- Choose Away from Familiar Locations to apply it away from home or work, or Always to apply it everywhere.
+
+Apple says it must be on before the loss, so you cannot enable it remotely once the phone is gone.
+
+## What is the Security Delay?
+
+Away from familiar locations, some actions need Face ID or Touch ID with no passcode fallback, and some changes, such as changing your Apple Account password, need an hour's security delay.
+
+## How do I turn it off?
+
+Go to Settings > Face ID & Passcode (or Touch ID & Passcode) > Stolen Device Protection and turn it off. If it is set to Always, or set to Away from Familiar Locations while you are away, Apple requires Start Security Delay and the one-hour delay.
+
+## So how do I protect the photos themselves?
+
+Stolen Device Protection is about the account and the device. For the photos themselves, you have a few options:
+
+- Lock the Photos app. On iOS 18 or later, touch and hold the Photos app icon and choose Require Face ID. The app then relocks when you quit it. This is a built-in option for the app as a whole.
+
+- Use a separate encrypted vault. In Hidy Vault, each pattern opens its own vault, and AES-256-GCM covers file contents, names, thumbnails, folders and notes. The pattern plus a device secret in the iPhone Keychain derive the key.
+
+- Move sensitive photos out of the camera roll. A vault only helps if the photos are actually inside it. Hidy imports from Photos and can offer to delete the originals afterward, with iOS asking you to confirm and keeping them in Recently Deleted up to 30 days.
+
+- Keep the library small and the passcode private. The fewer people who know your passcode, the fewer ways in.
+
+## What Stolen Device Protection and a vault each miss
+
+- Stolen Device Protection does not touch photo browsing, deleting or hiding, and it does not mention the Photos app in Apple's documentation.
+
+- It only works if it was on before the phone was lost.
+
+- Hidy has no Face ID or Touch ID unlock of its own. You draw a pattern.
+
+- Hidy cannot reset a forgotten pattern. The 12-word recovery phrase is the way back in, so keep it on paper somewhere safe.
+
+- An open vault is readable on screen, and Hidy has no screenshot blocking. Someone watching over your shoulder sees what you see.
+
+- Hidy has no independent cryptographic audit yet.
+
+If the phone is already gone, start with lost or stolen iPhone: what happens to your private photos.
+
+FAQ:
+Q: Does Stolen Device Protection stop someone deleting my photos?
+A: No. Deleting photos is not one of the actions Apple lists as protected, so the feature does not add a Face ID check there.
 
 ---
 
@@ -7012,7 +7300,7 @@ A: They stay on the iPhone. If you choose Remove from iPhone, optimized versions
 # How to stop sharing photos with family on iPhone
 URL: https://hidyapp.com/guides/stop-sharing-photos-with-family-iphone/
 Section: Guides
-Updated: 2026-11-30
+Updated: 2026-12-14
 
 Family Sharing does not share your personal photo library by itself. Photos reach family through an iCloud Shared Photo Library or a shared album, and you leave each one in a different place.
 
@@ -7596,7 +7884,7 @@ A: Anyone who can open Photos on an unlocked iPhone can browse Memories. Locking
 # Which apps can see your photos on iPhone?
 URL: https://hidyapp.com/guides/which-apps-can-see-your-photos/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-13
 
 Go to Settings > Privacy & Security > Photos to see every app that has asked for photo access. Tap an app to change what it can see. The App Privacy Report shows when apps used that access in the past 7 days.
 
@@ -7664,6 +7952,8 @@ On a work-managed iPhone, some of these permissions may be controlled by your or
 Beyond app permissions, you can also opt out of iPhone analytics sharing in Settings.
 
 Chat apps are only part of the picture; the same page pairs well with what a disappearing-message timer does and does not delete.
+
+For a photographer's version of this, see client child photos on iPhone.
 
 ## Limits of Hidy Vault
 
