@@ -47,6 +47,7 @@
 - [!] 2026-12-09 needs-facts guides/cloud-photo-storage-privacy (topic signal: Vaultaire)
 - [!] 2026-11-24 needs-facts guides/hdr-to-sdr-photo-converter (topic signal: Vaultaire)
 - [x] 2026-11-24 guides/lighten-dark-photos-online-free (topic signal: Vaultaire)
+- [!] 2026-12-15 needs-quality guides/check-ai-generated-image-iphone (topic signal: Vaultaire)
 - [ ] tools/ (second tool: face/blur or image compressor — PROPOSE first, don't build unasked)
 
 
@@ -94,7 +95,7 @@
 - [!] 2026-12-14 needs-quality scenarios/cloud-backup-photos-family-ipad (topic signal: Vaultaire)
 - [!] 2026-12-14 needs-facts scenarios/custody-evidence-timeline-iphone (topic signal: Vaultaire)
 - [!] 2026-12-14 needs-quality scenarios/debt-collection-bankruptcy-screenshots-iphone (topic signal: Vaultaire)
-- [ ] scenarios/divorce-custody-screenshots-iphone (topic signal: Vaultaire)
+- [x] 2026-12-15 scenarios/divorce-custody-screenshots-iphone (topic signal: Vaultaire)
 - [ ] scenarios/domestic-abuse-evidence-safety-plan-iphone (topic signal: Vaultaire)
 - [ ] scenarios/ex-still-has-shared-album-access (topic signal: Vaultaire)
 - [ ] scenarios/iphone-repair-passcode-privacy (topic signal: Vaultaire)

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hidyapp.com/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/security/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/support/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/privacy/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/download/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/features/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/compare/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/scenarios/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/guides/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/tools/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://hidyapp.com/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/security/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/support/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/privacy/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/download/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/features/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/compare/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/scenarios/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/guides/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://hidyapp.com/tools/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://hidyapp.com/features/app-icons/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/features/decoy-vault/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/features/device-sync/</loc><lastmod>2026-12-03</lastmod></url>
@@ -34,6 +34,7 @@
   <url><loc>https://hidyapp.com/scenarios/client-child-photos-iphone-privacy/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/coworker-saw-photos-work-phone/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/date-scrolled-camera-roll/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://hidyapp.com/scenarios/divorce-custody-screenshots-iphone/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/ex-still-has-shared-album-access/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/forced-to-unlock-phone/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/houseguest-went-through-my-phone/</loc><lastmod>2026-12-03</lastmod></url>
@@ -41,7 +42,7 @@
   <url><loc>https://hidyapp.com/scenarios/kids-using-parents-iphone/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/lost-or-stolen-iphone-private-photos/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/medical-photos-records-iphone/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://hidyapp.com/scenarios/partner-knows-iphone-passcode/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://hidyapp.com/scenarios/partner-knows-iphone-passcode/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/phone-repair-private-photos/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/private-reference-photos-iphone/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/scenarios/screenshots-of-private-chats/</loc><lastmod>2026-12-03</lastmod></url>
@@ -80,7 +81,7 @@
   <url><loc>https://hidyapp.com/guides/lock-photo-album-iphone/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://hidyapp.com/guides/lock-photos-iphone/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://hidyapp.com/guides/metadata-cleaner-app-remove-c2pa/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://hidyapp.com/guides/move-photos-to-vault-app/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://hidyapp.com/guides/move-photos-to-vault-app/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://hidyapp.com/guides/one-time-payment-photo-vault/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://hidyapp.com/guides/password-album-sharing/</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://hidyapp.com/guides/password-protect-pdf-iphone/</loc><lastmod>2026-12-03</lastmod></url>
