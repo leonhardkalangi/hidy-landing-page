@@ -27,3 +27,4 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim whether the Hidden album or hidden photos are encrypted, or how they are stored on the device.
 - Don't claim that hidden photos can be found, recovered or accessed with tools or by someone with device access.
 - Don't claim that hiding moves photos out of the Library, other albums or the Photos widget, or that hidden photos remain in the library.
+- Don't claim that Find My can erase the iPhone remotely or add remote-erase features beyond the allowed facts.
