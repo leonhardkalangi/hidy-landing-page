@@ -1,0 +1,122 @@
+---
+{
+ "title": "Therapist Client Notes on iPhone: Keeping Them Private",
+ "description": "How therapists can keep client notes private on iPhone: locked notes, what they don't cover, and an encrypted vault for session notes and documents.",
+ "h1": "Therapist client notes on iPhone: keeping them private",
+ "lead": "Lock individual notes in Apple Notes with the iPhone passcode or a separate notes password, or keep session notes and documents in an encrypted vault. Apple Notes cannot lock notes that contain PDFs, audio or video, and a locked note stays open for several minutes after you unlock it.",
+ "card": "Locked Notes, their gaps, and an encrypted vault for session notes.",
+ "quick": [
+  "<strong>Apple Notes:</strong> lock a note with the iPhone passcode or a separate notes password.",
+  "Notes with tags, PDFs, audio, video, Keynote, Pages, Numbers, IMAP or sharing <strong>can't be locked</strong>.",
+  "A vault app encrypts notes, files and folders, and locks when you leave the app."
+ ],
+ "faq": [
+  [
+   "Can I lock a note with a separate password from my iPhone passcode?",
+   "Yes. Apple lets you lock notes with the iPhone passcode or a separate notes password. If you forget the notes password, Apple says there is no access to those notes."
+  ],
+  [
+   "What can't be locked in Apple Notes?",
+   "Apple lists notes with tags, PDFs, audio, video, Keynote, Pages, Numbers, IMAP notes and shared notes as unable to be locked. Locked notes in iCloud accounts are end-to-end encrypted."
+  ],
+  [
+   "Is Hidy Vault a HIPAA-compliant record system?",
+   "Hidy Vault is an encrypted vault for files and notes. It has no account and no Hidy server that stores vaults. Whether any app meets your legal and professional obligations is a question for you, not for the app."
+  ],
+  [
+   "What happens to my vault if I uninstall Hidy?",
+   "You can lose local vaults and the Keychain secret. Do not uninstall Hidy to troubleshoot; keep a recovery phrase and a backup."
+  ]
+ ],
+ "related": [
+  "/compare/hidy-vs-apple-notes-lock/",
+  "/features/documents-and-notes/",
+  "/features/encrypted-icloud-backup/",
+  "/scenarios/medical-photos-records-iphone/"
+ ],
+ "sources": [
+  [
+   "Apple: Lock notes",
+   "https://support.apple.com/en-us/102537"
+  ],
+  [
+   "Apple: Create and format notes",
+   "https://support.apple.com/guide/iphone/create-and-format-notes-iph1ac0b3a2/ios"
+  ],
+  [
+   "Apple: Change Notes settings",
+   "https://support.apple.com/guide/iphone/change-notes-settings-iph92579feda/ios"
+  ],
+  [
+   "Apple: Lock or hide an app",
+   "https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios"
+  ],
+  [
+   "Apple: Delete or hide photos and videos",
+   "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+  ],
+  [
+   "Apple: Advanced Data Protection",
+   "https://support.apple.com/en-us/108756"
+  ],
+  [
+   "Apple: Stolen Device Protection",
+   "https://support.apple.com/en-us/120340"
+  ],
+  [
+   "Apple: iCloud data security overview",
+   "https://support.apple.com/en-us/102651"
+  ]
+ ],
+ "order": 30,
+ "published": "2026-12-19",
+ "updated": "2026-12-19"
+}
+---
+<h2>What does Apple Notes offer a therapist?</h2>
+<p>Notes already sits on the iPhone, and you can lock it. Apple says you can lock a note with your iPhone passcode or with a separate notes password. Locking notes requires iOS 16 or later. Apple says locked notes in iCloud accounts are end-to-end encrypted.</p>
+<p>To lock a note, open it, tap More, then Lock. You set the password in Settings &gt; Apps &gt; Notes &gt; Password. If you choose a separate notes password and forget it, Apple says there is no access to those notes.</p>
+<p>Notes also handles the everyday work: headings, checklists, tables, scanned documents and audio recordings. A supervision reminder or an admin to-do list fits comfortably there.</p>
+
+<h2>Where locked notes fall short for client work</h2>
+<ul>
+<li><strong>They stay open.</strong> Apple says locked notes stay open for several minutes after you unlock them. If a client walks in, or you hand the phone to a colleague, the note is still on screen.</li>
+<li><strong>Some content can't be locked.</strong> Apple lists notes with tags, PDFs, audio, video, Keynote, Pages, Numbers, IMAP notes and shared notes as unable to be locked.</li>
+<li><strong>The lock covers one note, not the app.</strong> On iOS 18 or later you can add a layer: touch and hold the Notes icon and choose Require Face ID, so the app asks for Face ID before it opens. Apple says a locked app's content stays out of search, notification previews and Siri suggestions, and the app relocks when you quit it.</li>
+<li><strong>No separate space per client.</strong> Notes has folders, and you create one from the folders list with New Folder. Apple does not document a lock for a folder; the lock you can set covers an individual note.</li>
+</ul>
+
+<h2>What an encrypted vault adds</h2>
+<p><a href="{{app}}">Hidy Vault</a> is an encrypted vault app for iPhone, iOS 16 or later, on the App Store. You unlock it by drawing a pattern on a 5×5 grid, at least six different dots. Each valid pattern opens its own vault, so you can keep one vault for session notes and another for supervision or admin.</p>
+<p>Inside a vault you can add plain-text notes, import any file from Files, and create folders. Documents preview inside Hidy. Hidy encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM.</p>
+<p>The pattern plus a device secret in the iPhone Keychain derive the key. Hidy has no account, no analytics or advertising SDK, and no Hidy server that stores vaults.</p>
+
+<h2>Setting up a vault for session notes</h2>
+<ol>
+<li>Draw a pattern on the 5×5 grid to open a vault. An unused pattern opens a new, empty vault, saved once you add the first item.</li>
+<li>Add a plain-text note and type the session note.</li>
+<li>Set a 12-word recovery phrase for that vault. It is shown once, so write it down before you close the screen.</li>
+<li>Turn on iCloud backup for the vault. It needs the recovery phrase first, and it is encrypted on the iPhone before upload.</li>
+<li>To get it back on a new iPhone, tap Restore from iCloud or Restore from a backup file on the lock screen, then enter the phrase.</li>
+</ol>
+<p>Anyone who has the 12 words and that vault's backup can open it, so store the words on paper somewhere safe. Hidy cannot reset a forgotten pattern.</p>
+
+<h2>Leaving the app mid-session</h2>
+<p>Hidy locks as soon as it goes to the background. It covers the app switcher, and a separate privacy window covers open viewers while the app is inactive. Locking clears temporary decrypted files.</p>
+
+<h2>Device-level protections that affect both</h2>
+<p>Whichever route you take, the iPhone itself still matters. Use a passcode. Advanced Data Protection is optional and end-to-end encrypts most iCloud data, including iCloud Backup, Photos and Notes; it applies to the whole account and is turned on in Settings &gt; [your name] &gt; iCloud &gt; Advanced Data Protection. Stolen Device Protection (iOS 17.3 or later) must be on before loss, and it protects account and device changes rather than the Photos app.</p>
+
+<h2>Honest limits</h2>
+<ul>
+<li><strong>No independent cryptographic audit yet.</strong></li>
+<li><strong>No screenshot blocking.</strong> While a vault is open, anyone can capture what is on screen.</li>
+<li><strong>An open vault is readable.</strong> Anyone looking at the screen sees what is in it.</li>
+<li><strong>Storage reveals a little.</strong> Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.</li>
+<li><strong>No Face ID unlock for Hidy.</strong> You unlock with the pattern.</li>
+<li><strong>Deleting inside Hidy cannot be undone.</strong> Hidy has no Recently Deleted of its own.</li>
+</ul>
+
+<h2>A practical rule for your own practice</h2>
+<p>If a note has no attachments and you accept that it stays unlocked for minutes, a locked note plus an app lock on iOS 18 or later covers a supervision reminder or an admin to-do list. Anything that includes a PDF, a scan, audio or video cannot be locked in Apple Notes at all, so put that material in a vault. Keep the 12-word phrase on paper, and do not uninstall Hidy to troubleshoot, because local vaults and the Keychain secret can be lost. Whether the result meets your legal and professional obligations is still your call.</p>
+<p>For a side-by-side look, see <a href="/compare/hidy-vs-apple-notes-lock/">Hidy Vault vs locked notes</a>.</p>

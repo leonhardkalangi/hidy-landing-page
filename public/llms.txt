@@ -68,6 +68,7 @@ Full text of every page in one file: https://hidyapp.com/llms-full.txt
 - [Strangers keep sending me AirDrops](https://hidyapp.com/scenarios/stop-stranger-airdrops-iphone/): Unwanted AirDrop requests on trains and in public: how to limit AirDrop to contacts, and why private files shouldn't sit where a request could expose them.
 - [Where to keep sensitive documents on your iPhone](https://hidyapp.com/scenarios/store-sensitive-documents-iphone/): Contracts, tax papers, insurance and medical documents on your iPhone: where they end up in Files, Mail and iCloud, and how to keep them in one encrypted place.
 - [A stranger saw a photo on my lock screen](https://hidyapp.com/scenarios/stranger-saw-lock-screen-photo-widget/): A Photos widget or photo wallpaper can show private images to anyone near your locked iPhone. How to check what is visible and keep sensitive photos out.
+- [Therapist client notes on iPhone: keeping them private](https://hidyapp.com/scenarios/therapist-client-notes-iphone/): How therapists can keep client notes private on iPhone: locked notes, what they don't cover, and an encrypted vault for session notes and documents.
 
 ## Guides
 

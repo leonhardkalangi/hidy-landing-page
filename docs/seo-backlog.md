@@ -108,7 +108,7 @@
 - [!] 2026-12-18 needs-quality scenarios/stolen-iphone-known-passcode (topic signal: Vaultaire)
 - [!] 2026-12-18 needs-quality scenarios/stranger-saw-my-lock-screen-photo-widget (topic signal: Vaultaire)
 - [!] 2026-12-18 needs-quality scenarios/tenant-landlord-housing-evidence-iphone (topic signal: Vaultaire)
-- [ ] scenarios/therapist-client-notes-iphone (topic signal: Vaultaire)
+- [x] 2026-12-19 scenarios/therapist-client-notes-iphone (topic signal: Vaultaire)
 - [ ] scenarios/workplace-retaliation-union-harassment-screenshots-iphone (topic signal: Vaultaire)
 - [ ] guides/keep-your-pictures-search-history-and-data-safe-when-you (topic signal: Keepsafe)
 - [ ] guides/protect-nude-photos-on-your-phone (topic signal: Keepsafe)
