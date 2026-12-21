@@ -257,6 +257,34 @@ async function gate(page, all) {
   return errs;
 }
 
+// ---------- LINKS ----------
+// The writer sometimes puts a real slug in the wrong section (/guides/pattern-encryption/ for
+// /features/pattern-encryption/), and the build then rejects a page that passed every check.
+// Point such links at the page with that slug; drop links to pages that do not exist at all.
+function fixLinks(page, all) {
+  const notes = [];
+  const known = new Set([...all.map((p) => p.url), `/${page.section}/${page.slug}/`]);
+  const resolve = (href) => {
+    const [, target, tail] = href.match(/^([^?#]*)(.*)$/);
+    if (known.has(target) || fs.existsSync(rel("public", target))) return href;
+    const slug = target.split("/").filter(Boolean).pop();
+    const same = all.filter((p) => p.slug === slug);
+    const fixed = same.length === 1 ? same[0].url + tail : null;
+    notes.push(`link ${href}: ${fixed ? `corrected to ${fixed}` : "removed, no such page"}`);
+    return fixed;
+  };
+  const inHtml = (html) => html.replace(/<a\b([^>]*?)href="(\/[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (whole, pre, href, post, text) => {
+    const to = resolve(href);
+    return to === href ? whole : to ? `<a${pre}href="${to}"${post}>${text}</a>` : text;
+  });
+  page.body = inHtml(page.body);
+  const m = page.meta;
+  if (m.related) m.related = [...new Set(m.related.map(resolve).filter(Boolean))];
+  if (m.quick) m.quick = m.quick.map(inHtml);
+  if (m.faq) m.faq = m.faq.map(([q, a]) => [q, inHtml(a)]);
+  return notes;
+}
+
 // ---------- REVIEW (second DeepSeek call as a fact-checker, like STE's reviewer gate) ----------
 async function review(page) {
   const verdict = await deepseek([
@@ -482,6 +510,7 @@ const user = `TOPIC: ${choice.topic}
 
 // write the page
 const url = `/${page.section}/${page.slug}/`;
+run.notes.push(...fixLinks(page, all));
 const meta = { ...page.meta, published: today, updated: today };
 const file = rel("content", page.section, `${page.slug}.html`);
 fs.writeFileSync(file, `---\n${JSON.stringify(meta, null, 1)}\n---\n${page.body.trim()}\n`);
