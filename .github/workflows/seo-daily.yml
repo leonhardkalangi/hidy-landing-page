@@ -70,6 +70,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: 375d036fd05d786e8b508abcf6b02419
 
       - name: Verify live
+        id: live
         if: steps.s.outputs.status == 'published'
         run: |
           URL="https://hidyapp.com$(node -p "require('./.seo-run.json').url")"
@@ -99,18 +100,12 @@ jobs:
 
       - name: Email summary (not for backup runs that had nothing to publish)
         if: always() && steps.s.outputs.status != 'skipped' && steps.s.outputs.status != 'stocked'
-        run: |
-          [ -f .seo-run.json ] || echo '{"status":"failed","reason":"loop crashed before writing a result"}' > .seo-run.json
-          node -e '
-            const r = require("./.seo-run.json");
-            const subject = `Hidy SEO loop — ${r.date || ""}: ${r.status}${r.url ? ": https://hidyapp.com" + r.url : ""}`;
-            fetch("https://api.resend.com/emails", { method: "POST",
-              headers: { Authorization: "Bearer " + process.env.RESEND_API_KEY, "Content-Type": "application/json" },
-              body: JSON.stringify({ from: process.env.MAIL_FROM, to: ["leonhardkalangi@gmail.com"], subject, text: JSON.stringify(r, null, 2) + "\n\nRun: " + process.env.RUN_URL })
-            }).then(x => x.text()).then(console.log);'
+        run: node scripts/seo-email.mjs
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          VERIFIED: ${{ steps.live.outcome }}
+          JOB_STATUS: ${{ job.status }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
 
       - name: Fail the run when today still has no page (the supervisor then retries it)
