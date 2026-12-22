@@ -7,6 +7,10 @@ name: Hidy SEO loop — one quality page per day
 on:
   schedule:
     - cron: "30 1 * * *"
+    # Backups: GitHub can start a schedule hours late or drop it. A run that finds today's page
+    # already live only tops up docs/reserve, or stops at once when the reserve is full.
+    - cron: "43 7 * * *"
+    - cron: "43 13 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -19,9 +23,11 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # a re-run must see today's state, not the commit it first ran on
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
@@ -67,7 +73,7 @@ jobs:
         if: steps.s.outputs.status == 'published'
         run: |
           URL="https://hidyapp.com$(node -p "require('./.seo-run.json').url")"
-          for i in 1 2 3 4 5 6; do code=$(curl -s -o /dev/null -w "%{http_code}" -A "Mozilla/5.0" "$URL"); [ "$code" = 200 ] && break; sleep 10; done
+          for i in $(seq 1 18); do code=$(curl -s -o /dev/null -w "%{http_code}" -A "Mozilla/5.0" "$URL"); [ "$code" = 200 ] && break; sleep 10; done
           echo "$URL -> $code"; [ "$code" = 200 ]
 
       - name: Notify IndexNow
@@ -80,19 +86,19 @@ jobs:
         run: |
           git config user.name "hidy-seo-bot"
           git config user.email "actions@github.com"
-          git add content public/sitemap.xml public/llms.txt public/assets/cards public/features public/compare public/scenarios public/guides public/tools index.html public/security public/support public/privacy docs/seo-backlog.md docs/SEO-LOG.md docs/competitor-topics.json docs/lessons.md
-          git commit -m "seo(loop): $(node -p "require('./.seo-run.json').url")" && git push
+          git add content public/sitemap.xml public/llms.txt public/assets/cards public/features public/compare public/scenarios public/guides public/tools index.html public/security public/support public/privacy docs/seo-backlog.md docs/SEO-LOG.md docs/competitor-topics.json docs/lessons.md docs/reserve
+          git commit -m "seo(loop): $(node -p "require('./.seo-run.json').url")" && git pull --rebase --autostash && git push
 
       - name: Save topic watch state (also on days nothing is published)
         if: steps.s.outputs.status != 'published'
         run: |
           git config user.name "hidy-seo-bot"
           git config user.email "actions@github.com"
-          git add docs/competitor-topics.json docs/seo-backlog.md $(ls docs/lessons.md 2>/dev/null)
-          git diff --cached --quiet || { git commit -m "seo(loop): competitor topic watch $(date -u +%F)" && git push; }
+          git add docs/competitor-topics.json docs/seo-backlog.md docs/reserve $(ls docs/lessons.md 2>/dev/null)
+          git diff --cached --quiet || { git commit -m "seo(loop): competitor topic watch $(date -u +%F)" && git pull --rebase --autostash && git push; }
 
-      - name: Email summary
-        if: always()
+      - name: Email summary (not for backup runs that had nothing to publish)
+        if: always() && steps.s.outputs.status != 'skipped' && steps.s.outputs.status != 'stocked'
         run: |
           [ -f .seo-run.json ] || echo '{"status":"failed","reason":"loop crashed before writing a result"}' > .seo-run.json
           node -e '
@@ -106,3 +112,7 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+      - name: Fail the run when today still has no page (the supervisor then retries it)
+        if: steps.s.outputs.status == 'rejected'
+        run: exit 1
