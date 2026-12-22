@@ -1,0 +1,95 @@
+{
+ "saved": "2026-12-22T04:13:32.043Z",
+ "topic": "restore vault from backup file",
+ "evidence": "",
+ "note": "Perplexity: 10 Apple sources",
+ "style": {
+  "slop": 70,
+  "orwell": 88
+ },
+ "editor": "ai_feel 8, usefulness 9, accuracy 10, answers_fast true, fact problems 0",
+ "page": {
+  "section": "guides",
+  "slug": "restore-vault-from-backup-file",
+  "meta": {
+   "title": "Restore a vault from a backup file on another iPhone",
+   "description": "Restore a Hidy Vault backup file on another iPhone: export the file, restore it from the lock screen, and enter the vault's 12-word recovery phrase.",
+   "h1": "How to restore a vault from a backup file on another iPhone",
+   "lead": "Export the backup file on the old iPhone, move it to the new one, then tap \"Restore from a backup file\" on Hidy's lock screen and enter that vault's 12-word recovery phrase. The phrase opens the encrypted file, so without it the backup stays closed.",
+   "card": "Move an exported vault backup to a new iPhone and reopen it with the recovery phrase.",
+   "quick": [
+    "<strong>Export first:</strong> export the backup file to Files, iCloud Drive or AirDrop.",
+    "<strong>Restore:</strong> on the lock screen, tap <strong>Restore from a backup file</strong>, pick the file, then enter the vault's 12-word phrase.",
+    "<strong>Keep the words safe:</strong> anyone with the 12 words and the backup file can open that vault."
+   ],
+   "faq": [
+    [
+     "Can I restore a backup file without the recovery phrase?",
+     "No. The file is encrypted, and the 12 words open it."
+    ],
+    [
+     "Can I open the same backup file on two iPhones?",
+     "Yes. The phrase opens that vault's encrypted backups on any iPhone, so you can restore the same file on more than one device."
+    ],
+    [
+     "Is a backup file the same as iCloud backup?",
+     "No. iCloud backup keeps an encrypted copy in your own iCloud and updates after every change. A backup file is a copy you export and move yourself."
+    ],
+    [
+     "Does a backup file restore my other vaults?",
+     "No. A backup file is a copy of one vault and opens with that vault's recovery phrase."
+    ]
+   ],
+   "related": [
+    "/guides/backup-and-recovery/",
+    "/features/recovery-phrase/",
+    "/features/encrypted-icloud-backup/",
+    "/guides/transfer-vault-new-iphone/"
+   ],
+   "sources": [
+    [
+     "Apple: Back up iPhone",
+     "https://support.apple.com/en-us/108770"
+    ],
+    [
+     "Apple: Restore a backup from iCloud or computer",
+     "https://support.apple.com/en-us/118105"
+    ]
+   ],
+   "order": 30,
+   "howto": {
+    "name": "Restore a Hidy Vault backup file on another iPhone",
+    "totalTime": "PT5M",
+    "steps": [
+     [
+      "Export the backup file on the old iPhone",
+      "Export the backup file to Files, iCloud Drive or AirDrop."
+     ],
+     [
+      "Get the file onto the new iPhone",
+      "Save it in Files or iCloud Drive, or AirDrop it across."
+     ],
+     [
+      "Open Hidy and tap Restore from a backup file",
+      "On the lock screen, choose \"Restore from a backup file\" and pick the exported file."
+     ],
+     [
+      "Enter the recovery phrase",
+      "Type the vault's 12 words to reopen the vault."
+     ]
+    ]
+   }
+  },
+  "body": "<h2>What is a backup file, and where does it come from?</h2>\n<p>A backup file is a copy of one vault that you export yourself. You choose where it goes: Files, iCloud Drive or AirDrop.</p>\n<p>The iPhone encrypts the file before it leaves. It holds that vault's contents, and it opens with that vault's 12-word recovery phrase.</p>\n<p>This is different from iCloud backup. iCloud backup keeps an encrypted copy in your own iCloud and updates after every change. A backup file is a copy you export and move to another device by hand.</p>\n\n<h2>Before you export: the 12-word phrase</h2>\n<p>Each vault can have its own 12-word recovery phrase, drawn from a 2,048-word list, and Hidy shows it once. A new phrase replaces the old one for the vault and for future backups. Older backups still open with the old phrase.</p>\n<p>Keep the words on paper somewhere safe. Anyone who has the 12 words and that vault's backup can open it.</p>\n\n<h2>How do I restore it on a different iPhone?</h2>\n<ol>\n<li>On the old iPhone, export the backup file to Files, iCloud Drive or AirDrop.</li>\n<li>Get the file onto the new iPhone: save it in Files or iCloud Drive, or AirDrop it across.</li>\n<li>Install Hidy on the new iPhone from <a href=\"{{app}}\">the App Store</a>.</li>\n<li>On the lock screen, tap <strong>Restore from a backup file</strong>.</li>\n<li>Pick the exported file, then enter that vault's 12-word recovery phrase.</li>\n</ol>\n\n<h2>Why does it ask for the 12 words?</h2>\n<p>Hidy derives the vault key from your pattern plus a secret held in the iPhone Keychain. A backup file opens with that vault's 12-word recovery phrase instead, which is why the phrase is what you enter on a phone that has never unlocked that vault.</p>\n<p>Hidy cannot reset a forgotten pattern. If you lose the words, the backup file stays closed.</p>\n\n<h2>What if I only have iCloud backup, not a file?</h2>\n<p>On the lock screen, choose <strong>Restore from iCloud</strong> instead, then enter the phrase. This works because iCloud backup is enabled per vault after the phrase exists.</p>\n<p>If you turned iCloud backup off, Hidy asks whether to keep the iCloud copy or delete it. Other devices syncing the vault keep their own copy either way.</p>\n\n<h2>What a backup file does not do</h2>\n<ul>\n<li>It does not restore your other vaults. A backup file is a copy of one vault and opens with that vault's recovery phrase.</li>\n<li>It does not replace a full iPhone backup. Apple's own restore from iCloud or a computer is a separate process for the whole device.</li>\n</ul>\n<p>If you are moving to a new phone entirely, see <a href=\"/guides/transfer-vault-new-iphone/\">how to transfer a photo vault to a new iPhone</a>.</p>\n\n<h2>Honest limits</h2>\n<p>Hidy has no independent cryptographic audit yet.</p>\n<p>An open vault is readable on screen. Hidy locks when the app goes to the background and covers the app switcher, but it has no screenshot blocking. Anyone can capture what is on screen while a vault is open.</p>\n<p>Someone examining the app's storage can see approximate file sizes and the number of vault folders. They cannot see contents or names.</p>\n<p>Do not uninstall Hidy to troubleshoot a restore. You can lose local vaults and the Keychain secret. Export a backup file first, and keep the phrase somewhere you can find it.</p>\n<p>For the full backup picture, read <a href=\"/guides/backup-and-recovery/\">Back up and recover a Hidy Vault</a>.</p>",
+  "link_from": [
+   {
+    "url": "/guides/backup-and-recovery/",
+    "sentence": "If you exported a file and need it on another phone, here is <a href=\"/guides/restore-vault-from-backup-file/\">how to restore a vault from a backup file</a>."
+   },
+   {
+    "url": "/features/recovery-phrase/",
+    "sentence": "The same 12 words that reopen a vault also open its exported backup file, as covered in <a href=\"/guides/restore-vault-from-backup-file/\">restoring a vault from a backup file</a>."
+   }
+  ]
+ }
+}

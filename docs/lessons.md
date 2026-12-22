@@ -6,6 +6,10 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim Hidy's encryption, storage or app has been independently audited or verified.
 - Don't claim what happens to photos on a device when iCloud Photos is turned off on that one device, or whether photos already stored there are removed or kept.
 - Don't state what a setting, toggle or feature change does to existing or future items, or that it applies only to new imports or files already stored.
+- Don't claim what happens to other vaults, devices or backups when a vault is restored, deleted or changed, or whether an earlier export can bring a vault back.
+- Don't claim that a kept iCloud copy stops updating, or how other devices keep syncing or stop taking part after a change.
+- Don't claim a later UI path or setting for deleting, restoring or managing a backup or vault.
+- Don't claim what a recovery phrase opens beyond the vault and that vault's encrypted backups.
 - Don't add setup requirements, prerequisites or iOS version numbers for Apple features beyond the allowed facts.
 - Don't describe the steps, delays or biometric checks of Apple security features beyond the allowed facts.
 - Don't list protected actions or scenarios for Apple security features beyond the allowed facts.
@@ -24,7 +28,3 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim a workflow that removes location in Photos and then imports as Original, or that location can be stripped while the file is kept whole.
 - Don't claim pixel dimensions, megapixel counts or file sizes of iPhone photos or of Hidy's optimized files.
 - Don't claim what file Hidy receives from Photos when Optimize Storage is on, or that it may be a smaller device version.
-- Don't claim Hidy's encryption does or does not re-encode, recompress or alter the file.
-- Don't claim whether the Hidden album or hidden photos are encrypted, or how they are stored on the device.
-- Don't claim that hidden photos can be found, recovered or accessed with tools or by someone with device access.
-- Don't claim that hiding moves photos out of the Library, other albums or the Photos widget, or that hidden photos remain in the library.

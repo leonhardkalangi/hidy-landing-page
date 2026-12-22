@@ -1,0 +1,87 @@
+{
+ "saved": "2026-12-22T04:11:06.475Z",
+ "topic": "change vault pattern later",
+ "evidence": "",
+ "note": "Perplexity: 10 Apple sources",
+ "style": {
+  "slop": 80,
+  "orwell": 88
+ },
+ "editor": "ai_feel 7, usefulness 9, accuracy 10, answers_fast true, fact problems 0",
+ "page": {
+  "section": "guides",
+  "slug": "change-vault-pattern-later",
+  "meta": {
+   "title": "Change a Vault Pattern Later: Keep Your Recovery Phrase",
+   "description": "Change a Hidy Vault pattern in that vault's Settings. The 12-word recovery phrase still reopens the vault if you forget the new pattern and opens its backups.",
+   "h1": "How to change a vault pattern later",
+   "lead": "Open the vault, go to its Settings, and change the pattern there. If you forget the new pattern, the vault's 12-word recovery phrase reopens it so you can choose another. That same phrase opens the vault's encrypted backups on any iPhone.",
+   "card": "Change one vault's pattern without touching the others. Your recovery phrase keeps its job.",
+   "quick": [
+    "Each vault has its own Settings, so you change one pattern at a time.",
+    "Hidy cannot reset a forgotten pattern. The recovery phrase is the way back in.",
+    "The pattern plus a device secret in the iPhone Keychain derive the vault key."
+   ],
+   "faq": [
+    [
+     "Can I change the pattern if I forgot the current one?",
+     "Not directly. Use the vault's 12-word recovery phrase to reopen it, then choose a new pattern."
+    ],
+    [
+     "Does changing one pattern affect my other vaults?",
+     "No. Each valid pattern opens its own vault, and the change applies to the vault you opened."
+    ],
+    [
+     "Will my encrypted backups still open after a change?",
+     "Backups open with the vault's recovery phrase, not with the pattern. The phrase is shown once, so keep it on paper."
+    ]
+   ],
+   "related": [
+    "/features/pattern-encryption/",
+    "/features/recovery-phrase/",
+    "/guides/forgot-vault-pattern/",
+    "/guides/backup-and-recovery/"
+   ],
+   "sources": [
+    [
+     "Apple: Lock or hide an app on iPhone",
+     "https://support.apple.com/guide/iphone/lock-or-hide-an-app-iph00f208d05/ios"
+    ]
+   ],
+   "order": 30,
+   "howto": {
+    "name": "Change a Hidy Vault pattern",
+    "totalTime": "PT5M",
+    "steps": [
+     [
+      "Open the vault",
+      "Draw the vault's current pattern on the 5×5 grid."
+     ],
+     [
+      "Open the vault's Settings",
+      "Each vault has its own Settings."
+     ],
+     [
+      "Change the pattern",
+      "Draw a new pattern with at least 6 different dots, then confirm it."
+     ],
+     [
+      "Keep your recovery phrase safe",
+      "Make sure the vault's 12-word phrase is written down on paper, away from the phone."
+     ]
+    ]
+   }
+  },
+  "body": "<h2>Can you change a vault pattern after you start using it?</h2>\n<p>Yes. Open the vault, go to its Settings, and change the pattern there. The change applies to that vault; other vaults keep their own patterns.</p>\n<p>Because Hidy keeps no list of vaults and shows no wrong-pattern message, each valid pattern opens its own vault. You reach the vault you want by drawing its pattern, and the change happens once you are inside it.</p>\n\n<h2>How do you change the pattern?</h2>\n<ol>\n<li>Unlock the iPhone and open Hidy Vault.</li>\n<li>Draw the pattern of the vault you want to change.</li>\n<li>Open that vault's Settings.</li>\n<li>Choose to change the pattern.</li>\n\n</ol>\n<p>Tap controls exist if drawing is awkward for you. If you want to see the dots while you draw, Settings has a \"Show pattern while drawing\" toggle.</p>\n\n<h2>Does the recovery phrase still work after the change?</h2>\n<p>Yes. The 12-word recovery phrase belongs to the vault. After you change the pattern, the phrase still does two jobs:</p>\n<ul>\n<li>It reopens the vault if you forget the new pattern. You then choose a new pattern.</li>\n<li>It opens that vault's encrypted backups on any iPhone.</li>\n</ul>\n<p>Keep those 12 words on paper somewhere safe and away from the phone. Anyone who has the words and that vault's backup can open it.</p>\n<p>You can give a vault a new phrase if you want to. A new phrase replaces the old one for the vault and future backups, and older backups still open with the old phrase, so keep both until you are sure.</p>\n\n<h2>What if you forgot the current pattern?</h2>\n<p>You cannot change a pattern you cannot draw. Hidy cannot reset a forgotten pattern, and there is no wrong-pattern message to guide you.</p>\n<p>Use the vault's recovery phrase instead. Enter it to reopen the vault, then choose a new pattern.</p>\n\n<h2>What the pattern change does not do</h2>\n<ul>\n<li>It does not replace your 12-word recovery phrase.</li>\n<li>It does not protect against someone who already has the vault open on screen. Hidy locks as soon as the app goes to the background, but an open vault is readable while it is open.</li>\n\n</ul>\n\n<h2>What the pattern actually protects</h2>\n<p>Each valid pattern opens its own vault. The pattern plus a device secret in the iPhone Keychain derive the vault key, using PBKDF2-HMAC-SHA256 with 310,000 iterations, and AES-256-GCM encrypts file contents, file names, thumbnails, folders and notes. Large videos are encrypted in authenticated chunks.</p>\n<p>Hidy has no Face ID or Touch ID unlock. There is no independent cryptographic audit yet, and Hidy has no screenshot blocking or screenshot detection, so what is on screen while a vault is open can be captured. Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.</p>\n\n<h2>Other things worth knowing</h2>\n<p>Do not uninstall Hidy to troubleshoot: local vaults and the Keychain secret can be lost. Deleting a file inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own, so be deliberate about what you remove.</p>\n<p>Each vault can have its own 12-word phrase, shown once. iCloud backup needs that phrase first, is encrypted on the iPhone before upload, and is stored in your own iCloud. You can also export a backup file to Files, iCloud Drive or AirDrop, and restore from the lock screen with \"Restore from iCloud\" or \"Restore from a backup file\", then the phrase.</p>\n<p><a href=\"{{app}}\">Get Hidy Vault on the App Store</a>.</p>",
+  "link_from": [
+   {
+    "url": "/guides/forgot-vault-pattern/",
+    "sentence": "If you still know the current pattern, you can <a href=\"/guides/change-vault-pattern-later/\">change the vault pattern</a> in that vault's Settings."
+   },
+   {
+    "url": "/features/pattern-encryption/",
+    "sentence": "You can <a href=\"/guides/change-vault-pattern-later/\">change a vault pattern later</a> without replacing its recovery phrase."
+   }
+  ]
+ }
+}
