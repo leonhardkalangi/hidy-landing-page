@@ -255,7 +255,7 @@ A: Other devices that were syncing keep their own copy of the vault.
 # Documents, notes and folders, all encrypted
 URL: https://hidyapp.com/features/documents-and-notes/
 Section: Features
-Updated: 2026-12-03
+Updated: 2026-12-19
 
 A vault isn't only for photos. Hidy Vault stores documents from Files, private notes and folders, all encrypted on your iPhone the same way as photos. Documents and notes are included in the free plan.
 
@@ -329,6 +329,8 @@ Documents
 - Password protect a PDF
 
 Keeping a way back in
+
+Therapists keeping client notes on iPhone can store them as encrypted notes and documents.
 
 - Recovery phrases
 
@@ -1078,7 +1080,7 @@ A: No. Hidy keeps its own encrypted copies, with optional encrypted iCloud backu
 # Hidy Vault vs locked notes in Apple Notes
 URL: https://hidyapp.com/compare/hidy-vs-apple-notes-lock/
 Section: Compare
-Updated: 2026-10-22
+Updated: 2026-12-19
 
 Apple Notes can lock individual notes with your iPhone passcode or a separate notes password, end-to-end encrypted for iCloud accounts. It's excellent for text. It can't lock notes that contain PDFs, video or audio, and passcode-locked notes open with your iPhone passcode.
 
@@ -1104,6 +1106,8 @@ Checked 22 October 2026. Apple details from Apple Support, linked below.
 ## Where Apple Notes is the right choice
 
 For passwords you can't put in a password manager, account numbers, door codes and short private records, a locked note is quick and well protected. Apple says both lock options use end-to-end encryption for iCloud accounts. If you choose a separate notes password, your iPhone passcode doesn't open those notes.
+
+For a clinical example, see therapist client notes on iPhone.
 
 ## Where it falls short
 
@@ -1863,10 +1867,93 @@ A: Yes, a vault holds videos too. The free plan allows 10 videos and 100 photos 
 
 ---
 
+# Divorce custody screenshots on iPhone
+URL: https://hidyapp.com/scenarios/divorce-custody-screenshots-iphone/
+Section: Scenarios
+Updated: 2026-12-15
+
+Take the screenshot with the side and volume up buttons. It saves to Photos, where anyone who unlocks your phone can scroll through it.
+
+Quick answer:
+- Take it: press the side button and volume up button at the same time. The screenshot saves to Photos.
+- Move it: import the screenshot into a Hidy vault. Hidy then offers to delete the original from Photos, with iOS confirmation.
+
+## How do I take a custody screenshot on iPhone?
+
+Press the side button and the volume up button at the same time, then release both quickly. On an iPhone with a Home button, press the side or top button and the Home button together. The screenshot saves to Photos automatically.
+
+If you need a moving record instead, use screen recording. Open Control Center, tap the Record button, wait for the countdown, then tap the red indicator and Stop. Recordings save to Photos. To capture sound, touch and hold the Screen Recording button in Control Center, turn on Microphone, then start.
+
+## Where do the screenshots end up?
+
+They save to Photos. Hidden and Recently Deleted in Photos unlock with Face ID, Touch ID or your passcode. If iCloud Photos is on, a photo or video deleted or changed on one device changes on every device signed in with the same Apple Account that uses iCloud Photos. A screenshot hidden on one device is hidden on the others, but it is still in Photos, and an iCloud Shared Photo Library can expose photos to up to five other people who can view, edit and delete them. Shared Albums are not end-to-end encrypted even with Advanced Data Protection.
+
+Hiding a screenshot in the Hidden album helps a little. Touch and hold the photo or video, tap Hide, then confirm. To view it, open Collections > Utilities > Hidden > View Album and unlock with Face ID, Touch ID or your passcode. Touch and hold to Unhide. Settings > Apps > Photos > Show Hidden Album off removes the album.
+
+## How should I organize custody evidence?
+
+Pick one place for evidence and keep everything else out of it.
+
+- Name by date. A screenshot named for the day and topic is easier to find than IMG_4821.
+
+- Group by issue. One folder for pickups and drop-offs, one for messages about school, one for expenses.
+
+- Keep the original. Do not crop or annotate the only copy. Save edits separately.
+
+- Back it up. A phone can be lost, broken or wiped. Evidence on one device is one accident away from gone.
+
+Your lawyer will tell you what their process requires. Ask before you delete anything, including duplicates.
+
+## How do I keep screenshots off the shared camera roll?
+
+Import them into an encrypted vault. In Hidy Vault, draw your pattern, then import the screenshots from Photos. Hidy encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM. After importing, Hidy offers to delete the originals from Photos; iOS asks you to confirm and keeps them in Recently Deleted for up to 30 days. Importing alone does not remove them, so enable the offer if you want them out of Photos, and turn it off in Settings if you would rather keep the originals there.
+
+Be aware that with iCloud Photos on, deleting the Photos original also removes it from other devices using iCloud Photos. Hidy has no Recently Deleted of its own, and deleting a file inside Hidy cannot be undone.
+
+For a long thread, save the full-page PDF to Files, then import that PDF into Hidy. Documents preview inside the app, so you can read the thread without leaving the vault.
+
+## What if my ex knows my iPhone passcode?
+
+Change it. A passcode that opens Photos also opens the Hidden album. Then set up a vault pattern that only you know.
+
+Hidy locks as soon as it goes to the background and covers the app switcher. A separate privacy window covers open viewers while the app is inactive. Locking clears temporary decrypted files.
+
+If someone forces you to unlock your phone, a decoy vault is one option. It is a Pro feature. Drawing its pattern permanently deletes every other vault on that iPhone, then opens the decoy normally. There is no undo. Other devices and backups stay untouched. Read what a decoy vault does before you rely on one.
+
+## What are the limits?
+
+- Hidy has no screenshot blocking or detection. While a vault is open, anyone can capture what is on screen.
+
+- No Face ID unlock for Hidy. The key is derived from the pattern plus a device secret in the iPhone Keychain, not from the pattern alone.
+
+- Hidy cannot reset a forgotten pattern. Set up the 12-word recovery phrase for each vault. It is shown once, so write the words on paper and keep them somewhere safe. Anyone with the words and that vault's backup can open it.
+
+- No independent cryptographic audit yet. The encryption is real, but nobody outside has verified it.
+
+- Deleting a file inside Hidy cannot be undone. Hidy has no Recently Deleted of its own.
+
+- Sharing a file out of Hidy gives the recipient a readable copy. Send evidence deliberately, not by accident.
+
+- Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+- Free plan limits: 3 vaults, 100 photos and 10 videos per vault. Pro removes those limits and adds sync across devices, vault sharing, the decoy vault and disguised icons.
+
+FAQ:
+Q: Can I delete a custody screenshot from Photos after importing it into Hidy?
+A: Yes. After importing from Photos, Hidy offers to delete the originals. iOS asks you to confirm and keeps them in Recently Deleted for up to 30 days. You can turn that offer off in Settings. Note that with iCloud Photos on, deleting the Photos original also removes it from other devices using iCloud Photos.
+Q: Does Hidy keep a copy in iCloud?
+A: Only if you turn on iCloud backup for that vault, which needs the recovery phrase first. The iPhone encrypts the backup before upload and stores it in your own iCloud.
+Q: What if I forget my vault pattern?
+A: Hidy cannot reset it. If you set up a 12-word recovery phrase for that vault, the phrase reopens it and lets you choose a new pattern. The phrase is shown once at setup, so save it somewhere safe.
+Q: Can someone see my screenshots in the app switcher?
+A: Hidy locks as soon as it goes to the background and covers the app switcher. An open vault is still readable on screen while it is open.
+
+---
+
 # My ex still has access to a shared album
 URL: https://hidyapp.com/scenarios/ex-still-has-shared-album-access/
 Section: Scenarios
-Updated: 2026-12-03
+Updated: 2026-12-22
 
 Sharing doesn't end when a relationship does. Shared albums, iCloud Shared Photo Library and family groups can keep delivering photos until you remove the access.
 
@@ -2425,7 +2512,7 @@ A: Hidy locks when it goes to the background, so someone borrowing your phone se
 # My partner knows my iPhone passcode
 URL: https://hidyapp.com/scenarios/partner-knows-iphone-passcode/
 Section: Scenarios
-Updated: 2026-12-03
+Updated: 2026-12-15
 
 Sharing a passcode is normal in many relationships and families. It also means the Hidden album, locked apps and passcode-locked notes are all open to that person. Privacy here isn't about secrets; it's about having one space that the shared key doesn't open.
 
@@ -2477,6 +2564,8 @@ If you're worried about being monitored or controlled, Apple's Personal Safety U
 If you were looking for a way to share photos with a password, see password album sharing and what iOS actually offers.
 
 Part of our guide to decoy vaults and forced unlocking.
+
+During a divorce, the same passcode problem applies to evidence: custody screenshots on iPhone covers where they end up and how to move them.
 
 ## What falls back to the passcode
 
@@ -2568,6 +2657,84 @@ Q: Do I have to turn off Find My?
 A: Apple's steps depend on the iOS version; newer versions offer a Ready for Repair option. Follow Apple's current page, linked below.
 Q: Can a technician open my vault?
 A: Not without that vault’s pattern or recovery phrase. An open vault is readable, so lock it before you hand the phone over.
+
+---
+
+# Photos synced to a shared family Mac
+URL: https://hidyapp.com/scenarios/photos-synced-shared-family-mac/
+Section: Scenarios
+Updated: 2026-12-16
+
+With iCloud Photos on, your pictures sync to every device signed in to your Apple Account that uses iCloud Photos, including a shared family Mac. A Shared Photo Library goes further: everyone in it can view, edit and delete the same photos. Keeping some pictures off the Mac means keeping them out of the synced library entirely.
+
+Quick answer:
+- iCloud Photos: changes on one device change on the others, and deleting on one deletes everywhere.
+- Shared Library: up to five other people, and all of them can view, edit and delete.
+- Private photos: keep them out of the synced library, in an encrypted vault.
+
+## Why are my photos on the family Mac?
+
+iCloud Photos keeps every photo and video in iCloud and syncs them to each device signed in to your Apple Account that uses iCloud Photos. Apple says changes on one device change on the others, and deleting a photo on one device deletes it everywhere. If the family Mac is signed in to the same Apple Account and iCloud Photos is on, your camera roll is its camera roll.
+
+## Same account, Family Sharing, or a different account?
+
+Only one of these puts your photos on the Mac.
+
+- Same Apple Account on both devices: iCloud Photos syncs the whole library, so everything on your iPhone appears on the Mac.
+
+- A different Apple Account, or a separate Mac user account with its own Apple Account: the Mac is not signed in to your account, so iCloud Photos does not copy your library to it.
+
+The leak happens when one Apple Account is signed in on the Mac and on your iPhone.
+
+## What a Shared Photo Library adds
+
+An iCloud Shared Photo Library is a separate library for up to five other people. Apple says photos you contribute move from your personal library, and all members can view, edit and delete them. It needs iCloud Photos and iOS 16.1 or later on iPhone; a Mac participant needs macOS Ventura or later with iCloud Photos on.
+
+Every member is a full participant. There is no read-only role, so the only way to keep a picture private is not to contribute it.
+
+## What the Hidden album does and does not do
+
+Hiding a photo moves it out of the Library, other albums and the Photos widget. On iOS 16 and later the Hidden album is locked by default, and Apple notes that lock can be switched off in Settings. With iCloud Photos on, a photo hidden on one device is hidden on the others, so it is still part of the synced library rather than a separate private store.
+
+For a fuller comparison, see Hidy Vault vs the iPhone Hidden album.
+
+## How to keep private photos off the family Mac
+
+- Decide what is private. Anything you would not want a relative opening on the Mac.
+
+- Move those photos into an encrypted vault. In Hidy Vault, import them from Photos. Hidy encrypts file contents, names, thumbnails, folders and notes with AES-256-GCM.
+
+- Remove the originals from Photos. After importing, Hidy offers to delete the originals. iOS asks you to confirm and keeps them in Recently Deleted for up to 30 days. With iCloud Photos on, that deletion also removes them from iCloud and the other devices.
+
+- Check the Mac. Once the deletion syncs, the photos are gone from the Mac's library too.
+
+Photos taken with Hidy's own camera save straight into the vault and never reach the Photos library, so they never sync to the Mac in the first place.
+
+## What about location and file size?
+
+Hidy's default import quality, Optimized, stores smaller files and removes location data from photos and videos. Original keeps the files exactly as they are. Either way, the vault holds the encrypted copy, which leaves the synced library untouched.
+
+## Honest limits
+
+- Hidy has no independent cryptographic audit yet.
+
+- An open vault is readable on screen, and Hidy has no screenshot blocking or detection.
+
+- Hidy cannot reset a forgotten pattern. Set up the 12-word recovery phrase for each vault and keep it on paper.
+
+- Do not uninstall Hidy to troubleshoot: local vaults and the Keychain secret can be lost.
+
+- Sharing a file out of Hidy gives the recipient a readable copy.
+
+- Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+If the concern is the whole account rather than one Mac, read a shared Apple Account or family iPad.
+
+FAQ:
+Q: Does the family Mac see my Hidden album?
+A: With iCloud Photos on, Apple says a photo hidden on one device is hidden on the others. On iOS 16 and later the Hidden album is locked by default, though Apple lets that Face ID, Touch ID or passcode lock be turned off. Either way, the photo is still part of the synced library.
+Q: Is a Shared Library end-to-end encrypted?
+A: Apple says iCloud Shared Photo Library is end-to-end encrypted if all participants use Advanced Data Protection. Shared Albums are not, even with it on.
 
 ---
 
@@ -3134,7 +3301,7 @@ A: It stops requests from people who aren't in your contacts. Bluetooth and Wi-F
 # Where to keep sensitive documents on your iPhone
 URL: https://hidyapp.com/scenarios/store-sensitive-documents-iphone/
 Section: Scenarios
-Updated: 2026-12-03
+Updated: 2026-12-22
 
 Documents scatter: a PDF in Mail, a scan in Files, a photo in Photos. Gathering them in one encrypted place makes them easier to protect and to find.
 
@@ -3252,6 +3419,98 @@ Q: Does Hidy show anything on the Lock Screen?
 A: Hidy doesn't add Lock Screen widgets. Vault files aren't part of your Photos library, so Photos widgets can't use them.
 Q: What about notification previews?
 A: They are controlled in iOS Settings > Notifications > Show Previews.
+
+---
+
+# Therapist client notes on iPhone: keeping them private
+URL: https://hidyapp.com/scenarios/therapist-client-notes-iphone/
+Section: Scenarios
+Updated: 2026-12-19
+
+Lock individual notes in Apple Notes with the iPhone passcode or a separate notes password, or keep session notes and documents in an encrypted vault. Apple Notes cannot lock notes that contain PDFs, audio or video, and a locked note stays open for several minutes after you unlock it.
+
+Quick answer:
+- Apple Notes: lock a note with the iPhone passcode or a separate notes password.
+- Notes with tags, PDFs, audio, video, Keynote, Pages, Numbers, IMAP or sharing can't be locked.
+- A vault app encrypts notes, files and folders, and locks when you leave the app.
+
+## What does Apple Notes offer a therapist?
+
+Notes already sits on the iPhone, and you can lock it. Apple says you can lock a note with your iPhone passcode or with a separate notes password. Locking notes requires iOS 16 or later. Apple says locked notes in iCloud accounts are end-to-end encrypted.
+
+To lock a note, open it, tap More, then Lock. You set the password in Settings > Apps > Notes > Password. If you choose a separate notes password and forget it, Apple says there is no access to those notes.
+
+Notes also handles the everyday work: headings, checklists, tables, scanned documents and audio recordings. A supervision reminder or an admin to-do list fits comfortably there.
+
+## Where locked notes fall short for client work
+
+- They stay open. Apple says locked notes stay open for several minutes after you unlock them. If a client walks in, or you hand the phone to a colleague, the note is still on screen.
+
+- Some content can't be locked. Apple lists notes with tags, PDFs, audio, video, Keynote, Pages, Numbers, IMAP notes and shared notes as unable to be locked.
+
+- The lock covers one note, not the app. On iOS 18 or later you can add a layer: touch and hold the Notes icon and choose Require Face ID, so the app asks for Face ID before it opens. Apple says a locked app's content stays out of search, notification previews and Siri suggestions, and the app relocks when you quit it.
+
+- No separate space per client. Notes has folders, and you create one from the folders list with New Folder. Apple does not document a lock for a folder; the lock you can set covers an individual note.
+
+## What an encrypted vault adds
+
+Hidy Vault is an encrypted vault app for iPhone, iOS 16 or later, on the App Store. You unlock it by drawing a pattern on a 5×5 grid, at least six different dots. Each valid pattern opens its own vault, so you can keep one vault for session notes and another for supervision or admin.
+
+Inside a vault you can add plain-text notes, import any file from Files, and create folders. Documents preview inside Hidy. Hidy encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM.
+
+The pattern plus a device secret in the iPhone Keychain derive the key. Hidy has no account, no analytics or advertising SDK, and no Hidy server that stores vaults.
+
+## Setting up a vault for session notes
+
+- Draw a pattern on the 5×5 grid to open a vault. An unused pattern opens a new, empty vault, saved once you add the first item.
+
+- Add a plain-text note and type the session note.
+
+- Set a 12-word recovery phrase for that vault. It is shown once, so write it down before you close the screen.
+
+- Turn on iCloud backup for the vault. It needs the recovery phrase first, and it is encrypted on the iPhone before upload.
+
+- To get it back on a new iPhone, tap Restore from iCloud or Restore from a backup file on the lock screen, then enter the phrase.
+
+Anyone who has the 12 words and that vault's backup can open it, so store the words on paper somewhere safe. Hidy cannot reset a forgotten pattern.
+
+## Leaving the app mid-session
+
+Hidy locks as soon as it goes to the background. It covers the app switcher, and a separate privacy window covers open viewers while the app is inactive. Locking clears temporary decrypted files.
+
+## Device-level protections that affect both
+
+Whichever route you take, the iPhone itself still matters. Use a passcode. Advanced Data Protection is optional and end-to-end encrypts most iCloud data, including iCloud Backup, Photos and Notes; it applies to the whole account and is turned on in Settings > [your name] > iCloud > Advanced Data Protection. Stolen Device Protection (iOS 17.3 or later) must be on before loss, and it protects account and device changes rather than the Photos app.
+
+## Honest limits
+
+- No independent cryptographic audit yet.
+
+- No screenshot blocking. While a vault is open, anyone can capture what is on screen.
+
+- An open vault is readable. Anyone looking at the screen sees what is in it.
+
+- Storage reveals a little. Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+- No Face ID unlock for Hidy. You unlock with the pattern.
+
+- Deleting inside Hidy cannot be undone. Hidy has no Recently Deleted of its own.
+
+## A practical rule for your own practice
+
+If a note has no attachments and you accept that it stays unlocked for minutes, a locked note plus an app lock on iOS 18 or later covers a supervision reminder or an admin to-do list. Anything that includes a PDF, a scan, audio or video cannot be locked in Apple Notes at all, so put that material in a vault. Keep the 12-word phrase on paper, and do not uninstall Hidy to troubleshoot, because local vaults and the Keychain secret can be lost. Whether the result meets your legal and professional obligations is still your call.
+
+For a side-by-side look, see Hidy Vault vs locked notes.
+
+FAQ:
+Q: Can I lock a note with a separate password from my iPhone passcode?
+A: Yes. Apple lets you lock notes with the iPhone passcode or a separate notes password. If you forget the notes password, Apple says there is no access to those notes.
+Q: What can't be locked in Apple Notes?
+A: Apple lists notes with tags, PDFs, audio, video, Keynote, Pages, Numbers, IMAP notes and shared notes as unable to be locked. Locked notes in iCloud accounts are end-to-end encrypted.
+Q: Is Hidy Vault a HIPAA-compliant record system?
+A: Hidy Vault is an encrypted vault for files and notes. It has no account and no Hidy server that stores vaults. Whether any app meets your legal and professional obligations is a question for you, not for the app.
+Q: What happens to my vault if I uninstall Hidy?
+A: You can lose local vaults and the Keychain secret. Do not uninstall Hidy to troubleshoot; keep a recovery phrase and a backup.
 
 ---
 
@@ -3737,7 +3996,7 @@ A: No. The originals stay at full resolution in iCloud and download again when y
 # Does deleting a vault app delete your photos?
 URL: https://hidyapp.com/guides/does-deleting-vault-app-delete-photos/
 Section: Guides
-Updated: 2026-12-01
+Updated: 2026-12-22
 
 Deleting a vault app removes the app and its local data from your iPhone. It does not delete photos in the built-in Photos app, and data the app stored in iCloud is not deleted with the app, Apple says.
 
@@ -5843,7 +6102,7 @@ A: Hidy does not claim to strip C2PA. Its Optimized import removes location data
 # How to move photos into a vault app on iPhone
 URL: https://hidyapp.com/guides/move-photos-to-vault-app/
 Section: Guides
-Updated: 2026-12-14
+Updated: 2026-12-15
 
 Moving photos into a vault takes three steps: import copies into the vault, delete the originals from Photos, and empty Recently Deleted. Skip the last two and the photos are still in your library.
 
@@ -5885,6 +6144,8 @@ Create the vault's recovery phrase and turn on encrypted iCloud backup. Your pho
 Before you remove the source app, read what happens when you delete a vault app.
 
 Moving from another vault app? The photo vault switch guide covers export, import and the order to delete things.
+
+If the photos are custody screenshots, see keeping custody screenshots on iPhone for organizing and backup advice.
 
 FAQ:
 Q: Does importing move or copy?
@@ -6476,7 +6737,7 @@ A: Not necessarily. With Shared Albums, deleting an album permanently deletes it
 # Protect photos before iPhone repair
 URL: https://hidyapp.com/guides/protect-photos-before-iphone-repair/
 Section: Guides
-Updated: 2026-12-09
+Updated: 2026-12-22
 
 Back up your library, keep the iPhone locked, and decide which photos should not be on the device at all. Move those into an encrypted vault before a technician touches it.
 
@@ -7109,7 +7370,7 @@ A: It deletes verification codes after AutoFill uses them. Apple documents it fo
 # Stolen Device Protection and photos on iPhone
 URL: https://hidyapp.com/guides/stolen-device-protection-photos/
 Section: Guides
-Updated: 2026-12-11
+Updated: 2026-12-22
 
 Stolen Device Protection does not protect your photos. It guards account and device changes, like saved passwords and changing your Apple Account password, with Face ID and no passcode fallback. Browsing and deleting photos are not on Apple's list of protected actions.
 
@@ -7193,7 +7454,7 @@ A: No. Deleting photos is not one of the actions Apple lists as protected, so th
 # How to stop iCloud Photos syncing to other devices
 URL: https://hidyapp.com/guides/stop-icloud-photos-syncing-other-devices/
 Section: Guides
-Updated: 2026-12-05
+Updated: 2026-12-16
 
 To stop this iPhone from syncing, go to Settings > [your name] > iCloud > Photos and turn off Sync this iPhone. That affects only this iPhone. Turning iCloud Photos off for the whole Apple Account is a separate, bigger step.
 
@@ -7285,6 +7546,8 @@ If your iPhone is managed by an employer, iCloud Photos may be restricted before
 
 If you are bringing a new phone into the mix, see setting up a second iPhone without photos first.
 
+If the other device is a family Mac, see photos synced to a shared family Mac.
+
 FAQ:
 Q: Does turning off Sync this iPhone delete photos from my other devices?
 A: No. Apple says turning off Sync this iPhone stops this iPhone from syncing with iCloud Photos. Your other devices keep syncing with iCloud Photos as before.
@@ -7300,7 +7563,7 @@ A: They stay on the iPhone. If you choose Remove from iPhone, optimized versions
 # How to stop sharing photos with family on iPhone
 URL: https://hidyapp.com/guides/stop-sharing-photos-with-family-iphone/
 Section: Guides
-Updated: 2026-12-14
+Updated: 2026-12-22
 
 Family Sharing does not share your personal photo library by itself. Photos reach family through an iCloud Shared Photo Library or a shared album, and you leave each one in a different place.
 
@@ -7583,7 +7846,7 @@ A: Yes, with Pro, turn on sync and the vault stays current on both.
 # How to turn off Shared Library on iPhone
 URL: https://hidyapp.com/guides/turn-off-shared-library-iphone/
 Section: Guides
-Updated: 2026-11-30
+Updated: 2026-12-16
 
 Open Settings > Apps > Photos > Shared Library. There you can stop camera sharing, leave the library, or delete it if you are the organizer. Your photos are copied out before you go.
 
@@ -7669,6 +7932,8 @@ A Shared Library is built for sharing. Anything you put in it, other members can
 For the iCloud side, our guide on stopping iCloud Photos syncing covers what changes when photos stay on one device.
 
 If family photos are reaching you through a shared library, see stopping photo sharing with family for the full set of exits.
+
+Before you leave a Shared Library, understand what syncs to the family Mac.
 
 FAQ:
 Q: Does leaving a Shared Library delete my photos?
