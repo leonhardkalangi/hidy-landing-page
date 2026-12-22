@@ -65,10 +65,16 @@ jobs:
           code=$(curl -s -m 30 -o /dev/null -w "%{http_code}" -A "Mozilla/5.0" "$SITE_URL")
           [ "$code" = 200 ] || problems+=("$SITE_URL returned HTTP $code")
 
-          # 4) Hidy only: three rejected/skipped SEO days in a row.
-          if [ -f docs/SEO-LOG.md ] && gh run list -R "$REPO" --workflow seo-daily.yml -L 1 >/dev/null 2>&1; then
-            last=$(git log --since="3 days ago" --oneline -- content | wc -l)
-            [ "$last" -eq 0 ] && problems+=("No new SEO page in 3 days — check the last Hidy SEO loop emails/runs")
+          # 4) Hidy only: one new SEO page per day. Count article commits, not link updates.
+          if [ -f docs/SEO-LOG.md ]; then
+            last=$(git log -1 --format=%ct --grep='^seo(loop): /')
+            hours=$(( ($(date +%s) - ${last:-0}) / 3600 ))
+            busy=$(gh run list -R "$REPO" --workflow seo-daily.yml -L 10 --json status -q '[.[]|select(.status!="completed")]|length' || echo 0)
+            echo "last SEO page: ${hours}h ago, runs in progress: $busy"
+            if [ "$hours" -ge 26 ] && [ "$busy" = 0 ]; then
+              if gh workflow run seo-daily.yml -R "$REPO" --ref main; then healed+=("no SEO page for ${hours}h: started an extra run"); else problems+=("Could not start an extra Hidy SEO run"); fi
+            fi
+            [ "$hours" -ge 36 ] && problems+=("No new Hidy SEO page for ${hours}h, even after automatic retries: https://github.com/$REPO/actions/workflows/seo-daily.yml")
           fi
 
           printf '%s\n' "${healed[@]:-}" > healed.txt

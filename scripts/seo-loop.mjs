@@ -149,7 +149,8 @@ function pick(fitted, skip = []) {
   const opps = fitted.filter((o) => !skip.includes(o.query));
   if (opps.length) return { kind: "gsc", topic: opps[0].query, evidence: opps[0] };
   const backlog = read("docs/seo-backlog.md").split("\n");
-  const i = backlog.findIndex((l) => l.startsWith("- [ ] ") && !/PROPOSE first/i.test(l));
+  const topicOf = (l) => (l.slice(6).match(/^[a-z]+\/([a-z0-9-]+)/)?.[1] || "").replace(/-/g, " ");
+  const i = backlog.findIndex((l) => l.startsWith("- [ ] ") && !/PROPOSE first/i.test(l) && !skip.includes(topicOf(l)));
   if (i < 0) return null;
   const m = backlog[i].slice(6).match(/^([a-z]+)\/([a-z0-9-]+)\s*(.*)$/);
   if (!m) return null;
@@ -365,6 +366,11 @@ function slopScore(page) {
   };
 }
 
+// Rewrites sometimes drop the source list, which then fails the gate and wastes the round.
+function keepSources(candidate, from) {
+  if (candidate.meta && !candidate.meta.sources?.length) candidate.meta.sources = from.meta.sources;
+}
+
 async function styleGate(page, all) {
   let best = page, score = slopScore(page);
   if (!score) {
@@ -381,6 +387,7 @@ Return the same JSON shape {"section","slug","meta","body","link_from"} with onl
     ]);
     candidate.section = best.section;
     candidate.slug = best.slug;
+    keepSources(candidate, best);
     const errs = await gate(candidate, all);
     const bad = errs.length ? [] : await review(candidate);
     const cs = errs.length || bad.length ? null : slopScore(candidate);
@@ -406,6 +413,7 @@ async function editorGate(page, all, choice, res) {
     candidate.section = page.section;
     candidate.slug = page.slug;
     candidate.link_from = page.link_from;
+    keepSources(candidate, best);
     if ((await gate(candidate, all)).length) continue;
     const bad = await review(candidate);
     if (bad.length) {
@@ -430,36 +438,168 @@ async function editorGate(page, all, choice, res) {
   return best;
 }
 
-// ---------- MAIN ----------
-const all = pages();
-const measured = await gsc().catch((e) => ({ rows: [], note: `GSC error: ${e.message}` }));
-run.gsc = { rows: measured.rows.length, week: measured.week, note: measured.note };
-let choice, res, page, messages;
-const fitted = await triage(opportunities(all, measured.rows));
-run.rejected = [];
-for (let tries = 0; tries < 3; tries++) {
-  choice = pick(fitted, run.rejected.map((r) => r.topic));
-  if (!choice) await finish(run.rejected.length ? "rejected" : "skipped", { reason: run.rejected.length ? "all candidate topics failed the checks" : "backlog empty and no GSC opportunity" });
-  run.choice = choice;
-  res = await research(choice.topic).catch((e) => ({ text: "", sources: [], note: `Perplexity error: ${e.message}` }));
-  run.notes.push(`topic ${tries + 1}: ${choice.topic} — ${res.note}`);
-  run.research = res.text;
-  try {
-    ({ page, messages } = await attempt(choice, res));
-    break;
-  } catch (e) {
-    if (!(e instanceof Rejected)) throw e;
-    run.rejected.push({ topic: choice.topic, reason: e.reason });
-    if (choice.kind === "backlog") {
-      const b = read("docs/seo-backlog.md").split("\n");
-      b[choice.line] = b[choice.line].replace("- [ ] ", `- [!] ${today} ${String(e.reason).startsWith("editor") ? "needs-quality" : "needs-facts"} `);
-      fs.writeFileSync(rel("docs/seo-backlog.md"), b.join("\n"));
+// ---------- RESERVE (pages that passed every check, kept for days when nothing new does) ----------
+const RESERVE = "docs/reserve";
+const reserve = () => (fs.existsSync(rel(RESERVE)) ? fs.readdirSync(rel(RESERVE)).filter((f) => f.endsWith(".json")).map((f) => ({ f, ...JSON.parse(read(`${RESERVE}/${f}`)) })).sort((a, b) => a.saved.localeCompare(b.saved)) : []);
+function stock(item) {
+  fs.mkdirSync(rel(RESERVE), { recursive: true });
+  fs.writeFileSync(rel(RESERVE, `${item.page.section}--${item.page.slug}.json`), JSON.stringify({ saved: new Date().toISOString(), ...item }, null, 1) + "\n");
+}
+
+// ---------- BACKLOG ----------
+const BACKLOG = "docs/seo-backlog.md";
+const openTopics = () => read(BACKLOG).split("\n").filter((l) => l.startsWith("- [ ] ") && !/PROPOSE first/i.test(l));
+function mark(choice, tag) {
+  if (choice.kind !== "backlog") return;
+  const lines = read(BACKLOG).split("\n");
+  const i = lines.findIndex((l) => l.startsWith(`- [ ] ${choice.section}/${choice.slug}`) && !/[a-z0-9-]/.test(l[`- [ ] ${choice.section}/${choice.slug}`.length] || ""));
+  if (i < 0) return;
+  lines[i] = lines[i].replace("- [ ] ", `- ${tag} `);
+  fs.writeFileSync(rel(BACKLOG), lines.join("\n"));
+}
+// A topic whose page already exists can only fail with "slug already exists": retire it unspent.
+function retireDone(taken) {
+  for (const l of openTopics()) {
+    const m = l.slice(6).match(/^([a-z]+)\/([a-z0-9-]+)/);
+    if (m && taken.has(m[2])) {
+      mark({ kind: "backlog", section: m[1], slug: m[2] }, `[-] ${today} dropped (page exists)`);
+      run.notes.push(`backlog: ${m[2]} already has a page, dropped`);
     }
-    page = null;
   }
 }
-if (!page) await finish("rejected", { reason: "3 topics in a row failed the fact or quality check" });
+function tooClose(slug, others) {
+  const A = new Set(words(slug.replace(/-/g, " ")));
+  return !A.size || others.some((o) => {
+    const B = new Set(words(o.replace(/-/g, " ")));
+    return o === slug || (B.size > 1 && [...A].filter((w) => B.has(w)).length / Math.min(A.size, B.size) >= 0.75);
+  });
+}
+// Keep the backlog stocked with narrow questions the allowed facts can fully answer.
+async function refill(taken) {
+  if (openTopics().length >= TOPIC_MIN) return;
+  try {
+    const known = [...taken, ...[...read(BACKLOG).matchAll(/^- \[.\] .*?\b(?:guides|scenarios|compare|features)\/([a-z0-9-]+)/gm)].map((m) => m[1])];
+    const out = await deepseek([
+      { role: "system", content: `You plan pages for hidyapp.com (Hidy Vault, an encrypted photo vault for iPhone). Propose 25 NARROW search topics a real iPhone owner types into Google.
+Each must be answerable completely, in 600+ useful words, using ONLY the facts below. Skip legal, medical, crime or abuse advice, other apps, and anything needing iOS steps the facts do not contain.
+Each must answer a different question from every KNOWN topic and from each other; a reworded KNOWN topic is useless.
+Return JSON {"topics":[{"section":"guides"|"scenarios","slug":"lowercase-hyphen, 3-7 words, max 60 chars","hint":"one sentence: the question, and which facts answer it"}]}.
+
+HIDY FACTS:
+${read("docs/hidy-facts.md")}
+
+APPLE FACTS:
+${read("docs/apple-facts.md")}
+
+KNOWN TOPICS:
+${known.join("\n")}` },
+      { role: "user", content: "Return the topics." },
+    ]);
+    const fresh = [];
+    for (const t of out.topics || []) {
+      if (!["guides", "scenarios"].includes(t.section) || !/^[a-z0-9-]{3,60}$/.test(t.slug || "")) continue;
+      if (tooClose(t.slug, [...known, ...fresh.map((x) => x.slug)])) continue;
+      fresh.push({ section: t.section, slug: t.slug, hint: String(t.hint || "").replace(/[\r\n()]+/g, " ").trim().slice(0, 240) });
+    }
+    const fit = await fitting(fresh.map((t) => t.slug.replace(/-/g, " ")));
+    const add = fresh.filter((t) => fit.has(t.slug.replace(/-/g, " "))).map((t) => `- [ ] ${t.section}/${t.slug} (${t.hint}) (topic signal: facts)`);
+    const lines = read(BACKLOG).split("\n");
+    const open = openTopics();
+    // After the first two open topics, so hand-picked ones at the top still go first.
+    const at = open.length ? lines.indexOf(open[Math.min(1, open.length - 1)]) + 1 : lines.length;
+    lines.splice(at, 0, ...add);
+    fs.writeFileSync(rel(BACKLOG), lines.join("\n"));
+    run.notes.push(`backlog refill: ${add.length} new topics (${(out.topics || []).length} proposed)`);
+  } catch (e) {
+    run.notes.push(`backlog refill failed: ${e.message}`);
+  }
+}
+
+// ---------- MAIN: publish one page a day, then use spare time to stock the reserve ----------
+// Several runs are scheduled per day; the first that publishes wins, later ones only top up the
+// reserve. If no new page passes (or the APIs are down) the oldest reserve page is published.
+const MAX_TOPICS = 8, WRITE_MIN = 35, STOCK_MIN = 20, RESERVE_TARGET = 5, TOPIC_MIN = 15, TOPIC_TIMEOUT_MIN = 15;
+const started = Date.now();
+const elapsed = () => (Date.now() - started) / 6e4;
+let all = pages();
+let published = null;
+const already = all.some((p) => p.meta.published === today);
+run.rejected = [];
+if (already && reserve().length >= RESERVE_TARGET) done("skipped", { reason: "already published today, reserve full", reserve: reserve().length });
+
+const taken = () => new Set([...all.map((p) => p.slug), ...reserve().map((r) => r.page.slug)]);
+retireDone(taken());
+await refill(taken());
+const measured = await gsc().catch((e) => ({ rows: [], note: `GSC error: ${e.message}` }));
+run.gsc = { rows: measured.rows.length, week: measured.week, note: measured.note };
+const fitted = await triage(opportunities([...all, ...reserve().map((r) => r.page)], measured.rows));
+
+const tried = [];
+let errors = 0;
+for (let n = 1; n <= MAX_TOPICS; n++) {
+  const stocking = already || published;
+  if (stocking && reserve().length >= RESERVE_TARGET) break;
+  if (elapsed() > (stocking ? STOCK_MIN : WRITE_MIN)) break;
+  const choice = pick(fitted, tried);
+  if (!choice) { run.notes.push("no open topics left"); break; }
+  tried.push(choice.topic);
+  delete run.style;
+  delete run.editor;
+  let timer;
+  try {
+    const res = await research(choice.topic).catch((e) => ({ text: "", sources: [], note: `Perplexity error: ${e.message}` }));
+    run.notes.push(`topic ${n}: ${choice.topic} — ${res.note}`);
+    run.research = res.text;
+    const late = new Promise((_, no) => { timer = setTimeout(() => no(new Error(`no result in ${TOPIC_TIMEOUT_MIN} minutes`)), TOPIC_TIMEOUT_MIN * 6e4); });
+    const page = await Promise.race([attempt(choice, res), late]);
+    if (taken().has(page.slug)) throw new Rejected(["slug already exists"]);
+    const item = { topic: choice.topic, evidence: choice.kind === "gsc" ? `; ${choice.evidence.impressions} impr` : "", note: res.note, style: run.style, editor: run.editor, page };
+    if (stocking) {
+      stock(item);
+      run.notes.push(`stocked: /${page.section}/${page.slug}/`);
+    } else {
+      published = publish(item);
+      all = pages();
+    }
+    mark(choice, `[x] ${today}${stocking ? " stocked" : ""}`);
+    errors = 0;
+  } catch (e) {
+    if (e instanceof Rejected) {
+      run.rejected.push({ topic: choice.topic, reason: e.reason });
+      mark(choice, `[!] ${today} ${String(e.reason).startsWith("editor") ? "needs-quality" : "needs-facts"}`);
+      errors = 0;
+    } else {
+      // An outage says nothing about the topic: leave it open and move on; three in a row = API down.
+      run.notes.push(`error on "${choice.topic}": ${e.message}`);
+      if (++errors >= 3) break;
+    }
+  } finally {
+    clearTimeout(timer);
+  }
+}
 delete run.research;
+
+if (!already && !published) {
+  for (const { f, saved, ...item } of reserve()) {
+    try {
+      const errs = await gate(item.page, all);
+      if (errs.length) throw new Rejected(errs);
+      published = { ...publish(item), from_reserve: saved.slice(0, 10) };
+      fs.rmSync(rel(RESERVE, f));
+      break;
+    } catch (e) {
+      if (!(e instanceof Rejected)) throw e;
+      run.notes.push(`reserve ${f} not usable today: ${[e.reason].flat().join("; ")}`);
+      // An unreachable source may be a blip; any other problem will not fix itself.
+      if (![e.reason].flat().every((r) => r.startsWith("source not reachable"))) fs.rmSync(rel(RESERVE, f));
+    }
+  }
+}
+run.reserve = reserve().length;
+run.open_topics = openTopics().length;
+if (published) await finish("published", published);
+if (already) await finish("stocked", { reason: "already published today; topped up the reserve" });
+await finish("rejected", { reason: `no page passed (${run.rejected.length} rejected, ${errors} errors in a row) and the reserve is empty` });
 
 async function attempt(choice, res) {
 const user = `TOPIC: ${choice.topic}
@@ -503,12 +643,11 @@ const user = `TOPIC: ${choice.topic}
   }
   page = await styleGate(page, all);
   page = await editorGate(page, all, choice, res);
-  return { page, messages };
-  
-  
+  return page;
 }
 
-// write the page
+// Write a page that passed every check: file, inbound links, build check, site log.
+function publish({ topic, evidence, note, style, editor, page }) {
 const url = `/${page.section}/${page.slug}/`;
 run.notes.push(...fixLinks(page, all));
 const meta = { ...page.meta, published: today, updated: today };
@@ -537,17 +676,12 @@ try {
 } catch (e) {
   execFileSync("git", ["checkout", "--", "content"], { cwd: ROOT });
   fs.rmSync(file, { force: true });
-  await finish("rejected", { reason: [`generator: ${String(e.stderr || e.message).slice(0, 400)}`] });
+  throw new Rejected([`generator: ${String(e.stderr || e.message).slice(0, 400)}`]);
 }
 
-// mark backlog + site log
-if (choice.kind === "backlog") {
-  const b = read("docs/seo-backlog.md").split("\n");
-  b[choice.line] = b[choice.line].replace("- [ ] ", `- [x] ${today} `);
-  fs.writeFileSync(rel("docs/seo-backlog.md"), b.join("\n"));
-}
 fs.appendFileSync(
   rel("docs/SEO-LOG.md"),
-  `| ${today} | ${choice.topic} | ${url} | ${measured.rows.length} GSC rows${choice.kind === "gsc" ? `; ${choice.evidence.impressions} impr` : ""} | ${(page.link_from || []).map((l) => l.url).join(", ")} | cloud loop (DeepSeek); ${res.note}; style slop ${run.style?.slop ?? "n/a"} / orwell ${run.style?.orwell ?? "n/a"}; editor ${run.editor ?? "n/a"} |\n`
+  `| ${today} | ${topic} | ${url} | ${measured.rows.length} GSC rows${evidence} | ${(page.link_from || []).map((l) => l.url).join(", ")} | cloud loop (DeepSeek); ${note}; style slop ${style?.slop ?? "n/a"} / orwell ${style?.orwell ?? "n/a"}; editor ${editor ?? "n/a"} |\n`
 );
-await finish("published", { url, title: meta.title, links_from: (page.link_from || []).map((l) => l.url), touched: touched.map((t) => path.relative(ROOT, t)) });
+return { url, title: meta.title, links_from: (page.link_from || []).map((l) => l.url), touched: touched.map((t) => path.relative(ROOT, t)) };
+}
