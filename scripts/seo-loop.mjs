@@ -416,7 +416,7 @@ async function editorGate(page, all, choice, res) {
     verdict = await editorReview(best, choice.topic, facts);
   }
   // Last resort that can only shrink the page: cut what the editor still doubts, then ask again.
-  for (let cut = 1; cut <= 2 && !passes(verdict) && verdict.fact_problems?.length; cut++) {
+  for (let cut = 1; cut <= 4 && !passes(verdict) && verdict.fact_problems?.length; cut++) {
     const candidate = cutClaims(structuredClone(best), verdict.fact_problems.filter((f) => f.quote));
     if (candidate.body === best.body && JSON.stringify(candidate.meta) === JSON.stringify(best.meta)) break;
     if ((await gate(candidate, all)).length) break;
