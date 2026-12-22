@@ -99,6 +99,7 @@ jobs:
           git diff --cached --quiet || { git commit -m "seo(loop): competitor topic watch $(date -u +%F)" && git pull --rebase --autostash && git push; }
 
       - name: Email summary (not for backup runs that had nothing to publish)
+        continue-on-error: true # the article matters, not the email
         if: always() && steps.s.outputs.status != 'skipped' && steps.s.outputs.status != 'stocked'
         run: node scripts/seo-email.mjs
         env:
