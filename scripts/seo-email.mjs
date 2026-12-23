@@ -20,7 +20,7 @@ const why = (x) => {
 const lines = [];
 if (up) {
   lines.push(`Artikel Hidy hari ini SUDAH NAIK dan halamannya bisa dibuka.`, "", r.title || "", `https://hidyapp.com${r.url}`);
-  if (r.from_reserve) lines.push("", `Artikel ini diambil dari cadangan (ditulis ${r.from_reserve}), karena tidak ada artikel baru yang lolos hari ini.`);
+  if (r.from_reserve) lines.push("", `Artikel ini diambil dari cadangan (ditulis ${r.from_reserve}) dan sudah lolos semua pemeriksaan.`);
   if (JOB_STATUS !== "success") lines.push("", "Catatan: artikelnya sudah tayang, tapi ada langkah sesudahnya yang gagal. Cek detail di bawah.");
 } else {
   lines.push("Artikel Hidy hari ini BELUM NAIK.", "");
