@@ -1740,7 +1740,7 @@ A: No. Hidy has no screenshot blocking or detection. While a vault is open, anyo
 # Private photos on a work phone, or a work colleague who saw them
 URL: https://hidyapp.com/scenarios/coworker-saw-photos-work-phone/
 Section: Scenarios
-Updated: 2026-12-03
+Updated: 2026-12-22
 
 Phones that mix work and personal life leak in two directions: colleagues see your screen, and your employer may manage the device. Here is what to keep apart.
 
@@ -1784,6 +1784,8 @@ Anyone in a screen shareEverything you open while sharingNothing, if you open th
 ## Limits
 
 Encryption protects file contents. It does not hide that an app is installed from a management profile, and it does not override a company's rights over its own device.
+
+If the concern is a colleague seeing evidence on a work phone, see workplace retaliation screenshots on iPhone.
 
 FAQ:
 Q: Can my employer see what's inside Hidy?
@@ -2802,7 +2804,7 @@ A: Yes. The in-app camera saves photos and videos directly to the vault without 
 # Screenshots of private chats: what your iPhone can and can't stop
 URL: https://hidyapp.com/scenarios/screenshots-of-private-chats/
 Section: Scenarios
-Updated: 2026-12-03
+Updated: 2026-12-23
 
 Your iPhone cannot stop the other person from taking a screenshot of your chat, and it won't notify you when they do. Apple's screenshot instructions describe no private-chat exception and no alert. What you can control is what you send, and where the sensitive copies live on your own phone.
 
@@ -3511,6 +3513,100 @@ Q: Is Hidy Vault a HIPAA-compliant record system?
 A: Hidy Vault is an encrypted vault for files and notes. It has no account and no Hidy server that stores vaults. Whether any app meets your legal and professional obligations is a question for you, not for the app.
 Q: What happens to my vault if I uninstall Hidy?
 A: You can lose local vaults and the Keychain secret. Do not uninstall Hidy to troubleshoot; keep a recovery phrase and a backup.
+
+---
+
+# Workplace retaliation and union harassment screenshots on iPhone
+URL: https://hidyapp.com/scenarios/workplace-retaliation-union-harassment-screenshots-iphone/
+Section: Scenarios
+Updated: 2026-12-22
+
+Capture the message, keep the original file, then store the copy in an encrypted vault before anything is deleted.
+
+Quick answer:
+- Capture: on an iPhone with Face ID, press and release the side button and volume up button together; the screenshot is saved as an image file on the iPhone.
+- Preserve the original: keep the message or thread itself as well as the screenshot, and turn off Hidy's delete-originals offer before importing.
+- Move it: import the screenshot into an encrypted vault at Original quality, verify the copy, test your backup, then delete the Photos original.
+
+## How do I capture a harassment or retaliation message on iPhone?
+
+On an iPhone with Face ID, press and release the side button and the volume up button at the same time. The screenshot is saved as an image file on the iPhone. Capture it while the message is still on screen, before anyone can edit or delete it.
+
+A screenshot is only one layer. Also preserve the original message or thread so the capture can be checked against it: leave the thread in the app, export or forward it to yourself if the channel allows, and note the date, time and the names visible in the exchange. If the message came by email or a work system, save that copy outside the app as well. Keep what you captured in its unedited form; cropping or annotating can make a screenshot harder to verify later.
+
+For a back-and-forth thread, a screen recording can show context a single screenshot misses. Swipe down from the top-right to open Control Center, touch and hold the background, tap Add a Control, tap Screen Recording, then tap anywhere to return to Control Center and tap the Screen Recording control. A three-second countdown starts before recording. To stop, tap the red recording indicator at the top, then tap Stop. The recording saves in Photos.
+
+## Where should the screenshots live?
+
+Photos is not a private place. Anyone who borrows your phone, or glances at it, can scroll through it. Move each screenshot into an encrypted vault instead.
+
+- Turn off the delete-originals offer first. In Hidy's Settings, switch off the option that offers to delete imported Photos originals, so the prompt cannot remove the Photos copy before you have verified the vault copy.
+
+- Open Hidy Vault and draw your pattern.
+
+- Import the screenshots from Photos. Hidy accepts up to 50 photos or videos per import.
+
+- In the import quality setting, choose Original so the file stays exactly as captured. The default, Optimized, produces smaller HEIC or JPEG files up to 3,024 px and removes location data from photos and videos; if optimizing fails, the original is stored.
+
+- Verify before you delete. Reopen the vault, confirm the screenshot is present and opens, then add that vault to iCloud backup (needs the recovery phrase first) or export a backup file.
+
+- Test the backup, not just the copy. Restore from the iCloud backup or the backup file on the lock screen, enter the 12-word recovery phrase, and confirm the screenshot opens. A backup you have never restored is an untested backup.
+
+- Only after the vault copy and the restore test both pass should you consider deleting the Photos original.
+
+Deleting a file inside Hidy cannot be undone; Hidy has no Recently Deleted of its own. Deleting the Photos original is separate: with iCloud Photos on, deleting on one device also removes it from iCloud and from every device signed in with the same Apple Account that uses iCloud Photos, and Recently Deleted keeps it up to 30 days before it is gone for good. If iCloud storage is over its limit, deleted photos and videos are removed immediately and do not go to Recently Deleted, so confirm the vault copy and the backup before touching the original.
+
+Inside Hidy, AES-256-GCM encrypts file contents, file names, thumbnails, folders and notes. The key is derived from your pattern plus a device secret in the iPhone Keychain, so the vault is not opened by the pattern alone.
+
+## How do I share a readable copy with a union rep or lawyer?
+
+Sharing a file out of Hidy gives the recipient a readable copy. That is how you pass a screenshot to your union representative or a lawyer when they ask for it; the copy they receive is no longer encrypted by Hidy. Agree with your representative what else they need — the original thread, a dated log of when each capture was made — before you send anything.
+
+## What if someone at work looks at my phone?
+
+Hidy locks as soon as the app goes to the background and covers the app switcher. A separate privacy window covers open viewers while the app is inactive. Locking clears temporary decrypted files.
+
+If a partner, flatmate or colleague knows your iPhone passcode, read my partner knows my iPhone passcode. That is the iPhone passcode, which is separate from Hidy's pattern. The same reasoning applies to a work phone.
+
+Hidy has no Face ID or Touch ID unlock. The pattern is the way in, apart from the recovery phrase.
+
+## What should I do before I hand over my phone?
+
+If your employer, HR or a union representative asks to see your phone, do not hand it over on the spot. Ask for the request in writing and talk to your union rep or an employment lawyer first.
+
+Apple's Safety Check can review or stop information sharing, review connected Apple Account devices, reset app privacy permissions, and change the iPhone passcode or Apple Account password. It lives in Settings > Privacy & Security > Safety Check. Emergency Reset is in the same place.
+
+## What a vault does not do
+
+- It does not stop screenshots. Hidy has no screenshot blocking or detection. Anyone can capture what is on screen while a vault is open.
+
+- It does not hide the app completely. Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+- A recovery phrase has to be set by you. A vault exists without one; each vault can have its own 12-word phrase, which reopens the vault if the pattern is forgotten and opens that vault's encrypted backups on any iPhone. Hidy cannot reset a forgotten pattern, so keep those words on paper somewhere safe.
+
+- It has no independent cryptographic audit yet.
+
+## How do I keep a backup of the evidence?
+
+Each vault can have its own 12-word recovery phrase. It reopens the vault if you forget the pattern and opens that vault's encrypted backups on any iPhone. A new phrase replaces the old for the vault and future backups; older backups still open with the old phrase.
+
+iCloud backup per vault is encrypted on the iPhone before upload and stored in your own iCloud. It updates after every change. You can also export a backup file to Files, iCloud Drive or AirDrop.
+
+Anyone who has the 12 words and that vault's backup can open it. Keep the words on paper, not in a note on the same phone.
+
+## Is this legal to do?
+
+Recording rules differ by jurisdiction and tribunal, and some restrict recording calls or conversations. Ask your union or a lawyer before you rely on any capture, and ask how they want screenshots, threads and logs preserved.
+
+Keep a dated log of when each screenshot was taken, in your own records.
+
+FAQ:
+Q: Can my employer demand to see my phone?
+A: That depends on your contract and local law; a vault does not change your legal obligations. Talk to a union rep or an employment lawyer before you hand anything over.
+Q: Are screenshots admissible as evidence?
+A: Rules vary by jurisdiction and tribunal. Keep the originals unedited, preserve the underlying message or thread, and ask your representative how to store them properly.
+Q: What if I forget my vault pattern?
+A: Use the vault's 12-word recovery phrase to reopen it and set a new pattern. Without that phrase, Hidy cannot reset a forgotten pattern for you.
 
 ---
 
@@ -6102,7 +6198,7 @@ A: Hidy does not claim to strip C2PA. Its Optimized import removes location data
 # How to move photos into a vault app on iPhone
 URL: https://hidyapp.com/guides/move-photos-to-vault-app/
 Section: Guides
-Updated: 2026-12-15
+Updated: 2026-12-22
 
 Moving photos into a vault takes three steps: import copies into the vault, delete the originals from Photos, and empty Recently Deleted. Skip the last two and the photos are still in your library.
 
@@ -6146,6 +6242,8 @@ Before you remove the source app, read what happens when you delete a vault app.
 Moving from another vault app? The photo vault switch guide covers export, import and the order to delete things.
 
 If the photos are custody screenshots, see keeping custody screenshots on iPhone for organizing and backup advice.
+
+If the photos are screenshots of workplace retaliation or union harassment, the same steps apply: move them into an encrypted vault and delete the originals.
 
 FAQ:
 Q: Does importing move or copy?
@@ -6531,7 +6629,7 @@ A: Press and hold the side button and either volume button for 2 seconds. When t
 # Photo privacy on a work-managed iPhone
 URL: https://hidyapp.com/guides/photo-privacy-work-managed-iphone/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-23
 
 On a managed iPhone, your organization can restrict which apps see your photos, block iCloud Photos, and turn the camera off. You can still review app photo access, check the App Privacy Report, and manage Shared Albums yourself.
 
