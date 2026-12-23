@@ -378,7 +378,7 @@ async function styleGate(page, all) {
     return page;
   }
   run.notes.push(`style: slop ${score.slop}, orwell ${score.orwell}`);
-  for (let round = 1; round <= 2 && (score.slop < SLOP_TARGET || score.orwell < ORWELL_TARGET); round++) {
+  for (let round = 1; round <= 1 && (score.slop < SLOP_TARGET || score.orwell < ORWELL_TARGET); round++) {
     const candidate = await deepseek([
       { role: "system", content: `You edit prose for hidyapp.com using the slopbeth standard: dense, specific writing where every sentence carries a claim, step, number, constraint or consequence.
 Rules: keep EVERY fact, number, date, URL, link, heading, list item meaning, table, and the {{app}} placeholder exactly. Do not add any new claim, step, tip, example or feature. Prefer active voice with a clear actor ("Apple keeps…", "you open…"). Vary sentence openers. Cut filler and abstract inflation. No em dashes, no title-case hype, no summary closers, no tidy triads or forced contrasts. Over-editing good sentences is a failure.
@@ -407,7 +407,7 @@ async function editorGate(page, all, choice, res) {
   const facts = `HIDY FACTS:\n${read("docs/hidy-facts.md")}\nAPPLE FACTS:\n${read("docs/apple-facts.md")}\nRESEARCH:\n${res.text || "(none)"}`;
   let best = page;
   let verdict = await editorReview(best, choice.topic, facts);
-  for (let round = 1; round <= 3 && !passes(verdict); round++) {
+  for (let round = 1; round <= 1 && !passes(verdict); round++) {
     run.notes.push(`editor round ${round}: ${summary(verdict)}`);
     let candidate = await revise(best, choice.topic, verdict, facts);
     candidate.section = page.section;
@@ -424,7 +424,7 @@ async function editorGate(page, all, choice, res) {
     verdict = await editorReview(best, choice.topic, facts);
   }
   // Last resort that can only shrink the page: cut what the editor still doubts, then ask again.
-  for (let cut = 1; cut <= 4 && !passes(verdict) && verdict.fact_problems?.length; cut++) {
+  for (let cut = 1; cut <= 3 && !passes(verdict) && verdict.fact_problems?.length; cut++) {
     const candidate = cutClaims(structuredClone(best), verdict.fact_problems.filter((f) => f.quote));
     if (candidate.body === best.body && JSON.stringify(candidate.meta) === JSON.stringify(best.meta)) break;
     if ((await gate(candidate, all)).length) break;
@@ -519,7 +519,20 @@ ${known.join("\n")}` },
 // Several runs are scheduled per day. The first one publishes the oldest reserve page, which already
 // passed every check, so going live does not depend on today's writing or on any AI service. Later
 // runs write new pages to refill the reserve. Only an empty reserve makes a run write today's page.
-const MAX_TOPICS = 8, WRITE_MIN = 35, STOCK_MIN = 20, RESERVE_TARGET = 7, TOPIC_MIN = 15, TOPIC_TIMEOUT_MIN = 15;
+// The same DeepSeek balance pays for StatementToExcel customer conversions, so article writing
+// stops while there is still money left for them. An unreadable balance does not stop the run.
+const MIN_BALANCE_USD = 3;
+async function balanceLow() {
+  try {
+    const r = await fetch("https://api.deepseek.com/user/balance", { headers: { Authorization: `Bearer ${process.env.DEEPSEEK_API_KEY}` }, signal: AbortSignal.timeout(20000) });
+    const usd = (await r.json()).balance_infos.find((b) => b.currency === "USD");
+    return !!usd && Number(usd.total_balance) < MIN_BALANCE_USD;
+  } catch {
+    return false;
+  }
+}
+// Kept small on purpose: every topic costs about 10-20 AI calls and most are rejected.
+const MAX_TOPICS = 3, STOCK_TOPICS = 1, WRITE_MIN = 35, STOCK_MIN = 20, RESERVE_TARGET = 3, TOPIC_MIN = 15, TOPIC_TIMEOUT_MIN = 15;
 const started = Date.now();
 const elapsed = () => (Date.now() - started) / 6e4;
 let all = pages();
@@ -542,7 +555,8 @@ const tried = [];
 let errors = 0;
 for (let n = 1; n <= MAX_TOPICS; n++) {
   const stocking = already || published;
-  if (stocking && reserve().length >= RESERVE_TARGET) break;
+  if (stocking && (n > STOCK_TOPICS || reserve().length >= RESERVE_TARGET)) break;
+  if (await balanceLow()) { run.notes.push(`DeepSeek balance under $${MIN_BALANCE_USD}: no writing`); break; }
   if (elapsed() > (stocking ? STOCK_MIN : WRITE_MIN)) break;
   const choice = pick(fitted, tried);
   if (!choice) { run.notes.push("no open topics left"); break; }
