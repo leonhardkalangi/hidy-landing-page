@@ -11,6 +11,9 @@ on:
     # already live only tops up docs/reserve, or stops at once when the reserve is full.
     - cron: "43 7 * * *"
     - cron: "43 13 * * *"
+    # These usually start after 00:00 UTC (07:00 WIB), because GitHub runs hours late.
+    - cron: "13 18 * * *"
+    - cron: "13 21 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -34,7 +37,7 @@ jobs:
           check-latest: true
           cache: "npm"
       - run: npm ci
-      - run: pip install --quiet pillow
+      - run: pip install --quiet pillow || echo "::warning::pillow not installed"
 
       # Copied into the repo: upstream rewrote its history on 2026-12-23 and the pinned commit vanished.
       - name: Use slopbeth (our own copy, vendor/slopbeth)
@@ -43,6 +46,7 @@ jobs:
           echo "SLOPBETH_DIR=$GITHUB_WORKSPACE/vendor/slopbeth" >> "$GITHUB_ENV"
 
       - name: Competitor topic watch (sitemaps only — topic ideas, never their text)
+        continue-on-error: true # topic ideas must not stop an article
         run: node scripts/competitor-watch.mjs
 
       - name: Write today's page
@@ -61,7 +65,7 @@ jobs:
       - name: Cards, build, deploy
         if: steps.s.outputs.status == 'published'
         run: |
-          CHROME=$(which google-chrome || which chromium) python3 scripts/cards.py
+          CHROME=$(which google-chrome || which chromium) python3 scripts/cards.py || echo "::warning::cards not rendered; the page uses the site image"
           npm run build
           npx --yes wrangler@4.110.0 pages deploy dist --project-name=hidy-landing-page --branch=main --commit-dirty=true
         env:

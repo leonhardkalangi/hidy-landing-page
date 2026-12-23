@@ -516,9 +516,10 @@ ${known.join("\n")}` },
 }
 
 // ---------- MAIN: publish one page a day, then use spare time to stock the reserve ----------
-// Several runs are scheduled per day; the first that publishes wins, later ones only top up the
-// reserve. If no new page passes (or the APIs are down) the oldest reserve page is published.
-const MAX_TOPICS = 8, WRITE_MIN = 35, STOCK_MIN = 20, RESERVE_TARGET = 5, TOPIC_MIN = 15, TOPIC_TIMEOUT_MIN = 15;
+// Several runs are scheduled per day. The first one publishes the oldest reserve page, which already
+// passed every check, so going live does not depend on today's writing or on any AI service. Later
+// runs write new pages to refill the reserve. Only an empty reserve makes a run write today's page.
+const MAX_TOPICS = 8, WRITE_MIN = 35, STOCK_MIN = 20, RESERVE_TARGET = 7, TOPIC_MIN = 15, TOPIC_TIMEOUT_MIN = 15;
 const started = Date.now();
 const elapsed = () => (Date.now() - started) / 6e4;
 let all = pages();
@@ -527,10 +528,13 @@ const already = all.some((p) => p.meta.published === today);
 run.rejected = [];
 if (already && reserve().length >= RESERVE_TARGET) done("skipped", { reason: "already published today, reserve full", reserve: reserve().length });
 
+let measured = { rows: [] };
+if (!already && (published = await publishReserve())) await finish("published", { ...published, reserve: reserve().length, open_topics: openTopics().length });
+
 const taken = () => new Set([...all.map((p) => p.slug), ...reserve().map((r) => r.page.slug)]);
 retireDone(taken());
 await refill(taken());
-const measured = await gsc().catch((e) => ({ rows: [], note: `GSC error: ${e.message}` }));
+measured = await gsc().catch((e) => ({ rows: [], note: `GSC error: ${e.message}` }));
 run.gsc = { rows: measured.rows.length, week: measured.week, note: measured.note };
 const fitted = await triage(opportunities([...all, ...reserve().map((r) => r.page)], measured.rows));
 
@@ -579,14 +583,21 @@ for (let n = 1; n <= MAX_TOPICS; n++) {
 }
 delete run.research;
 
-if (!already && !published) {
+if (!already && !published) published = await publishReserve();
+run.reserve = reserve().length;
+run.open_topics = openTopics().length;
+if (published) await finish("published", published);
+if (already) await finish("stocked", { reason: "already published today; topped up the reserve" });
+await finish("rejected", { reason: `no page passed (${run.rejected.length} rejected, ${errors} errors in a row) and the reserve is empty` });
+
+async function publishReserve() {
   for (const { f, saved, ...item } of reserve()) {
     try {
       const errs = await gate(item.page, all);
       if (errs.length) throw new Rejected(errs);
-      published = { ...publish(item), from_reserve: saved.slice(0, 10) };
+      const out = { ...publish(item), from_reserve: saved.slice(0, 10) };
       fs.rmSync(rel(RESERVE, f));
-      break;
+      return out;
     } catch (e) {
       if (!(e instanceof Rejected)) throw e;
       run.notes.push(`reserve ${f} not usable today: ${[e.reason].flat().join("; ")}`);
@@ -594,12 +605,8 @@ if (!already && !published) {
       if (![e.reason].flat().every((r) => r.startsWith("source not reachable"))) fs.rmSync(rel(RESERVE, f));
     }
   }
+  return null;
 }
-run.reserve = reserve().length;
-run.open_topics = openTopics().length;
-if (published) await finish("published", published);
-if (already) await finish("stocked", { reason: "already published today; topped up the reserve" });
-await finish("rejected", { reason: `no page passed (${run.rejected.length} rejected, ${errors} errors in a row) and the reserve is empty` });
 
 async function attempt(choice, res) {
 const user = `TOPIC: ${choice.topic}
