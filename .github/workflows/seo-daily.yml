@@ -36,12 +36,11 @@ jobs:
       - run: npm ci
       - run: pip install --quiet pillow
 
-      - name: Fetch slopbeth (ehmo/slopkit, pinned commit — changes upstream can't reach us unreviewed)
+      # Copied into the repo: upstream rewrote its history on 2026-12-23 and the pinned commit vanished.
+      - name: Use slopbeth (our own copy, vendor/slopbeth)
         run: |
-          git clone --quiet https://github.com/ehmo/slopkit /tmp/slopkit
-          git -C /tmp/slopkit checkout --quiet b33718bb9283c11b09567dc714f92d90ffb7bd16
-          test "$(git -C /tmp/slopkit rev-parse HEAD)" = b33718bb9283c11b09567dc714f92d90ffb7bd16
-          echo "SLOPBETH_DIR=/tmp/slopkit/skills/slopbeth" >> "$GITHUB_ENV"
+          test -f vendor/slopbeth/scripts/deslop_lint.py && test -f vendor/slopbeth/scripts/orwell_lint.py
+          echo "SLOPBETH_DIR=$GITHUB_WORKSPACE/vendor/slopbeth" >> "$GITHUB_ENV"
 
       - name: Competitor topic watch (sitemaps only — topic ideas, never their text)
         run: node scripts/competitor-watch.mjs
