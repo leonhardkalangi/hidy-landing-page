@@ -10,6 +10,7 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim that a kept iCloud copy stops updating, or how other devices keep syncing or stop taking part after a change.
 - Don't claim a later UI path or setting for deleting, restoring or managing a backup or vault.
 - Don't claim what a recovery phrase opens beyond the vault and that vault's encrypted backups.
+- Don't claim how Free-plan slots are counted, including whether an unused or abandoned empty vault counts toward the vault limit.
 - Don't add setup requirements, prerequisites or iOS version numbers for Apple features beyond the allowed facts.
 - Don't describe the steps, delays or biometric checks of Apple security features beyond the allowed facts.
 - Don't list protected actions or scenarios for Apple security features beyond the allowed facts.
@@ -27,4 +28,3 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 - Don't claim what purchase history or Screen Time reports show about app usage or which apps you use.
 - Don't claim a workflow that removes location in Photos and then imports as Original, or that location can be stripped while the file is kept whole.
 - Don't claim pixel dimensions, megapixel counts or file sizes of iPhone photos or of Hidy's optimized files.
-- Don't claim what file Hidy receives from Photos when Optimize Storage is on, or that it may be a smaller device version.

@@ -1,0 +1,94 @@
+---
+{
+ "title": "Legacy 4x4 pattern vaults: why your old vault asks for 4x4",
+ "description": "A 4x4 pattern prompt means the vault was made by Hidy's earlier prototype. What that input is for, how to open it, and how to move your files to a 5x5 vault.",
+ "h1": "Legacy 4x4 pattern vaults",
+ "lead": "If Hidy shows a 4×4 grid instead of the usual 5×5 one, the vault you are opening was made by the earlier prototype of the app. The legacy 4×4 input exists only for those vaults.",
+ "card": "Why an old vault asks for a 4×4 pattern, what the 4×4 input is, and how to move files out of it.",
+ "quick": [
+  "<strong>4×4 prompt:</strong> the vault was created by Hidy's earlier prototype.",
+  "Current vaults use a <strong>5×5 grid</strong> with at least 6 different dots.",
+  "The 4×4 input exists <strong>only</strong> for those older vaults and cannot be enabled for new ones."
+ ],
+ "faq": [
+  [
+   "Can I change a 4×4 vault's pattern in Settings?",
+   "You can change a vault's pattern in its Settings. Hidy's facts do not state whether changing a legacy prototype vault's pattern keeps it on the 4×4 input or moves it to the 5×5 grid, so a Settings change is not a documented way to convert the vault. Keep your recovery phrase before you try it."
+  ],
+  [
+   "I forgot the 4×4 pattern. Can Hidy reset it?",
+   "No. Hidy cannot reset a forgotten pattern. If the vault has a recovery phrase, the 12 words reopen it and you then choose a new pattern for that vault."
+  ],
+  [
+   "What happens if I draw a pattern that is not the legacy vault's?",
+   "Each valid pattern opens its own vault, and Hidy shows no wrong-pattern message. The pattern you drew may open a different vault that already exists, not necessarily an empty one. An unused pattern opens a new, empty vault, saved once you add the first item."
+  ],
+  [
+   "Will a 4×4 vault still open after I update Hidy?",
+   "Hidy keeps the legacy 4×4 input for vaults made by the earlier prototype, so you open such a vault by drawing its pattern on the 4×4 grid."
+  ]
+ ],
+ "related": [
+  "/features/pattern-encryption/",
+  "/features/hidden-vaults/",
+  "/guides/forgot-vault-pattern/",
+  "/guides/transfer-vault-new-iphone/"
+ ],
+ "sources": [
+  [
+   "Apple: About passcodes and passwords on iPhone",
+   "https://support.apple.com/guide/security/passcodes-and-passwords-sec20230a10d/web"
+  ]
+ ],
+ "order": 30,
+ "published": "2026-12-23",
+ "updated": "2026-12-23"
+}
+---
+<h2>Why does my vault ask for a 4×4 pattern?</h2>
+<p>Hidy Vault unlocks by drawing a pattern on a 5×5 grid, with at least 6 different dots. Before that design, an earlier prototype of the app used a 4×4 grid.</p>
+<p>If a 4×4 grid appears when a vault opens, the prototype created that vault. Hidy keeps the legacy 4×4 input for exactly one purpose: so prototype vaults can still be opened. It is not offered for new vaults and cannot be switched on.</p>
+<p>A 4×4 prompt simply means that vault predates the 5×5 grid.</p>
+
+<h2>What the 4×4 input is, and is not</h2>
+<ul>
+<li><strong>It is</strong> an unlock input for vaults created by the earlier prototype.</li>
+<li><strong>It is not</strong> an option for new vaults, which use the 5×5 grid.</li>
+<li><strong>It is not</strong> a passcode type in iOS. Apple's documented passcode options are numeric and alphanumeric codes, not a pattern grid.</li>
+</ul>
+<p>Apple does not document a 4×4 pattern passcode for the Lock Screen (<a href="https://support.apple.com/guide/security/passcodes-and-passwords-sec20230a10d/web">Apple</a>). The 4×4 grid is a Hidy input for prototype vaults, not an Apple feature.</p>
+
+<h2>How to open a legacy vault</h2>
+<ol>
+<li>Open Hidy Vault and stay on the lock screen.</li>
+<li>Draw the 4×4 pattern you used when you created the vault.</li>
+<li>The vault opens as usual, with its files, folders and notes inside.</li>
+</ol>
+<p>Hidy shows no list of vaults and no wrong-pattern message, so nothing on the lock screen identifies which pattern belongs to the legacy vault. Draw the pattern you remember; if different content appears or none does, check that you used the same dots in the same order.</p>
+
+<h2>What protects a 4×4 vault</h2>
+<p>The pattern plus a device secret stored in the iPhone Keychain derives the vault key, using PBKDF2-HMAC-SHA256 with 310,000 iterations combined with that secret. File contents, file names, thumbnails, folders and notes are encrypted with AES-256-GCM, and large videos are encrypted in authenticated chunks.</p>
+
+<h2>Moving files to a current 5×5 vault</h2>
+<p>A Settings pattern change is not a documented route from a legacy vault to a 5×5 vault, so the reliable approach is a fresh 5×5 vault and readable copies of your files. Sharing a file out of Hidy gives the recipient a readable copy, so treat those copies as unprotected until they are back inside a vault. Hidy's facts cover sharing files out and importing photos, videos and files; they do not describe a way to export notes or folders, or to move a folder structure across intact.</p>
+<ol>
+
+<li><strong>Back up the legacy vault.</strong> iCloud backup per vault needs the recovery phrase first. The backup is encrypted on the iPhone before upload, stored in your own iCloud via CloudKit and updated after every change. Backup file export is also available through Files, iCloud Drive or AirDrop.</li>
+<li><strong>Create a new 5×5 vault.</strong> Choose an unused pattern on the 5×5 grid; that opens a new, empty vault, saved once you add the first item.</li>
+<li><strong>Copy files across one at a time.</strong> Open the legacy vault, share the file out of Hidy to Files or another destination, then import it into the new vault from Files. Photos and videos can also be imported from Photos, up to 50 per import.</li>
+<li><strong>Check what did not come across.</strong> Notes and folders have no documented export route, so recreate or deal with them inside the app rather than assuming they transfer. Documents preview inside Hidy, which makes it easy to compare before and after.</li>
+<li><strong>Verify before deleting anything.</strong> Confirm the new vault holds every file you need, then remove copies from the legacy vault only if that is what you want. Deleting a file inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own. Originals outside Hidy are not affected.</li>
+</ol>
+<p>If you would rather restore from a copy later, use the lock screen options “Restore from iCloud” or “Restore from a backup file”, then enter the phrase.</p>
+
+<h2>Forgot the 4×4 pattern?</h2>
+<p>Hidy cannot reset a forgotten pattern. If the vault has a recovery phrase, the 12 words reopen it, and you then choose a new pattern for that vault.</p>
+<p>A new phrase replaces the old one for the vault and future backups; older backups still open with the old phrase. Anyone who has the 12 words and that vault's backup can open it, so keep the words on paper somewhere safe. Do not uninstall Hidy to troubleshoot: local vaults and the Keychain secret can be lost.</p>
+
+<h2>Other things to know</h2>
+<ul>
+<li>Hidy has no independent cryptographic audit yet.</li>
+<li>An open vault is readable on screen. Hidy has no screenshot blocking or detection.</li>
+<li>Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.</li>
+</ul>
+<p>New vaults are made in <a href="{{app}}">Hidy Vault</a> with the 5×5 grid. For how the pattern becomes a key, see <a href="/features/pattern-encryption/">pattern encryption</a>.</p>
