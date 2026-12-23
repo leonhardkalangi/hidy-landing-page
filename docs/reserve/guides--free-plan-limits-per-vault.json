@@ -1,0 +1,61 @@
+{
+ "saved": "2026-12-23T11:59:42.304Z",
+ "topic": "free plan limits per vault",
+ "evidence": "",
+ "note": "Perplexity: 10 Apple sources",
+ "style": {
+  "slop": 60,
+  "orwell": 92
+ },
+ "editor": "ai_feel 8, usefulness 9, accuracy 10, answers_fast true, fact problems 0",
+ "page": {
+  "section": "guides",
+  "slug": "free-plan-limits-per-vault",
+  "meta": {
+   "title": "Free Plan Limits Per Vault: What Hidy Vault Gives You",
+   "description": "Hidy Vault's free plan: 3 vaults, 100 photos and 10 videos per vault. Documents, notes, recovery, backups and the camera are included at no cost.",
+   "h1": "Free plan limits per vault in Hidy Vault",
+   "lead": "Hidy Vault's free plan gives you 3 vaults, each holding up to 100 photos and 10 videos. Documents, notes, recovery phrases, encrypted backups and Hidy's own camera are included at no cost.",
+   "card": "The free plan's per-vault allowances, what else is included, and what Pro adds.",
+   "quick": [
+    "<strong>Free:</strong> 3 vaults, 100 photos and 10 videos <em>per vault</em>.",
+    "<strong>Included free:</strong> documents, notes, recovery phrase, iCloud backup, backup file export and Hidy's camera.",
+    "<strong>Pro:</strong> unlimited vaults, photos and videos, plus sync, sharing, decoy vault and disguised icons."
+   ],
+   "faq": [
+    [
+     "Does a note or a PDF count against the 100 photos?",
+     "No. The 100-photo and 10-video limits cover photos and videos only. Documents and notes are included on the free plan and do not count against those numbers."
+    ],
+    [
+     "Is the recovery phrase a paid feature?",
+     "No. Each vault can have its own 12-word recovery phrase on the free plan, and iCloud backup and backup file export are free too. iCloud backup needs the recovery phrase first."
+    ],
+    [
+     "Can I use the camera on the free plan?",
+     "Yes. Hidy's own camera is included free. Photos and videos taken with it save straight into the vault and count toward that vault's limits."
+    ]
+   ],
+   "related": [
+    "/guides/get-started/",
+    "/features/hidden-vaults/",
+    "/features/encrypted-icloud-backup/",
+    "/features/recovery-phrase/",
+    "/guides/one-time-payment-photo-vault/"
+   ],
+   "sources": [],
+   "order": 30
+  },
+  "body": "<h2>What does the free plan include?</h2>\n<p>The free plan covers 3 vaults. Each vault holds up to 100 photos and 10 videos.</p>\n<p>Everything else is included at no cost: documents and any file from Files, plain-text notes, a recovery phrase for each vault, encrypted iCloud backup, backup file export, and Hidy's own camera. On-device encryption is not a paid feature either.</p>\n\n<h2>What counts against the limits?</h2>\n<p>The numbers apply to each vault separately. Take two vaults of 60 photos each: both fit on the free plan, because neither vault passes 100. A single vault holding 101 photos does not.</p>\n<ul>\n<li><strong>Photos:</strong> every photo imported from Photos or taken with Hidy's camera counts toward that vault's 100.</li>\n<li><strong>Videos:</strong> every video imported from Photos or recorded with Hidy's camera counts toward that vault's 10.</li>\n<li><strong>Vaults:</strong> each valid pattern opens its own vault. An unused pattern opens a new, empty vault, and Hidy saves that vault only once you add the first item.</li>\n</ul>\n<p>Documents and notes are included on the free plan and do not count against the photo or video numbers.</p>\n<p>The published allowance is 100 photos and 10 videos per vault, with 3 vaults on the free plan.</p>\n\n<h2>How do the vaults work in practice?</h2>\n<p>Hidy shows no list of vaults and no wrong-pattern message. You draw a pattern on the 5×5 grid, and that pattern opens its vault. A pattern you have not used before opens a new, empty vault.</p>\n<p>On the free plan, the 3-vault cap limits how many patterns can hold content, and every vault keeps its own 100-photo and 10-video allowance. Pro removes the vault limit.</p>\n<p>See <a href=\"/features/hidden-vaults/\">how hidden vaults work</a> for the full picture.</p>\n\n<h2>What does Pro add?</h2>\n<table>\n<tr><th></th><th>Free</th><th>Pro</th></tr>\n<tr><td>Vaults</td><td>3</td><td>Unlimited</td></tr>\n<tr><td>Photos per vault</td><td>100</td><td>Unlimited</td></tr>\n<tr><td>Videos per vault</td><td>10</td><td>Unlimited</td></tr>\n<tr><td>Documents, notes</td><td>Included</td><td>Included</td></tr>\n<tr><td>Recovery phrase, iCloud backup, backup file export</td><td>Included</td><td>Included</td></tr>\n<tr><td>Hidy camera</td><td>Included</td><td>Included</td></tr>\n<tr><td>Sync across devices</td><td>—</td><td>Included</td></tr>\n<tr><td>Sharing a vault</td><td>—</td><td>Included</td></tr>\n<tr><td>Decoy vault</td><td>—</td><td>Included</td></tr>\n<tr><td>Disguised app icons</td><td>—</td><td>Included</td></tr>\n</table>\n<p>Hidy sells Pro only inside the app. US App Store prices are $1.99 per week, $19.99 per year with a 7-day trial for eligible people, or $39.99 once for lifetime. Prices in other countries differ.</p>\n\n<h2>What else should you know?</h2>\n<ul>\n<li><strong>No independent cryptographic audit yet.</strong> The app uses AES-256-GCM for file contents, names, thumbnails, folders and notes, with a key derived from your pattern and a device secret in the iPhone Keychain.</li>\n<li><strong>No Face ID unlock.</strong> Hidy unlocks by pattern only. There is no Face ID or Touch ID unlock for the app itself.</li>\n<li><strong>No screenshot blocking.</strong> Anyone can capture what is on screen while a vault is open. Hidy has no screenshot detection.</li>\n<li><strong>Forgotten pattern.</strong> Hidy cannot reset a forgotten pattern. Your 12-word recovery phrase is the way back in, so keep it on paper somewhere safe.</li>\n<li><strong>Deleting is final.</strong> Deleting a file inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own.</li>\n<li><strong>Sharing makes a copy.</strong> Sharing a file out of Hidy gives the recipient a readable copy.</li>\n</ul>\n\n<h2>Getting started on the free plan</h2>\n<p>The free plan fits private photos that sit comfortably within 3 vaults of 100 photos and 10 videos each, such as ID scans, medical photos, reference shots or a few albums you would rather not keep in the camera roll.</p>\n<p>If you need more space, want sync across a second device, want to share a vault with someone, or want a decoy vault, Pro is the step up. <a href=\"{{app}}\">Get Hidy Vault on the App Store</a> and try the free plan first.</p>",
+  "link_from": [
+   {
+    "url": "/guides/get-started/",
+    "sentence": "Before you add your first file, it helps to know <a href=\"/guides/free-plan-limits-per-vault/\">what the free plan includes and what counts against its limits</a>."
+   },
+   {
+    "url": "/features/hidden-vaults/",
+    "sentence": "Each pattern opens its own vault, and the <a href=\"/guides/free-plan-limits-per-vault/\">free plan allows 3 vaults with 100 photos and 10 videos each</a>."
+   }
+  ]
+ }
+}
