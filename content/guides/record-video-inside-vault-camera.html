@@ -1,0 +1,113 @@
+---
+{
+ "title": "Record Video Inside a Vault Camera on iPhone (Hidy Vault)",
+ "description": "Yes. Hidy Vault's add menu has a Take photo or video option. Clips save straight into the encrypted vault and never reach your Photos library.",
+ "h1": "Record video inside a vault camera on iPhone",
+ "lead": "Yes. In Hidy Vault, open a vault, tap the add menu, and choose Take photo or video. The clip saves straight into that vault and never reaches your Photos library.",
+ "card": "Shoot video with Hidy's own camera and keep it out of Photos entirely.",
+ "quick": [
+  "<strong>Open a vault</strong> by drawing its pattern, then tap the add menu.",
+  "Choose <strong>Take photo or video</strong> and record. The clip saves into the vault.",
+  "Those files <strong>never reach the Photos library</strong>, so there is nothing to delete later."
+ ],
+ "faq": [
+  [
+   "Does the vault camera work on the free plan?",
+   "Yes. Hidy Vault Free includes the camera. Free allows 3 vaults, 100 photos and 10 videos per vault, so a clip recorded with Hidy's camera counts toward that 10-video cap."
+  ],
+  [
+   "Can I record a video and then import it from Photos instead?",
+   "Yes. Import from Photos works too, but those clips start in your library. Hidy offers to delete the originals after import, and iOS keeps them in Recently Deleted up to 30 days."
+  ],
+  [
+   "Is the recorded video encrypted?",
+   "Yes. Hidy encrypts file contents, names, thumbnails, folders and notes with AES-256-GCM, and encrypts large videos in authenticated chunks."
+  ],
+  [
+   "Is a recorded clip included in Hidy's iCloud backup or Pro sync?",
+   "iCloud backup is per vault and needs the recovery phrase first; once it is on, the clip is covered like other vault files, encrypted on the iPhone before upload and updated after every change. Pro sync runs through your own iCloud, built on iCloud backup."
+  ],
+  [
+   "Can I share a video out of the vault?",
+   "Yes, but sharing gives the recipient a readable copy outside Hidy. The vault copy stays encrypted."
+  ]
+ ],
+ "related": [
+  "/features/secure-camera/",
+  "/guides/move-photos-to-vault-app/",
+  "/guides/video-hider-app-iphone/",
+  "/features/pattern-encryption/"
+ ],
+ "sources": [
+  [
+   "Apple: Delete or hide photos and videos on iPhone",
+   "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+  ],
+  [
+   "Apple: iCloud Photos",
+   "https://support.apple.com/en-us/108782"
+  ]
+ ],
+ "order": 30,
+ "howto": {
+  "name": "Record a video with Hidy Vault's camera",
+  "totalTime": "PT5M",
+  "steps": [
+   [
+    "Open the vault",
+    "Launch Hidy Vault and draw the pattern for the vault you want. Each valid pattern opens its own vault."
+   ],
+   [
+    "Tap the add menu",
+    "In the vault, open the add menu and choose Take photo or video."
+   ],
+   [
+    "Record",
+    "Record your clip with Hidy's camera. It saves straight into the vault, not the Photos library."
+   ],
+   [
+    "Check the file",
+    "The clip appears in the vault. Tap it to play it inside Hidy."
+   ]
+  ]
+ },
+ "published": "2026-12-25",
+ "updated": "2026-12-25"
+}
+---
+<h2>Why record inside the vault instead of the Camera app?</h2>
+<p>Hidy's add menu has a <strong>Take photo or video</strong> option that records with Hidy's own camera and saves the clip directly into the vault you have open.</p>
+<p>Because the clip is written to the vault, it is not added to your Photos library. That means no library copy to delete afterward and no Recently Deleted window to wait out, and nothing reaches iCloud Photos. Apple says that with iCloud Photos on, changes on one device change on the others; a clip recorded inside Hidy never enters that system at all.</p>
+
+<h2>How do I record a video in Hidy Vault?</h2>
+<ol>
+<li>Open Hidy Vault and draw the pattern for the vault you want. Each valid pattern opens its own vault.</li>
+<li>Tap the add menu and choose <strong>Take photo or video</strong>.</li>
+<li>Record your clip. It saves straight into that vault.</li>
+<li>Tap the file in the vault to play it inside Hidy.</li>
+</ol>
+
+<h2>Where does the recorded video go?</h2>
+<p>Into the vault that was open when you recorded it. Hidy encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM, and encrypts large videos in authenticated chunks. The key is derived from the pattern plus a device secret in the iPhone Keychain, not from the pattern alone.</p>
+<p>Since the clip never entered Photos, there is nothing in your library, your albums or your iCloud Photos to clean up. Deleting a file inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own, so remove a recording deliberately.</p>
+
+<h2>What about videos I already shot with the Camera app?</h2>
+<p>Import them from Photos instead. Hidy accepts photos and videos from Photos, up to 50 items per import. After importing, Hidy offers to delete the originals; iOS asks you to confirm and keeps them in Recently Deleted for up to 30 days. That offer can be turned off in Settings.</p>
+<p>Import quality matters to the file you end up with. <strong>Optimized</strong> is the default: Hidy re-encodes videos to HEVC at up to 1920x1080 with sharing-safe metadata filtering, and keeps the original if re-encoding fails or is not smaller. <strong>Original</strong> keeps the file exactly as it is. See <a href="/guides/move-photos-to-vault-app/">how to move photos into a vault app</a>.</p>
+
+<h2>Does the vault camera replace the iPhone Camera app?</h2>
+<p>No. Apple's Camera app stays the tool for everyday photos and videos that are meant to live in Photos. Hidy's camera exists to capture straight into an encrypted vault, so use Apple's app when you want a clip in your library and Hidy's camera when you do not.</p>
+
+<h2>What are the limits?</h2>
+<ul>
+<li><strong>Free plan caps.</strong> Free includes 3 vaults, 100 photos and 10 videos per vault. Pro removes those limits. A clip recorded with Hidy's camera counts as a video in that per-vault cap.</li>
+<li><strong>No screenshot blocking.</strong> Hidy has no screenshot blocking or detection. While a vault is open, what is on screen can be captured.</li>
+<li><strong>Sharing makes a copy.</strong> Sharing a file out of Hidy gives the recipient a readable copy outside the vault.</li>
+<li><strong>No outside review yet.</strong> An independent cryptographic audit has not been done.</li>
+<li><strong>No pattern reset.</strong> Hidy cannot reset a forgotten pattern, so set up a recovery phrase.</li>
+</ul>
+
+<h2>How do I keep the vault safe after recording?</h2>
+<p>Hidy locks as soon as the app goes to the background, covers the app switcher, and clears temporary decrypted files on lock. A separate privacy window covers open viewers while the app is inactive. An open vault is still readable on screen, so lock your phone before handing it over.</p>
+<p>Set up a 12-word recovery phrase for the vault. It reopens the vault if you forget the pattern and opens that vault's encrypted backups on any iPhone. Keep the words on paper somewhere safe: anyone with the 12 words and that vault's backup can open it.</p>
+<p>For the camera feature in detail, see <a href="/features/secure-camera/">secure camera</a>. To install, get <a href="{{app}}">Hidy Vault on the App Store</a>.</p>
