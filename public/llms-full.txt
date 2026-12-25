@@ -526,7 +526,7 @@ A: No. An unknown pattern opens an empty vault that is only saved once you add t
 # Location removal: photos stored without where they were taken
 URL: https://hidyapp.com/features/location-removal/
 Section: Features
-Updated: 2026-12-06
+Updated: 2026-12-24
 
 By default, Hidy imports photos and videos in Optimized quality. That saves space and removes location data from them. If you need files exactly as they were, switch the import setting to Original.
 
@@ -560,6 +560,8 @@ One honest limit: if a file can't be optimized, Hidy stores the original rather 
 Hidy's setting protects what's in the vault. For a photo you're about to post or send, use the free photo metadata remover. It runs in your browser and doesn't upload the file. Or follow how to remove location from iPhone photos using iOS's own options.
 
 For the wider view of what a photo file carries, read EXIF metadata on iPhone photos.
+
+Location removal happens during import, so check the import quality setting before you import 50 photos at once.
 
 ## Optimized or Original
 
@@ -846,7 +848,7 @@ A: On paper or another offline place you control, not in a screenshot or note on
 # Secure camera: photos that never touch your camera roll
 URL: https://hidyapp.com/features/secure-camera/
 Section: Features
-Updated: 2026-12-03
+Updated: 2026-12-25
 
 Photos and videos you take with Hidy's own camera go straight into the open vault, encrypted. They never reach your Photos library, so there's no original to delete and nothing for iCloud Photos to sync.
 
@@ -862,6 +864,8 @@ Every photo you take with the iPhone Camera app lands in your library first. Fro
 Hidy's camera skips all of that. The photo exists only inside the vault.
 
 Part of our guide to how to hide photos on iPhone.
+
+For the step-by-step flow, see how to record video inside the vault camera.
 
 ## How it works
 
@@ -5121,7 +5125,7 @@ A: No. App Store purchase history and Screen Time can still show the app.
 # How to hide videos on iPhone
 URL: https://hidyapp.com/guides/hide-videos-iphone/
 Section: Guides
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 On iOS 16 and later, the Hidden album is locked by default. Touch and hold a video, tap Hide, and it moves out of your Library into that locked album. For videos you want encrypted, not just tucked away, use a vault app like Hidy Vault.
 
@@ -5320,6 +5324,94 @@ Q: Is there an end-to-end encryption setting in the Photos app?
 A: No. Apple's iCloud Photos pages describe photos as securely stored. The encryption setting lives in iCloud settings, not in Photos.
 Q: What happens to iCloud.com access with Advanced Data Protection?
 A: Apple disables web access at iCloud.com by default when Advanced Data Protection is on.
+
+---
+
+# Import 50 photos at once on iPhone
+URL: https://hidyapp.com/guides/import-50-photos-at-once/
+Section: Guides
+Updated: 2026-12-24
+
+Hidy Vault's photo picker accepts up to 50 photos or videos per import. After you import from Photos, Hidy offers to delete the originals, and iOS asks you to confirm.
+
+Quick answer:
+- Limit: up to 50 photos or videos per import in Hidy Vault.
+- After import: Hidy offers to delete the originals; iOS confirms and keeps them in Recently Deleted up to 30 days.
+- Turn it off: the delete-originals offer can be disabled in Hidy's Settings.
+
+## How many photos can I import in one go?
+
+Up to 50. Hidy Vault's photo picker accepts 50 photos or videos per import, photos and videos counted together. If your batch is larger, repeat the import for the remainder; the picker will not take the rest in the same pass.
+
+This cap belongs to the picker that pulls from your Photos library. Files from the Files app are imported separately, and Hidy's own camera saves straight into the vault.
+
+## How do I import 50 photos?
+
+- Unlock Hidy Vault with your pattern.
+
+- Start a Photos import to open the photo picker.
+
+- Tap up to 50 photos or videos in the picker.
+
+- Answer the delete-originals offer (see below).
+
+Before you start, check the import quality setting. Optimized is the default: it stores smaller files (HEIC or JPEG, up to 3,024 px) and removes location data from photos and videos. Original keeps files exactly as they are. If optimizing fails, Hidy stores the original instead.
+
+## What happens to the originals afterward?
+
+After importing from Photos, Hidy offers to delete the originals. Nothing is deleted unless you accept. If you do, iOS asks you to confirm, then keeps the deleted items in Recently Deleted for up to 30 days, so the photos are still recoverable there for that period. That window is managed by iOS, not by the vault.
+
+With iCloud Photos on, deleting a photo on one device also removes it from iCloud and from every device using iCloud Photos. If iCloud storage is over its limit, deleted photos and videos are removed immediately and do not go to Recently Deleted. Apple's iCloud Photos documentation describes this behaviour.
+
+You can turn the delete-originals offer off in Hidy's Settings. With the offer off, an import leaves your Photos library untouched.
+
+## Should I delete the originals?
+
+- Moving private photos off the camera roll: accept the offer. The encrypted copy sits in the vault, and the Photos copy moves to Recently Deleted for up to 30 days before iOS removes it.
+
+- Keeping a copy in both places: decline, or turn the offer off in Settings. The vault gets its encrypted copy and Photos keeps the original.
+
+- Unsure: decline for now. You can always delete from Photos later.
+
+Deleting inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own. Cleanup in Photos is separate from the vault and follows Apple's delete rules.
+
+## What if I have more than 50 photos?
+
+Repeat the import: start a Photos import again, pick the next 50, and confirm. Each pass is encrypted and stored the same way.
+
+If the delete-originals offer is on, answer it after each pass so you know which photos are already in the vault.
+
+## What about importing from a camera or SD card with Apple Photos?
+
+To bring photos in from a digital camera, SD card, or another iPhone or iPad with a camera, connect it with a compatible adapter, card reader, or direct connection, then open the Photos app and tap Import. Tap each photo you want (a checkmark appears for each), tap Import, then tap Import Selected. Or tap Import All to bring in every available item, then choose the import destination. Apple's import instructions specify no maximum.
+
+## What are the limits?
+
+- 50 items per import. Larger batches take more than one pass.
+
+- Free plan caps. Free includes 3 vaults, 100 photos and 10 videos per vault. Pro removes those limits.
+
+- No undo inside Hidy. Deleting a file in the vault is permanent.
+
+- No screenshot blocking. While a vault is open, what is on screen can be captured.
+
+- No independent cryptographic review yet. Hidy's encryption has not been independently reviewed.
+
+Hidy Vault is on the App Store: Get Hidy Vault on the App Store.
+
+FAQ:
+Q: Can I import more than 50 photos at once?
+A: Not in a single import. Hidy's picker takes up to 50 photos or videos per import, so a larger batch takes more than one pass.
+Q: Does Hidy delete my originals automatically?
+A: No. Hidy offers to delete them after importing from Photos, and iOS asks you to confirm. You can decline, and the offer can be turned off in Settings.
+Q: Where do deleted originals go?
+A: iOS keeps them in Recently Deleted for up to 30 days. With iCloud Photos on, deleting a photo also removes it from iCloud and from every device using iCloud Photos. If iCloud storage is over its limit, deleted items are removed immediately and do not go to Recently Deleted.
+Q: Does Apple's own Photos import have a 50-photo limit?
+A: Apple's iPhone import instructions for a camera or SD card give no maximum: you can tap Import Selected or Import All. The 50-item cap described here is the Hidy Vault picker's.
+Q: Does the cap cover photos and videos together?
+A: Yes. The limit applies to photos or videos selected in one picker pass.
+Q: What does Optimized import quality do?
+A: It stores smaller files (HEIC or JPEG, up to 3,024 px) and removes location data from photos and videos. Original keeps the files exactly as they are.
 
 ---
 
@@ -6290,7 +6382,7 @@ A: Hidy does not claim to strip C2PA. Its Optimized import removes location data
 # How to move photos into a vault app on iPhone
 URL: https://hidyapp.com/guides/move-photos-to-vault-app/
 Section: Guides
-Updated: 2026-12-22
+Updated: 2026-12-24
 
 Moving photos into a vault takes three steps: import copies into the vault, delete the originals from Photos, and empty Recently Deleted. Skip the last two and the photos are still in your library.
 
@@ -6336,6 +6428,8 @@ Moving from another vault app? The photo vault switch guide covers export, impor
 If the photos are custody screenshots, see keeping custody screenshots on iPhone for organizing and backup advice.
 
 If the photos are screenshots of workplace retaliation or union harassment, the same steps apply: move them into an encrypted vault and delete the originals.
+
+If you are moving a large batch, note that Hidy's picker takes up to 50 photos at once.
 
 FAQ:
 Q: Does importing move or copy?
@@ -7011,6 +7105,84 @@ Q: What if I forget the vault pattern?
 A: Hidy cannot reset a forgotten pattern. The 12-word recovery phrase for that vault is the way back in, so store it somewhere other than the iPhone.
 Q: What should I do after the repair?
 A: Open the vault and confirm it unlocks, then check the Photos library. If the device came back without the vault, use Hidy's lock-screen restore: choose Restore from iCloud or Restore from a backup file, then enter that vault's 12-word recovery phrase.
+
+---
+
+# Record video inside a vault camera on iPhone
+URL: https://hidyapp.com/guides/record-video-inside-vault-camera/
+Section: Guides
+Updated: 2026-12-25
+
+Yes. In Hidy Vault, open a vault, tap the add menu, and choose Take photo or video. The clip saves straight into that vault and never reaches your Photos library.
+
+Quick answer:
+- Open a vault by drawing its pattern, then tap the add menu.
+- Choose Take photo or video and record. The clip saves into the vault.
+- Those files never reach the Photos library, so there is nothing to delete later.
+
+## Why record inside the vault instead of the Camera app?
+
+Hidy's add menu has a Take photo or video option that records with Hidy's own camera and saves the clip directly into the vault you have open.
+
+Because the clip is written to the vault, it is not added to your Photos library. That means no library copy to delete afterward and no Recently Deleted window to wait out, and nothing reaches iCloud Photos. Apple says that with iCloud Photos on, changes on one device change on the others; a clip recorded inside Hidy never enters that system at all.
+
+## How do I record a video in Hidy Vault?
+
+- Open Hidy Vault and draw the pattern for the vault you want. Each valid pattern opens its own vault.
+
+- Tap the add menu and choose Take photo or video.
+
+- Record your clip. It saves straight into that vault.
+
+- Tap the file in the vault to play it inside Hidy.
+
+## Where does the recorded video go?
+
+Into the vault that was open when you recorded it. Hidy encrypts file contents, file names, thumbnails, folders and notes with AES-256-GCM, and encrypts large videos in authenticated chunks. The key is derived from the pattern plus a device secret in the iPhone Keychain, not from the pattern alone.
+
+Since the clip never entered Photos, there is nothing in your library, your albums or your iCloud Photos to clean up. Deleting a file inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own, so remove a recording deliberately.
+
+## What about videos I already shot with the Camera app?
+
+Import them from Photos instead. Hidy accepts photos and videos from Photos, up to 50 items per import. After importing, Hidy offers to delete the originals; iOS asks you to confirm and keeps them in Recently Deleted for up to 30 days. That offer can be turned off in Settings.
+
+Import quality matters to the file you end up with. Optimized is the default: Hidy re-encodes videos to HEVC at up to 1920x1080 with sharing-safe metadata filtering, and keeps the original if re-encoding fails or is not smaller. Original keeps the file exactly as it is. See how to move photos into a vault app.
+
+## Does the vault camera replace the iPhone Camera app?
+
+No. Apple's Camera app stays the tool for everyday photos and videos that are meant to live in Photos. Hidy's camera exists to capture straight into an encrypted vault, so use Apple's app when you want a clip in your library and Hidy's camera when you do not.
+
+## What are the limits?
+
+- Free plan caps. Free includes 3 vaults, 100 photos and 10 videos per vault. Pro removes those limits. A clip recorded with Hidy's camera counts as a video in that per-vault cap.
+
+- No screenshot blocking. Hidy has no screenshot blocking or detection. While a vault is open, what is on screen can be captured.
+
+- Sharing makes a copy. Sharing a file out of Hidy gives the recipient a readable copy outside the vault.
+
+- No outside review yet. An independent cryptographic audit has not been done.
+
+- No pattern reset. Hidy cannot reset a forgotten pattern, so set up a recovery phrase.
+
+## How do I keep the vault safe after recording?
+
+Hidy locks as soon as the app goes to the background, covers the app switcher, and clears temporary decrypted files on lock. A separate privacy window covers open viewers while the app is inactive. An open vault is still readable on screen, so lock your phone before handing it over.
+
+Set up a 12-word recovery phrase for the vault. It reopens the vault if you forget the pattern and opens that vault's encrypted backups on any iPhone. Keep the words on paper somewhere safe: anyone with the 12 words and that vault's backup can open it.
+
+For the camera feature in detail, see secure camera. To install, get Hidy Vault on the App Store.
+
+FAQ:
+Q: Does the vault camera work on the free plan?
+A: Yes. Hidy Vault Free includes the camera. Free allows 3 vaults, 100 photos and 10 videos per vault, so a clip recorded with Hidy's camera counts toward that 10-video cap.
+Q: Can I record a video and then import it from Photos instead?
+A: Yes. Import from Photos works too, but those clips start in your library. Hidy offers to delete the originals after import, and iOS keeps them in Recently Deleted up to 30 days.
+Q: Is the recorded video encrypted?
+A: Yes. Hidy encrypts file contents, names, thumbnails, folders and notes with AES-256-GCM, and encrypts large videos in authenticated chunks.
+Q: Is a recorded clip included in Hidy's iCloud backup or Pro sync?
+A: iCloud backup is per vault and needs the recovery phrase first; once it is on, the clip is covered like other vault files, encrypted on the iPhone before upload and updated after every change. Pro sync runs through your own iCloud, built on iCloud backup.
+Q: Can I share a video out of the vault?
+A: Yes, but sharing gives the recipient a readable copy outside Hidy. The vault copy stays encrypted.
 
 ---
 
@@ -8140,7 +8312,7 @@ A: The organizer plus up to five other people, and one shared library at a time.
 # Video hider app for iPhone: what actually hides videos
 URL: https://hidyapp.com/guides/video-hider-app-iphone/
 Section: Guides
-Updated: 2026-12-05
+Updated: 2026-12-25
 
 You can hide a video in the Photos Hidden album, lock the app that holds it, or move a copy into an encrypted vault app like Hidy Vault. Each does a different job, and the import step matters more than most guides admit.
 
@@ -8213,6 +8385,8 @@ Hidy Vault Pro also offers disguised icons: Calculator, Notes, Weather or Tasks.
 The free tier allows 3 vaults, 100 photos and 10 videos per vault. Pro lifts those limits and adds sync, sharing, the decoy vault and disguised icons.
 
 If you want the built-in route first, see how to hide videos on iPhone. If you are choosing an app, Hidy Vault is on the App Store.
+
+If you would rather shoot straight into the vault, Hidy's own camera records video inside the vault.
 
 FAQ:
 Q: Does hiding a video in Photos delete it?
