@@ -81,7 +81,7 @@ A: Yes, choose the default Hidy Vault icon in the same setting.
 # Decoy vault: what to draw if someone makes you unlock
 URL: https://hidyapp.com/features/decoy-vault/
 Section: Features
-Updated: 2026-12-24
+Updated: 2026-12-26
 
 Mark one vault as the decoy. If someone forces you to unlock Hidy, draw the decoy's pattern. Every other vault on that iPhone is permanently deleted, and the decoy opens as if nothing happened.
 
@@ -441,7 +441,7 @@ A: Install Hidy Vault, choose Restore from iCloud or Restore from a backup file 
 # Hidden vaults: a separate space for every pattern
 URL: https://hidyapp.com/features/hidden-vaults/
 Section: Features
-Updated: 2026-12-24
+Updated: 2026-12-26
 
 Every valid pattern in Hidy Vault opens its own encrypted vault. There's no list of vaults on the lock screen and no wrong-pattern error, so the app itself doesn't reveal how many vaults you have.
 
@@ -595,7 +595,7 @@ A: Use our free photo metadata remover, which runs in your browser, or turn off 
 # Pattern encryption: your pattern is the key, not a password screen
 URL: https://hidyapp.com/features/pattern-encryption/
 Section: Features
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 In Hidy Vault, the pattern you draw is part of the key that decrypts your vault. It isn't a lock screen in front of readable files. Without the pattern (or the vault's recovery phrase), the files stay encrypted.
 
@@ -645,6 +645,8 @@ The recovery design is the clearest test of a zero-knowledge claim, which is why
 Part of our guide to decoy vaults and forced unlocking.
 
 Vaults made by the earlier prototype still use the legacy 4×4 pattern input.
+
+You can change a vault pattern later without replacing its recovery phrase.
 
 ## Set it up
 
@@ -3987,6 +3989,84 @@ A: Yes. The Hidden album unlocks with Face ID, Touch ID or the passcode.
 
 ---
 
+# How to change a vault pattern later
+URL: https://hidyapp.com/guides/change-vault-pattern-later/
+Section: Guides
+Updated: 2026-12-26
+
+Open the vault, go to its Settings, and change the pattern there. If you forget the new pattern, the vault's 12-word recovery phrase reopens it so you can choose another. That same phrase opens the vault's encrypted backups on any iPhone.
+
+Quick answer:
+- Each vault has its own Settings, so you change one pattern at a time.
+- Hidy cannot reset a forgotten pattern. The recovery phrase is the way back in.
+- The pattern plus a device secret in the iPhone Keychain derive the vault key.
+
+## Can you change a vault pattern after you start using it?
+
+Yes. Open the vault, go to its Settings, and change the pattern there. The change applies to that vault; other vaults keep their own patterns.
+
+Because Hidy keeps no list of vaults and shows no wrong-pattern message, each valid pattern opens its own vault. You reach the vault you want by drawing its pattern, and the change happens once you are inside it.
+
+## How do you change the pattern?
+
+- Unlock the iPhone and open Hidy Vault.
+
+- Draw the pattern of the vault you want to change.
+
+- Open that vault's Settings.
+
+- Choose to change the pattern.
+
+Tap controls exist if drawing is awkward for you. If you want to see the dots while you draw, Settings has a "Show pattern while drawing" toggle.
+
+## Does the recovery phrase still work after the change?
+
+Yes. The 12-word recovery phrase belongs to the vault. After you change the pattern, the phrase still does two jobs:
+
+- It reopens the vault if you forget the new pattern. You then choose a new pattern.
+
+- It opens that vault's encrypted backups on any iPhone.
+
+Keep those 12 words on paper somewhere safe and away from the phone. Anyone who has the words and that vault's backup can open it.
+
+You can give a vault a new phrase if you want to. A new phrase replaces the old one for the vault and future backups, and older backups still open with the old phrase, so keep both until you are sure.
+
+## What if you forgot the current pattern?
+
+You cannot change a pattern you cannot draw. Hidy cannot reset a forgotten pattern, and there is no wrong-pattern message to guide you.
+
+Use the vault's recovery phrase instead. Enter it to reopen the vault, then choose a new pattern.
+
+## What the pattern change does not do
+
+- It does not replace your 12-word recovery phrase.
+
+- It does not protect against someone who already has the vault open on screen. Hidy locks as soon as the app goes to the background, but an open vault is readable while it is open.
+
+## What the pattern actually protects
+
+Each valid pattern opens its own vault. The pattern plus a device secret in the iPhone Keychain derive the vault key, using PBKDF2-HMAC-SHA256 with 310,000 iterations, and AES-256-GCM encrypts file contents, file names, thumbnails, folders and notes. Large videos are encrypted in authenticated chunks.
+
+Hidy has no Face ID or Touch ID unlock. There is no independent cryptographic audit yet, and Hidy has no screenshot blocking or screenshot detection, so what is on screen while a vault is open can be captured. Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+## Other things worth knowing
+
+Do not uninstall Hidy to troubleshoot: local vaults and the Keychain secret can be lost. Deleting a file inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own, so be deliberate about what you remove.
+
+Each vault can have its own 12-word phrase, shown once. iCloud backup needs that phrase first, is encrypted on the iPhone before upload, and is stored in your own iCloud. You can also export a backup file to Files, iCloud Drive or AirDrop, and restore from the lock screen with "Restore from iCloud" or "Restore from a backup file", then the phrase.
+
+Get Hidy Vault on the App Store.
+
+FAQ:
+Q: Can I change the pattern if I forgot the current one?
+A: Not directly. Use the vault's 12-word recovery phrase to reopen it, then choose a new pattern.
+Q: Does changing one pattern affect my other vaults?
+A: No. Each valid pattern opens its own vault, and the change applies to the vault you opened.
+Q: Will my encrypted backups still open after a change?
+A: Backups open with the vault's recovery phrase, not with the pattern. The phrase is shown once, so keep it on paper.
+
+---
+
 # Delete photos from iPhone but keep them in iCloud
 URL: https://hidyapp.com/guides/delete-photos-iphone-keep-icloud/
 Section: Guides
@@ -4410,7 +4490,7 @@ A: Apple's pages do not say that hiding a photo changes its metadata.
 # Forgot your vault pattern? What you can still do
 URL: https://hidyapp.com/guides/forgot-vault-pattern/
 Section: Guides
-Updated: 2026-12-23
+Updated: 2026-12-26
 
 First, make sure it's really forgotten: a slightly different pattern opens an empty vault, not an error. If it is, choose the recovery-phrase option on Hidy's lock screen and enter the vault's 12 words. Without the pattern or the phrase, nobody can open that vault.
 
@@ -4452,6 +4532,8 @@ Then the vault can't be opened. Hidy's encryption is built so that no one else h
 Create a recovery phrase for every vault on the day you make it, and keep it on paper away from the phone.
 
 If the vault you forgot was made by the prototype, see legacy 4×4 pattern vaults first.
+
+If you still know the current pattern, you can change the vault pattern in that vault's Settings.
 
 FAQ:
 Q: Can Hidy support reset my pattern?
@@ -4708,7 +4790,7 @@ Continue to backups and recovery
 # Hidden album Face ID bypass on iPhone
 URL: https://hidyapp.com/guides/hidden-album-face-id-bypass-iphone/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-26
 
 There is no Apple-documented way to bypass Face ID on the Hidden album. Apple's documented unlock methods are Face ID, Touch ID or the iPhone passcode, and the album is locked by default on iOS 16 and later.
 
@@ -8156,7 +8238,7 @@ A: Yes. Hidy Vault is on the App Store for iPhone on iOS 16 or later.
 # How to transfer a photo vault to a new iPhone
 URL: https://hidyapp.com/guides/transfer-vault-new-iphone/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-26
 
 Back up each vault on the old iPhone, then on the new one choose Restore from iCloud or Restore from a backup file on Hidy's lock screen and enter that vault's recovery phrase. Check every vault opens before you erase the old phone.
 
