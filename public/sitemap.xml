@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hidyapp.com/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/security/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/support/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/privacy/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/download/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/features/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/compare/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/scenarios/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/guides/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://hidyapp.com/tools/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://hidyapp.com/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/security/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/support/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/privacy/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/download/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/features/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/compare/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/scenarios/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/guides/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://hidyapp.com/tools/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://hidyapp.com/features/app-icons/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/features/decoy-vault/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://hidyapp.com/features/device-sync/</loc><lastmod>2026-12-03</lastmod></url>
@@ -19,7 +19,7 @@
   <url><loc>https://hidyapp.com/features/location-removal/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://hidyapp.com/features/pattern-encryption/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://hidyapp.com/features/privacy-screen/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://hidyapp.com/features/recovery-phrase/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://hidyapp.com/features/recovery-phrase/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://hidyapp.com/features/secure-camera/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://hidyapp.com/features/secure-sharing/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://hidyapp.com/compare/hidy-vs-apple-hidden-album/</loc><lastmod>2026-12-05</lastmod></url>
@@ -60,7 +60,7 @@
   <url><loc>https://hidyapp.com/guides/apple-intelligence-photo-scanning/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://hidyapp.com/guides/are-hidden-photos-saved-to-icloud/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/guides/are-photo-vault-apps-safe/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://hidyapp.com/guides/backup-and-recovery/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://hidyapp.com/guides/backup-and-recovery/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://hidyapp.com/guides/can-apple-see-hidden-photos/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/guides/change-vault-pattern-later/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://hidyapp.com/guides/delete-photos-iphone-keep-icloud/</loc><lastmod>2026-11-15</lastmod></url>
@@ -97,6 +97,7 @@
   <url><loc>https://hidyapp.com/guides/protect-photos-before-iphone-repair/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://hidyapp.com/guides/record-video-inside-vault-camera/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://hidyapp.com/guides/remove-location-from-iphone-photos/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://hidyapp.com/guides/restore-vault-from-backup-file/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://hidyapp.com/guides/secret-folder-iphone/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://hidyapp.com/guides/secret-photo-album-iphone/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://hidyapp.com/guides/set-up-second-iphone-without-photos/</loc><lastmod>2026-12-03</lastmod></url>
