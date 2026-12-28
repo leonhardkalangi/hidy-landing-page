@@ -760,7 +760,7 @@ A: Temporary decrypted copies used for viewing are cleared when the vault locks.
 # Recovery phrase: 12 words that get you back in
 URL: https://hidyapp.com/features/recovery-phrase/
 Section: Features
-Updated: 2026-12-03
+Updated: 2026-12-27
 
 Hidy has no account and can't reset a pattern. Each vault's 12-word recovery phrase is the way back: it reopens the vault if you forget the pattern, and it opens that vault's encrypted backups on any iPhone.
 
@@ -806,6 +806,8 @@ Moving to a new iPhone? The phrase is what restores a backup there. See back up 
 Part of our guide to decoy vaults and forced unlocking.
 
 Part of our guide to private documents and notes on iPhone.
+
+The same 12 words that reopen a vault also open its exported backup file, as covered in restoring a vault from a backup file.
 
 ## Keep it safe
 
@@ -3884,7 +3886,7 @@ A: Not yet. Hidy has functional regression tests but no independent cryptographi
 # Back up and recover a Hidy Vault
 URL: https://hidyapp.com/guides/backup-and-recovery/
 Section: Guides
-Updated: 2026-12-09
+Updated: 2026-12-27
 
 A backup protects the copy. Your recovery phrase protects access to it.
 
@@ -3917,6 +3919,8 @@ If you plan to uninstall, check whether deleting the app deletes your photos fir
 Part of our guide to private documents and notes on iPhone.
 
 If the repair ends with a new iPhone, see protecting photos before a repair for what to do first.
+
+If you exported a file and need it on another phone, here is how to restore a vault from a backup file.
 
 ---
 
@@ -7328,6 +7332,88 @@ A: Yes, Hidy's default Optimized import removes location data from photos and vi
 
 ---
 
+# How to restore a vault from a backup file on another iPhone
+URL: https://hidyapp.com/guides/restore-vault-from-backup-file/
+Section: Guides
+Updated: 2026-12-27
+
+Export the backup file on the old iPhone, move it to the new one, then tap "Restore from a backup file" on Hidy's lock screen and enter that vault's 12-word recovery phrase. The phrase opens the encrypted file, so without it the backup stays closed.
+
+Quick answer:
+- Export first: export the backup file to Files, iCloud Drive or AirDrop.
+- Restore: on the lock screen, tap Restore from a backup file, pick the file, then enter the vault's 12-word phrase.
+- Keep the words safe: anyone with the 12 words and the backup file can open that vault.
+
+## What is a backup file, and where does it come from?
+
+A backup file is a copy of one vault that you export yourself. You choose where it goes: Files, iCloud Drive or AirDrop.
+
+The iPhone encrypts the file before it leaves. It holds that vault's contents, and it opens with that vault's 12-word recovery phrase.
+
+This is different from iCloud backup. iCloud backup keeps an encrypted copy in your own iCloud and updates after every change. A backup file is a copy you export and move to another device by hand.
+
+## Before you export: the 12-word phrase
+
+Each vault can have its own 12-word recovery phrase, drawn from a 2,048-word list, and Hidy shows it once. A new phrase replaces the old one for the vault and for future backups. Older backups still open with the old phrase.
+
+Keep the words on paper somewhere safe. Anyone who has the 12 words and that vault's backup can open it.
+
+## How do I restore it on a different iPhone?
+
+- On the old iPhone, export the backup file to Files, iCloud Drive or AirDrop.
+
+- Get the file onto the new iPhone: save it in Files or iCloud Drive, or AirDrop it across.
+
+- Install Hidy on the new iPhone from the App Store.
+
+- On the lock screen, tap Restore from a backup file.
+
+- Pick the exported file, then enter that vault's 12-word recovery phrase.
+
+## Why does it ask for the 12 words?
+
+Hidy derives the vault key from your pattern plus a secret held in the iPhone Keychain. A backup file opens with that vault's 12-word recovery phrase instead, which is why the phrase is what you enter on a phone that has never unlocked that vault.
+
+Hidy cannot reset a forgotten pattern. If you lose the words, the backup file stays closed.
+
+## What if I only have iCloud backup, not a file?
+
+On the lock screen, choose Restore from iCloud instead, then enter the phrase. This works because iCloud backup is enabled per vault after the phrase exists.
+
+If you turned iCloud backup off, Hidy asks whether to keep the iCloud copy or delete it. Other devices syncing the vault keep their own copy either way.
+
+## What a backup file does not do
+
+- It does not restore your other vaults. A backup file is a copy of one vault and opens with that vault's recovery phrase.
+
+- It does not replace a full iPhone backup. Apple's own restore from iCloud or a computer is a separate process for the whole device.
+
+If you are moving to a new phone entirely, see how to transfer a photo vault to a new iPhone.
+
+## Honest limits
+
+Hidy has no independent cryptographic audit yet.
+
+An open vault is readable on screen. Hidy locks when the app goes to the background and covers the app switcher, but it has no screenshot blocking. Anyone can capture what is on screen while a vault is open.
+
+Someone examining the app's storage can see approximate file sizes and the number of vault folders. They cannot see contents or names.
+
+Do not uninstall Hidy to troubleshoot a restore. You can lose local vaults and the Keychain secret. Export a backup file first, and keep the phrase somewhere you can find it.
+
+For the full backup picture, read Back up and recover a Hidy Vault.
+
+FAQ:
+Q: Can I restore a backup file without the recovery phrase?
+A: No. The file is encrypted, and the 12 words open it.
+Q: Can I open the same backup file on two iPhones?
+A: Yes. The phrase opens that vault's encrypted backups on any iPhone, so you can restore the same file on more than one device.
+Q: Is a backup file the same as iCloud backup?
+A: No. iCloud backup keeps an encrypted copy in your own iCloud and updates after every change. A backup file is a copy you export and move yourself.
+Q: Does a backup file restore my other vaults?
+A: No. A backup file is a copy of one vault and opens with that vault's recovery phrase.
+
+---
+
 # How to make a secret folder on iPhone
 URL: https://hidyapp.com/guides/secret-folder-iphone/
 Section: Guides
@@ -8238,7 +8324,7 @@ A: Yes. Hidy Vault is on the App Store for iPhone on iOS 16 or later.
 # How to transfer a photo vault to a new iPhone
 URL: https://hidyapp.com/guides/transfer-vault-new-iphone/
 Section: Guides
-Updated: 2026-12-26
+Updated: 2026-12-28
 
 Back up each vault on the old iPhone, then on the new one choose Restore from iCloud or Restore from a backup file on Hidy's lock screen and enter that vault's recovery phrase. Check every vault opens before you erase the old phone.
 
