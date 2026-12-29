@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-itunes-app" content="app-id=6824915908">
+<title>Temporary Files Cleared on Lock: What Hidy Vault Does</title>
+<meta name="description" content="When Hidy Vault locks, it clears temporary decrypted files and a privacy window covers open viewers. What Apple documents for iOS cleanup, and what it doesn't.">
+<link rel="canonical" href="https://hidyapp.com/guides/temporary-files-cleared-on-lock/">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/brand/hidy-icon-180.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hidy Vault">
+<meta property="og:title" content="Temporary Files Cleared on Lock: What Hidy Vault Does">
+<meta property="og:description" content="When Hidy Vault locks, it clears temporary decrypted files and a privacy window covers open viewers. What Apple documents for iOS cleanup, and what it doesn't.">
+<meta property="og:url" content="https://hidyapp.com/guides/temporary-files-cleared-on-lock/">
+<meta property="og:image" content="https://hidyapp.com/assets/cards/guides-temporary-files-cleared-on-lock-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Temporary files cleared on lock: what happens when Hidy Vault locks","description":"When Hidy Vault locks, it clears temporary decrypted files and a privacy window covers open viewers. What Apple documents for iOS cleanup, and what it doesn't.","datePublished":"2026-12-29","dateModified":"2026-12-29","author":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/"},"publisher":{"@type":"Organization","name":"Hidy","url":"https://hidyapp.com/","logo":{"@type":"ImageObject","url":"https://hidyapp.com/brand/hidy-icon-512.png"}},"mainEntityOfPage":"https://hidyapp.com/guides/temporary-files-cleared-on-lock/","image":"https://hidyapp.com/assets/cards/guides-temporary-files-cleared-on-lock-og.jpg"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Hidy Vault","item":"https://hidyapp.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://hidyapp.com/guides/"},{"@type":"ListItem","position":3,"name":"Temporary files cleared on lock: what happens when Hidy Vault locks","item":"https://hidyapp.com/guides/temporary-files-cleared-on-lock/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is there an iOS setting called Temporary Files Cleared on Lock?","acceptedAnswer":{"@type":"Answer","text":"No such setting appears in Apple's documentation, and Apple describes no timer or storage limit for it. Apple says iOS removes cached and temporary files automatically when storage space is needed."}},{"@type":"Question","name":"Does locking Hidy close the vault?","acceptedAnswer":{"@type":"Answer","text":"Hidy locks as soon as the app goes to the background. While the app is open, an open vault is readable on screen, so the lock state matters as soon as you leave the app or another window covers it."}},{"@type":"Question","name":"Does clearing temporary files delete my vault items?","acceptedAnswer":{"@type":"Answer","text":"No. Your files stay encrypted in the vault. Clearing removes temporary decrypted copies made while you were viewing something."}},{"@type":"Question","name":"Does clearing replace screenshot protection?","acceptedAnswer":{"@type":"Answer","text":"No. Hidy has no screenshot blocking and no screenshot detection, so while a vault is open, what is on screen can be captured."}}]}]}</script>
+<script src="/vault-theme.js"></script>
+<link rel="stylesheet" href="/vault.css?v=1275acb2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="nav">
+<a class="brand" href="/">
+<img src="/brand/hidy-icon.webp" width="42" height="42" alt="">Hidy Vault</a>
+<nav aria-label="Main navigation">
+<a href="/features/">Features</a>
+<a href="/#how-it-works">How it works</a>
+<a href="/security/">Security</a>
+<a href="/compare/">Compare</a>
+<a href="/guides/">Guides</a>
+<a href="/tools/">Tools</a>
+</nav>
+<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch appearance">Appearance</button>
+<a class="btn nav-cta" href="/go/app-store?ct=web_header_nav&amp;src=/guides/temporary-files-cleared-on-lock/">Get App</a>
+</div>
+</header>
+<main id="main">
+<article class="article">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Hidy Vault</a> <span>›</span> <a href="/guides/">Guides</a></nav>
+<h1>Temporary files cleared on lock: what happens when Hidy Vault locks</h1>
+<p class="meta">Updated 29 December 2026 · By Hidy</p>
+<p class="lead">In Hidy Vault, temporary decrypted files are cleared when the app locks, and a separate privacy window covers any open viewer while the app is inactive. Apple documents no iOS setting that clears temporary files on lock.</p>
+<div class="note quick">
+<strong>Quick answer</strong>
+<ul>
+<li><strong>Hidy on lock:</strong> temporary decrypted files are cleared, and the app switcher is covered.</li>
+<li><strong>Open viewers:</strong> a separate privacy window covers them while the app is inactive.</li>
+<li><strong>iOS:</strong> Apple says iOS removes cached and temporary files automatically when storage is needed, not on lock.</li>
+</ul>
+</div>
+<h2>What does "temporary files cleared on lock" mean?</h2>
+<p>It describes what an app does with the decrypted copies it makes while you look at something. To show a photo, play a video or preview a document, the app has to decrypt it first. That decrypted copy is temporary. When the app locks, Hidy clears those temporary decrypted files.</p>
+<p>The phrase is not an iOS setting. Apple documents no toggle, timer or storage limit with that name. It describes app behavior, and in Hidy it is part of how the vault locks.</p>
+
+<h2>What Hidy does when it locks</h2>
+<ul>
+<li>Hidy locks as soon as the app goes to the background.</li>
+<li>Hidy clears temporary decrypted files on lock.</li>
+<li>Hidy covers the app switcher, so the vault is not shown in the preview.</li>
+<li>A separate privacy window covers open viewers while the app is inactive.</li>
+</ul>
+<p>The privacy window matters because a viewer can stay open behind it. If you were reading a note or looking at a photo and then switched apps, the viewer is still there. The privacy window sits over it until Hidy locks and clears the temporary files.</p>
+<p>This is the same behavior described on the <a href="/features/privacy-screen/">auto-lock and privacy screen</a> page.</p>
+
+<div class="note cta-box">
+<strong>Want photos your iPhone passcode can't open?</strong>
+<p>Hidy Vault keeps photos, videos and documents in encrypted vaults that open only with a pattern you draw. No account, no Hidy server. Free for 3 vaults.</p>
+<p><a class="btn" href="/go/app-store?ct=web_g_temporary_files_cleared_on_lock&amp;src=/guides/temporary-files-cleared-on-lock/">Get Hidy Vault</a></p>
+</div>
+<h2>Why clearing on lock matters</h2>
+<p>Encrypted files are unreadable without the key. A decrypted copy is not. While you view a file, that copy exists so the screen can draw it. If it stayed behind after you left the app, it would sit on the iPhone in readable form.</p>
+<p>Clearing on lock shortens that window. The copy exists while you are using the vault and is removed when the app locks. The encrypted original stays in the vault, unchanged.</p>
+<p>The key itself comes from your pattern plus a device secret in the iPhone Keychain. See <a href="/features/pattern-encryption/">pattern encryption</a> for how that works.</p>
+
+<h2>What Apple documents for iOS cleanup</h2>
+<p>iOS has its own cleanup, and Apple describes it differently. According to Apple, iOS removes cached and temporary files automatically when storage space is needed. That is a storage response, not a lock response. Apple lists no user-configurable frequency, timer or limit for it.</p>
+<p>You can see how storage is being used in Settings &gt; General &gt; iPhone Storage. Apple also offers Offload Unused Apps there. Offloading removes an app but keeps its documents and data. That frees space; it does not clear a vault's temporary files on lock.</p>
+<p>So do not rely on iOS to clean up after a vault app. Apple does not document iOS removing an app's decrypted copies when the screen locks.</p>
+
+<h2>What clearing on lock does not cover</h2>
+<p>Clearing happens at lock. It does not stop what is on screen while the vault is open.</p>
+<ul>
+<li><strong>An open vault is readable on screen.</strong> Anyone holding the phone while it is unlocked and Hidy is open can see what you see.</li>
+<li><strong>Hidy has no screenshot blocking or detection.</strong> While a vault is open, what is on screen can be captured.</li>
+<li><strong>Sharing gives a readable copy.</strong> When you share a file out of Hidy, the recipient gets a readable copy. Clearing temporary files later does not reach that copy.</li>
+<li><strong>Storage inspection shows some structure.</strong> Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.</li>
+</ul>
+<p>The <a href="/scenarios/someone-borrows-your-phone/">borrowed phone</a> scenario walks through what someone else can see while the app is unlocked.</p>
+
+<h2>Has anyone outside Hidy checked the encryption?</h2>
+<p>No. There is no independent cryptographic review yet. Hidy uses AES-256-GCM for file contents, file names, thumbnails, folders and notes, and derives the key with PBKDF2-HMAC-SHA256 at 310,000 iterations combined with the Keychain secret. Our page on <a href="/guides/are-photo-vault-apps-safe/">whether photo vault apps are safe</a> explains what to check before trusting any of them.</p>
+
+<h2>The honest limits</h2>
+<p>Clearing temporary files on lock is one layer. It does not make the vault invisible while it is open, and it does not stop screenshots. It also does not protect a file after you share it out. And if someone knows your pattern, they can open the vault normally.</p>
+<p>Hidy cannot reset a forgotten pattern. Each vault can have its own 12-word recovery phrase, shown once, which reopens the vault and its encrypted backups. Keep those words on paper somewhere safe.</p>
+<p>Hidy Vault is on the App Store. You can <a href="/go/app-store?ct=web_g_temporary_files_cleared_on_lock&amp;src=/guides/temporary-files-cleared-on-lock/">get Hidy Vault</a> and try the lock behavior yourself.</p>
+<h2>Frequently asked questions</h2>
+<h3>Is there an iOS setting called Temporary Files Cleared on Lock?</h3>
+<p>No such setting appears in Apple's documentation, and Apple describes no timer or storage limit for it. Apple says iOS removes cached and temporary files automatically when storage space is needed.</p>
+<h3>Does locking Hidy close the vault?</h3>
+<p>Hidy locks as soon as the app goes to the background. While the app is open, an open vault is readable on screen, so the lock state matters as soon as you leave the app or another window covers it.</p>
+<h3>Does clearing temporary files delete my vault items?</h3>
+<p>No. Your files stay encrypted in the vault. Clearing removes temporary decrypted copies made while you were viewing something.</p>
+<h3>Does clearing replace screenshot protection?</h3>
+<p>No. Hidy has no screenshot blocking and no screenshot detection, so while a vault is open, what is on screen can be captured.</p>
+<figure class="pin-card"><figcaption>Save this guide</figcaption><img src="/assets/cards/guides-temporary-files-cleared-on-lock-pin.jpg" width="500" height="750" loading="lazy" alt="Temporary files cleared on lock: what happens when Hidy Vault locks: summary card"></figure>
+<h2>Related pages</h2>
+<div class="guide-grid related">
+<a class="guide" href="/features/privacy-screen/"><h3>Auto-lock and privacy screen: nothing left open behind you</h3><p>Hidy locks when you leave and covers the app switcher, so nothing is left open behind you. Free.</p><span>Read more →</span></a>
+<a class="guide" href="/features/pattern-encryption/"><h3>Pattern encryption: your pattern is the key, not a password screen</h3><p>How a pattern on a 5×5 grid becomes the key to an encrypted vault, and why there is no reset.</p><span>Read more →</span></a>
+<a class="guide" href="/guides/are-photo-vault-apps-safe/"><h3>Are photo vault apps safe? 7 checks before you trust one</h3><p>Encryption, keys, backups, ads, accounts and honesty: seven checks for any vault app.</p><span>Read more →</span></a>
+<a class="guide" href="/scenarios/someone-borrows-your-phone/"><h3>Someone wants to borrow your phone</h3><p>A call, a map, a game. Lend your iPhone without exposing photos and files.</p><span>Read more →</span></a>
+</div>
+<h2>Keep reading</h2>
+<ul class="keep-reading">
+<li><a href="/guides/iphone-airdrop-privacy/">iPhone AirDrop privacy: who can send you files</a></li>
+<li><a href="/guides/set-up-second-iphone-without-photos/">How to set up a second iPhone without photos</a></li>
+<li><a href="/guides/turn-off-shared-library-iphone/">How to turn off Shared Library on iPhone</a></li>
+<li><a href="/scenarios/lost-or-stolen-iphone-private-photos/">Lost or stolen iPhone: what happens to your private photos</a></li>
+<li><a href="/guides/icloud-e2e-photo-storage/">iCloud Photos and end-to-end encryption: what Apple actually does</a></li>
+<li><a href="/features/documents-and-notes/">Documents, notes and folders, all encrypted</a></li>
+<li><a href="/guides/iphone-analytics-opt-out/">iPhone analytics opt out: how to turn off analytics sharing</a></li>
+<li><a href="/guides/one-time-payment-photo-vault/">One-time payment photo vault for iPhone</a></li>
+</ul>
+<h2>Sources</h2>
+<ul class="sources">
+<li><a href="https://support.apple.com/en-gb/108429">Apple: If your iPhone or iPad storage is full</a></li>
+<li><a href="https://support.apple.com/en-mz/guide/iphone/iph47c931112/18.0/ios/18.0">Apple: Offload unused apps on iPhone</a></li>
+</ul>
+<aside class="app-banner">
+<img src="/brand/hidy-icon.webp" width="56" height="56" alt="">
+<div><strong>Hidy Vault</strong><span>Encrypted vault for iPhone. Free to start. Available on the App Store.</span></div>
+<a class="btn" href="/go/app-store?ct=web_gb_temporary_files_cleared_on_lock&amp;src=/guides/temporary-files-cleared-on-lock/">Get Hidy Vault</a>
+</aside>
+</article>
+</main>
+<footer>
+<div class="foot-grid">
+<div class="foot-brand">
+<a class="brand" href="/"><img src="/brand/hidy-icon.webp" width="32" height="32" alt="">Hidy Vault</a>
+<p>Encrypted vault for iPhone. No account, no analytics, no Hidy server.</p>
+<a class="btn" href="/go/app-store?ct=web_footer&amp;src=/guides/temporary-files-cleared-on-lock/">Get Hidy Vault</a>
+</div>
+<div><h3>Features</h3>
+<a href="/features/pattern-encryption/">Pattern encryption</a>
+<a href="/features/hidden-vaults/">Hidden vaults</a>
+<a href="/features/decoy-vault/">Decoy vault</a>
+<a href="/features/recovery-phrase/">Recovery phrase</a>
+<a href="/features/encrypted-icloud-backup/">Encrypted iCloud backup</a>
+<a href="/features/device-sync/">Device sync</a>
+<a href="/features/secure-sharing/">Secure sharing</a>
+<a href="/features/secure-camera/">Secure camera</a>
+<a href="/features/app-icons/">Disguised app icons</a>
+<a href="/features/documents-and-notes/">Documents and notes</a>
+<a href="/features/privacy-screen/">Auto-lock and privacy screen</a>
+<a href="/features/location-removal/">Location removal</a>
+</div>
+<div><h3>Compare</h3>
+<a href="/compare/hidy-vs-apple-hidden-album/">Hidy vs Hidden album</a>
+<a href="/compare/hidy-vs-calculator-vault-apps/">Hidy vs calculator vaults</a>
+<a href="/compare/hidy-vs-apple-notes-lock/">Hidy vs Notes lock</a>
+<a href="/compare/hidy-vs-keepsafe/">Hidy vs Keepsafe</a>
+<a href="/compare/hidy-vs-private-photo-vault/">Hidy vs Private Photo Vault</a>
+<a href="/compare/hidy-vs-encamera/">Hidy vs Encamera</a>
+<a href="/compare/hidy-vs-vaulty/">Hidy vs Vaulty</a>
+<a href="/compare/hidy-vs-hiddenvault/">Hidy vs HiddenVault</a>
+</div>
+<div><h3>Resources</h3>
+<a href="/guides/">Guides</a>
+<a href="/scenarios/">Scenarios</a>
+<a href="/tools/">Tools</a>
+<a href="/security/">Security</a>
+<a href="/support/">Support</a>
+<a href="/privacy/">Privacy policy</a>
+<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">App Store EULA</a>
+<a href="mailto:support@hidyapp.com">Contact</a>
+</div>
+</div>
+<p class="foot-legal">© 2026 PT Mirai Kreasi Negeri</p>
+</footer>
+
+</body>
+</html>
