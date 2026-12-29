@@ -691,7 +691,7 @@ A: Yes. Open the vault, then change its pattern in Settings. If you forgot it, u
 # Auto-lock and privacy screen: nothing left open behind you
 URL: https://hidyapp.com/features/privacy-screen/
 Section: Features
-Updated: 2026-12-14
+Updated: 2026-12-29
 
 Hidy locks the vault the moment the app goes to the background. While it's inactive, a privacy screen covers its content, including the app switcher preview and any photo or document viewer that was open.
 
@@ -703,6 +703,8 @@ Quick answer:
 ## Why this matters
 
 Most privacy slips happen in seconds: you switch to Messages, hand the phone over, and the last app you used is one swipe away. A vault that stays open after you leave is only as private as the next person to pick up the phone.
+
+When the app locks, temporary decrypted files are cleared on lock, and a privacy window covers open viewers.
 
 ## What Hidy does
 
@@ -3816,7 +3818,7 @@ A: If they can sign in to your Apple Account, they can reach your iCloud Photos,
 # Are photo vault apps safe? 7 checks before you trust one
 URL: https://hidyapp.com/guides/are-photo-vault-apps-safe/
 Section: Guides
-Updated: 2026-12-13
+Updated: 2026-12-29
 
 Some photo vault apps encrypt your files with a key only you hold. Others put a PIN screen in front of readable files, show ads, or keep a way to reset your access. Seven questions, answered from the App Store page and the app's own documentation, tell them apart.
 
@@ -3873,6 +3875,8 @@ Our Gallery Safe alternative guide applies the same checks to one app in detail.
 
 If the photos are client work, especially of children, read keeping client child photos private on iPhone.
 
+One check is whether the app clears its temporary decrypted files on lock.
+
 FAQ:
 Q: Is "military-grade encryption" a meaningful claim?
 A: It usually means AES, which is good, but says nothing about where the key comes from or who can reset it. Look for those details.
@@ -3886,7 +3890,7 @@ A: Not yet. Hidy has functional regression tests but no independent cryptographi
 # Back up and recover a Hidy Vault
 URL: https://hidyapp.com/guides/backup-and-recovery/
 Section: Guides
-Updated: 2026-12-27
+Updated: 2026-12-28
 
 A backup protects the copy. Your recovery phrase protects access to it.
 
@@ -3921,6 +3925,8 @@ Part of our guide to private documents and notes on iPhone.
 If the repair ends with a new iPhone, see protecting photos before a repair for what to do first.
 
 If you exported a file and need it on another phone, here is how to restore a vault from a backup file.
+
+Before a cleanup, read what happens when you delete a file inside a vault.
 
 ---
 
@@ -4071,6 +4077,76 @@ A: Backups open with the vault's recovery phrase, not with the pattern. The phra
 
 ---
 
+# Can you undo deleting a file inside a vault on iPhone?
+URL: https://hidyapp.com/guides/delete-file-inside-vault-undo/
+Section: Guides
+Updated: 2026-12-28
+
+No. Deleting a file inside Hidy Vault is permanent, and Hidy has no Recently Deleted folder of its own. Deleting inside Hidy does not affect the original photo or file outside the app.
+
+Quick answer:
+- No undo: a file deleted inside Hidy cannot be recovered from the app.
+- No Recently Deleted: Hidy keeps no trash folder of its own.
+- Originals outside Hidy in Photos or Files are not affected by a delete inside the vault.
+
+## What to do right now
+
+A delete inside Hidy Vault cannot be undone: there is no undo button, no trash, and no Recently Deleted folder in the app. What you can do is check whether a copy of that item exists somewhere outside the vault.
+
+- Check Photos. If the item was imported from Photos and the original is still in your library, the vault copy is not the only copy. You can import it again.
+
+- Check Files. If you imported the item from Files, open the same location and see whether the original is still there.
+
+- Check any copy you shared out. Sharing a file out of Hidy gives the recipient a readable copy. If you kept one, you still have the file.
+
+There is no Hidy server that stores vaults, and Hidy cannot reset a forgotten pattern.
+
+## What happens when you delete a file inside Hidy
+
+Deleting a file inside Hidy cannot be undone. Originals outside Hidy are not touched, so a delete inside the vault does not affect the original photo or video in Photos, or the file in Files.
+
+After importing from Photos, Hidy offers to delete the originals; iOS asks you to confirm, and keeps them in Recently Deleted for up to 30 days. That offer can be turned off in Settings.
+
+## Why an earlier backup file matters
+
+An exported backup file is a snapshot from the moment you made it. iCloud backup works the other way round: it is updated after every change, so it reflects the delete as well.
+
+Restoring a backup file needs that vault's 12-word recovery phrase. The phrase is shown once, so write it down and keep it somewhere safe; anyone who has the 12 words and that vault's backup can open it.
+
+## How to delete deliberately next time
+
+- Open the file in Hidy and check it is the right one.
+
+- Confirm the copy opens and looks right.
+
+- Then delete the file inside Hidy.
+
+Before a big cleanup, export a backup file and store it somewhere you trust, with the recovery phrase written down separately. Hidy Vault is on the App Store if you want the full set of backup and recovery options; see Hidy Vault.
+
+## What about Apple's own undo and Recently Deleted?
+
+Deleted Files-app items are recovered through Recently Deleted instead.
+
+Photos keeps a Recently Deleted album for 30 days (Apple), but that path covers photos and videos in your library, not items inside a vault app.
+
+Touch and hold the file and tap Recover. Files deleted from iCloud Drive or On My iPhone stay there for 30 days; after that they are permanently deleted, and a file deleted from Recently Deleted cannot be recovered. This is the Files app's own recovery, not a feature of Hidy.
+
+## Shared vaults and other limits
+
+Shared vaults are a Pro feature: the owner sends a 12-word invite valid 48 hours, one per person, and everyone invited sees and adds to the same files through iCloud, end-to-end encrypted. Removing someone stops future syncing, while what they already have stays on their device.
+
+- A forgotten pattern can be recovered with that vault's recovery phrase, then you choose a new pattern.
+
+- Do not uninstall Hidy to troubleshoot a delete. Local vaults and the Keychain secret can be lost.
+
+FAQ:
+Q: Does deleting a file in Hidy delete it from my Photos library?
+A: No. A delete inside Hidy does not affect the original in Photos or Files.
+Q: Why does Hidy have no Recently Deleted folder?
+A: Hidy has no Recently Deleted of its own; a delete inside Hidy cannot be undone.
+
+---
+
 # Delete photos from iPhone but keep them in iCloud
 URL: https://hidyapp.com/guides/delete-photos-iphone-keep-icloud/
 Section: Guides
@@ -4182,7 +4258,7 @@ A: No. The originals stay at full resolution in iCloud and download again when y
 # Does deleting a vault app delete your photos?
 URL: https://hidyapp.com/guides/does-deleting-vault-app-delete-photos/
 Section: Guides
-Updated: 2026-12-22
+Updated: 2026-12-29
 
 Deleting a vault app removes the app and its local data from your iPhone. It does not delete photos in the built-in Photos app, and data the app stored in iCloud is not deleted with the app, Apple says.
 
@@ -4272,6 +4348,8 @@ For Hidy Vault specifically: you can lose local vaults if you uninstall the app.
 If you are still choosing an app, read are photo vault apps safe? first.
 
 If you are leaving an old app behind, follow the switch from a photo vault steps so the files survive the move.
+
+Deleting a single file is different from removing the app: see undoing a delete inside Hidy.
 
 FAQ:
 Q: If I delete a vault app, do my photos in the Photos app disappear?
@@ -5721,7 +5799,7 @@ A: Apple's page states no time or quantity limit for opting out or for the Share
 # iPhone photo recovery after delete
 URL: https://hidyapp.com/guides/iphone-photo-recovery-after-delete/
 Section: Guides
-Updated: 2026-12-05
+Updated: 2026-12-29
 
 Open Photos, scroll to Utilities, tap Recently Deleted, unlock it, then tap the photo and Recover. Deleted photos stay there for 30 days. After that they are permanently deleted and cannot be recovered.
 
@@ -8318,6 +8396,92 @@ Q: What happens to the originals in Photos after import?
 A: Hidy offers to delete them. iOS asks you to confirm and keeps them in Recently Deleted up to 30 days. You can turn the offer off in Settings.
 Q: Is Hidy on the App Store?
 A: Yes. Hidy Vault is on the App Store for iPhone on iOS 16 or later.
+
+---
+
+# Temporary files cleared on lock: what happens when Hidy Vault locks
+URL: https://hidyapp.com/guides/temporary-files-cleared-on-lock/
+Section: Guides
+Updated: 2026-12-29
+
+In Hidy Vault, temporary decrypted files are cleared when the app locks, and a separate privacy window covers any open viewer while the app is inactive. Apple documents no iOS setting that clears temporary files on lock.
+
+Quick answer:
+- Hidy on lock: temporary decrypted files are cleared, and the app switcher is covered.
+- Open viewers: a separate privacy window covers them while the app is inactive.
+- iOS: Apple says iOS removes cached and temporary files automatically when storage is needed, not on lock.
+
+## What does "temporary files cleared on lock" mean?
+
+It describes what an app does with the decrypted copies it makes while you look at something. To show a photo, play a video or preview a document, the app has to decrypt it first. That decrypted copy is temporary. When the app locks, Hidy clears those temporary decrypted files.
+
+The phrase is not an iOS setting. Apple documents no toggle, timer or storage limit with that name. It describes app behavior, and in Hidy it is part of how the vault locks.
+
+## What Hidy does when it locks
+
+- Hidy locks as soon as the app goes to the background.
+
+- Hidy clears temporary decrypted files on lock.
+
+- Hidy covers the app switcher, so the vault is not shown in the preview.
+
+- A separate privacy window covers open viewers while the app is inactive.
+
+The privacy window matters because a viewer can stay open behind it. If you were reading a note or looking at a photo and then switched apps, the viewer is still there. The privacy window sits over it until Hidy locks and clears the temporary files.
+
+This is the same behavior described on the auto-lock and privacy screen page.
+
+## Why clearing on lock matters
+
+Encrypted files are unreadable without the key. A decrypted copy is not. While you view a file, that copy exists so the screen can draw it. If it stayed behind after you left the app, it would sit on the iPhone in readable form.
+
+Clearing on lock shortens that window. The copy exists while you are using the vault and is removed when the app locks. The encrypted original stays in the vault, unchanged.
+
+The key itself comes from your pattern plus a device secret in the iPhone Keychain. See pattern encryption for how that works.
+
+## What Apple documents for iOS cleanup
+
+iOS has its own cleanup, and Apple describes it differently. According to Apple, iOS removes cached and temporary files automatically when storage space is needed. That is a storage response, not a lock response. Apple lists no user-configurable frequency, timer or limit for it.
+
+You can see how storage is being used in Settings > General > iPhone Storage. Apple also offers Offload Unused Apps there. Offloading removes an app but keeps its documents and data. That frees space; it does not clear a vault's temporary files on lock.
+
+So do not rely on iOS to clean up after a vault app. Apple does not document iOS removing an app's decrypted copies when the screen locks.
+
+## What clearing on lock does not cover
+
+Clearing happens at lock. It does not stop what is on screen while the vault is open.
+
+- An open vault is readable on screen. Anyone holding the phone while it is unlocked and Hidy is open can see what you see.
+
+- Hidy has no screenshot blocking or detection. While a vault is open, what is on screen can be captured.
+
+- Sharing gives a readable copy. When you share a file out of Hidy, the recipient gets a readable copy. Clearing temporary files later does not reach that copy.
+
+- Storage inspection shows some structure. Someone examining the app's storage can see approximate file sizes and the number of vault folders, not contents or names.
+
+The borrowed phone scenario walks through what someone else can see while the app is unlocked.
+
+## Has anyone outside Hidy checked the encryption?
+
+No. There is no independent cryptographic review yet. Hidy uses AES-256-GCM for file contents, file names, thumbnails, folders and notes, and derives the key with PBKDF2-HMAC-SHA256 at 310,000 iterations combined with the Keychain secret. Our page on whether photo vault apps are safe explains what to check before trusting any of them.
+
+## The honest limits
+
+Clearing temporary files on lock is one layer. It does not make the vault invisible while it is open, and it does not stop screenshots. It also does not protect a file after you share it out. And if someone knows your pattern, they can open the vault normally.
+
+Hidy cannot reset a forgotten pattern. Each vault can have its own 12-word recovery phrase, shown once, which reopens the vault and its encrypted backups. Keep those words on paper somewhere safe.
+
+Hidy Vault is on the App Store. You can get Hidy Vault and try the lock behavior yourself.
+
+FAQ:
+Q: Is there an iOS setting called Temporary Files Cleared on Lock?
+A: No such setting appears in Apple's documentation, and Apple describes no timer or storage limit for it. Apple says iOS removes cached and temporary files automatically when storage space is needed.
+Q: Does locking Hidy close the vault?
+A: Hidy locks as soon as the app goes to the background. While the app is open, an open vault is readable on screen, so the lock state matters as soon as you leave the app or another window covers it.
+Q: Does clearing temporary files delete my vault items?
+A: No. Your files stay encrypted in the vault. Clearing removes temporary decrypted copies made while you were viewing something.
+Q: Does clearing replace screenshot protection?
+A: No. Hidy has no screenshot blocking and no screenshot detection, so while a vault is open, what is on screen can be captured.
 
 ---
 
