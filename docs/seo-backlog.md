@@ -135,7 +135,7 @@
 - [!] 2026-12-29 needs-quality guides/sharing-out-gives-readable-copy (When I share a file out of Hidy, is the recipient getting an encrypted file? Answered by sharing giving the recipient a readable copy.) (topic signal: facts)
 - [x] 2026-12-29 stocked scenarios/sibling-borrowed-iphone-vault-open (My brother picked up my unlocked iPhone while a vault was open — what could he have seen? Answered by an open vault being readable on screen and no screenshot blocking or detection.) (topic signal: facts)
 - [!] 2026-12-29 needs-quality guides/pattern-dot-count-minimum-six (Why does a vault pattern need at least six different dots on the 5×5 grid, and what happens if you draw fewer?) (topic signal: facts)
-- [ ] guides/tap-controls-instead-of-drawing-pattern (How can you unlock or set a vault pattern without drawing on the grid, using Hidy's tap controls?) (topic signal: facts)
+- [!] 2026-12-30 needs-quality guides/tap-controls-instead-of-drawing-pattern (How can you unlock or set a vault pattern without drawing on the grid, using Hidy's tap controls?) (topic signal: facts)
 - [ ] guides/two-vaults-same-iphone-separate-patterns (How do different patterns on one iPhone open different vaults, and why is there no list of vaults or wrong-pattern message?) (topic signal: facts)
 - [ ] guides/open-vault-backup-on-another-iphone (How does a vault's recovery phrase open its encrypted backups on a second iPhone, and what do you restore first?) (topic signal: facts)
 - [ ] guides/restore-from-icloud-on-lock-screen (What are the steps on Hidy's lock screen to restore a vault from iCloud, and when is the recovery phrase asked for?) (topic signal: facts)
