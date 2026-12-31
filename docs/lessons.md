@@ -5,7 +5,7 @@ Prohibitions only — facts live in hidy-facts.md / apple-facts.md. Safe to edit
 
 - Don't claim Hidy's encryption, storage or app has been independently audited or verified.
 - Don't claim what happens to photos on a device when iCloud Photos is turned off on that one device, or whether photos already stored there are removed or kept.
-- Don't state what a setting, toggle or feature change does to existing or future items, or that it applies only to new imports or files already stored.
+- Don't claim what a setting, toggle or feature change does to existing or future items, or that it applies only to new imports or files already stored.
 - Don't claim what happens to other vaults, devices or backups when a vault is restored, deleted or changed, or whether an earlier export can bring a vault back.
 - Don't claim that a kept iCloud copy stops updating, or how other devices keep syncing or stop taking part after a change.
 - Don't claim a later UI path or setting for deleting, restoring or managing a backup or vault.
