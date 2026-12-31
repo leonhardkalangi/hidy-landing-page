@@ -1,0 +1,69 @@
+{
+ "saved": "2026-12-31T20:42:37.297Z",
+ "topic": "delete originals after import offer",
+ "evidence": "",
+ "note": "Perplexity: 10 Apple sources",
+ "style": {
+  "slop": 82,
+  "orwell": 80
+ },
+ "editor": "ai_feel 8, usefulness 8, accuracy 10, answers_fast true, fact problems 0",
+ "page": {
+  "section": "guides",
+  "slug": "delete-originals-after-import-offer",
+  "meta": {
+   "title": "Delete Originals After Import: Hidy's Offer Explained",
+   "description": "What Hidy Vault's offer to delete Photos originals does, how long iOS keeps them in Recently Deleted, and where to turn the offer off in Settings.",
+   "h1": "Delete originals after import: what Hidy's offer does",
+   "lead": "After you import photos or videos from Photos, Hidy offers to delete the originals. iOS asks you to confirm, and the deleted items stay in Recently Deleted for up to 30 days. You can turn the offer off in Hidy's Settings.",
+   "card": "The post-import delete offer, the 30-day Recently Deleted window, and where in Settings to turn it off.",
+   "quick": [
+    "<strong>After import:</strong> Hidy offers to delete the Photos originals; iOS asks you to confirm.",
+    "<strong>Recently Deleted:</strong> iOS keeps deleted photos and videos there for up to 30 days.",
+    "<strong>Turn it off:</strong> The delete-originals offer can be turned off in Hidy's Settings."
+   ],
+   "faq": [
+    [
+     "Does the offer delete originals if I choose Original import quality?",
+     "Yes. The offer is about the copies in Photos, not the import quality. With Original quality, Hidy keeps the file exactly as it was, and the offer still follows the import."
+    ],
+    [
+     "Can I get a deleted original back after 30 days?",
+     "Apple says Recently Deleted keeps items for 30 days, then they are gone for good. If you want a readable copy outside the vault, share the file out of Hidy."
+    ],
+    [
+     "Does deleting originals from Photos delete them from iCloud?",
+     "With iCloud Photos on, Apple says deleting a photo or video on one device also removes it from iCloud and from every device signed in with the same Apple Account that uses iCloud Photos."
+    ]
+   ],
+   "related": [
+    "/guides/move-photos-to-vault-app/",
+    "/guides/delete-photos-iphone-keep-icloud/",
+    "/guides/iphone-photo-recovery-after-delete/",
+    "/features/location-removal/"
+   ],
+   "sources": [
+    [
+     "Apple: Delete or hide photos and videos on iPhone",
+     "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+    ],
+    [
+     "Apple: iCloud Photos",
+     "https://support.apple.com/en-us/108782"
+    ]
+   ],
+   "order": 30
+  },
+  "body": "<h2>What does the offer to delete originals actually do?</h2>\n<p>When you import photos or videos from Photos into <a href=\"{{app}}\">Hidy Vault</a>, the app offers to delete the originals from your Photos library. Hidy describes the step as an offer: it hands the choice to iOS, which shows its own confirmation prompt.</p>\n<p>The offer concerns the copies in Photos, not the copies inside Hidy.</p>\n\n<h2>How long do deleted originals stay in Recently Deleted?</h2>\n<p>Apple says deleted photos and videos stay in Recently Deleted for 30 days before they are permanently removed. During that window you can open Recently Deleted in Photos and recover an item.</p>\n<p>Recently Deleted unlocks with Face ID, Touch ID or your passcode. If you use iCloud Photos, Apple says deleting a photo or video on one device also removes it from iCloud and from every device signed in with the same Apple Account that uses iCloud Photos.</p>\n<p>Apple also notes an exception: if your iCloud storage is over its limit, deleted photos and videos are removed immediately and do not go to Recently Deleted. Under those conditions the 30-day window does not apply.</p>\n\n<h2>Where is the offer turned off?</h2>\n<p>Open Hidy's Settings and turn off the delete-originals offer. From then on, Hidy imports your photos and videos without offering to remove the originals from Photos. The originals stay where they are, and you delete them yourself whenever you choose.</p>\n<p>This is a preference, not a one-time reply to a prompt, so it belongs to the app's Settings rather than to a single import. The limit below is the one worth remembering: the offer can be on for every import, and it is still only an offer.</p>\n\n<h2>Should you accept the offer?</h2>\n<p>Accept it when the point of the vault is to get a private photo out of your camera roll. The original leaves Photos, and the encrypted copy stays in Hidy. Decline it when you still want the same photo available in Photos on this iPhone, since the vault is a separate place.</p>\n<p>You can also accept now and recover the original from Recently Deleted within 30 days if you change your mind. After that window, Apple says the item is gone for good.</p>\n\n<h2>What the offer does not do</h2>\n<ul>\n<li>It does not delete anything inside Hidy. Deleting a file inside the vault is a separate action and cannot be undone.</li>\n<li>It does not apply to photos taken with Hidy's own camera, because those never reach the Photos library in the first place.</li>\n<li>It does not change how the imported file is stored in the vault. Import quality is its own setting.</li>\n</ul>\n\n<h2>Limits worth knowing</h2>\n<p>Hidy has no Recently Deleted of its own. Once you delete a file inside the vault, it is gone. The 30-day safety net belongs to iOS and covers the Photos originals only.</p>\n<p>If you use iCloud Photos, remember that the delete travels with your Apple Account. A photo removed on your iPhone is removed on your other devices too.</p>\n<p>Deleting a file inside Hidy cannot be undone, and originals outside Hidy are not affected. Sharing a file out of Hidy gives the recipient a readable copy, exported from the vault at your request rather than by the delete offer.</p>",
+  "link_from": [
+   {
+    "url": "/guides/move-photos-to-vault-app/",
+    "sentence": "After the import, Hidy offers to delete the Photos originals; see <a href=\"/guides/delete-originals-after-import-offer/\">what the delete-originals offer does</a> before you accept."
+   },
+   {
+    "url": "/guides/delete-photos-iphone-keep-icloud/",
+    "sentence": "If you accepted Hidy's <a href=\"/guides/delete-originals-after-import-offer/\">offer to delete originals after import</a>, the 30-day Recently Deleted window is your safety net."
+   }
+  ]
+ }
+}
