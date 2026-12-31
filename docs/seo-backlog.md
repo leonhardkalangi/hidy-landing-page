@@ -140,7 +140,7 @@
 - [!] 2026-12-30 needs-quality guides/open-vault-backup-on-another-iphone (How does a vault's recovery phrase open its encrypted backups on a second iPhone, and what do you restore first?) (topic signal: facts)
 - [!] 2026-12-30 needs-quality guides/restore-from-icloud-on-lock-screen (What are the steps on Hidy's lock screen to restore a vault from iCloud, and when is the recovery phrase asked for?) (topic signal: facts)
 - [!] 2026-12-31 needs-quality guides/optimized-import-removes-location-data (Does Hidy's default Optimized import quality strip location data from photos and videos, and what happens if optimizing fails?) (topic signal: facts)
-- [ ] guides/optimized-video-hevc-1080p-reencode (How does Optimized import change an imported video's format and resolution, and when is the original kept instead?) (topic signal: facts)
+- [!] 2026-12-31 needs-facts guides/optimized-video-hevc-1080p-reencode (How does Optimized import change an imported video's format and resolution, and when is the original kept instead?) (topic signal: facts)
 - [ ] guides/delete-originals-after-import-offer (What does Hidy's offer to delete Photos originals do, how long do they stay in Recently Deleted, and where is the offer turned off?) (topic signal: facts)
 - [ ] guides/hidy-camera-photos-never-in-library (Do photos taken with Hidy's own camera ever appear in the iPhone Photos library, and where are they saved?) (topic signal: facts)
 - [ ] guides/app-switcher-cover-and-privacy-window (What does Hidy show in the app switcher and over open viewers when the app goes inactive?) (topic signal: facts)
