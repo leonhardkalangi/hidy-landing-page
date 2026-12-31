@@ -441,7 +441,7 @@ A: Install Hidy Vault, choose Restore from iCloud or Restore from a backup file 
 # Hidden vaults: a separate space for every pattern
 URL: https://hidyapp.com/features/hidden-vaults/
 Section: Features
-Updated: 2026-12-26
+Updated: 2026-12-30
 
 Every valid pattern in Hidy Vault opens its own encrypted vault. There's no list of vaults on the lock screen and no wrong-pattern error, so the app itself doesn't reveal how many vaults you have.
 
@@ -510,6 +510,8 @@ Own backup and sharing settingsYesShared Albums are separate
 - Import what belongs there, then create this vault's recovery phrase in Settings.
 
 Need a vault you can open under pressure? See the decoy vault.
+
+Each pattern opens its own vault, and the free plan allows 3 vaults with 100 photos and 10 videos each.
 
 FAQ:
 Q: How many vaults can I have?
@@ -4629,6 +4631,92 @@ A: No. Deleting the app can delete the local vaults and the Keychain secret they
 
 ---
 
+# Free plan limits per vault in Hidy Vault
+URL: https://hidyapp.com/guides/free-plan-limits-per-vault/
+Section: Guides
+Updated: 2026-12-30
+
+Hidy Vault's free plan gives you 3 vaults, each holding up to 100 photos and 10 videos. Documents, notes, recovery phrases, encrypted backups and Hidy's own camera are included at no cost.
+
+Quick answer:
+- Free: 3 vaults, 100 photos and 10 videos per vault.
+- Included free: documents, notes, recovery phrase, iCloud backup, backup file export and Hidy's camera.
+- Pro: unlimited vaults, photos and videos, plus sync, sharing, decoy vault and disguised icons.
+
+## What does the free plan include?
+
+The free plan covers 3 vaults. Each vault holds up to 100 photos and 10 videos.
+
+Everything else is included at no cost: documents and any file from Files, plain-text notes, a recovery phrase for each vault, encrypted iCloud backup, backup file export, and Hidy's own camera. On-device encryption is not a paid feature either.
+
+## What counts against the limits?
+
+The numbers apply to each vault separately. Take two vaults of 60 photos each: both fit on the free plan, because neither vault passes 100. A single vault holding 101 photos does not.
+
+- Photos: every photo imported from Photos or taken with Hidy's camera counts toward that vault's 100.
+
+- Videos: every video imported from Photos or recorded with Hidy's camera counts toward that vault's 10.
+
+- Vaults: each valid pattern opens its own vault. An unused pattern opens a new, empty vault, and Hidy saves that vault only once you add the first item.
+
+Documents and notes are included on the free plan and do not count against the photo or video numbers.
+
+The published allowance is 100 photos and 10 videos per vault, with 3 vaults on the free plan.
+
+## How do the vaults work in practice?
+
+Hidy shows no list of vaults and no wrong-pattern message. You draw a pattern on the 5×5 grid, and that pattern opens its vault. A pattern you have not used before opens a new, empty vault.
+
+On the free plan, the 3-vault cap limits how many patterns can hold content, and every vault keeps its own 100-photo and 10-video allowance. Pro removes the vault limit.
+
+See how hidden vaults work for the full picture.
+
+## What does Pro add?
+
+FreePro
+Vaults3Unlimited
+Photos per vault100Unlimited
+Videos per vault10Unlimited
+Documents, notesIncludedIncluded
+Recovery phrase, iCloud backup, backup file exportIncludedIncluded
+Hidy cameraIncludedIncluded
+Sync across devices—Included
+Sharing a vault—Included
+Decoy vault—Included
+Disguised app icons—Included
+
+Hidy sells Pro only inside the app. US App Store prices are $1.99 per week, $19.99 per year with a 7-day trial for eligible people, or $39.99 once for lifetime. Prices in other countries differ.
+
+## What else should you know?
+
+- No independent cryptographic audit yet. The app uses AES-256-GCM for file contents, names, thumbnails, folders and notes, with a key derived from your pattern and a device secret in the iPhone Keychain.
+
+- No Face ID unlock. Hidy unlocks by pattern only. There is no Face ID or Touch ID unlock for the app itself.
+
+- No screenshot blocking. Anyone can capture what is on screen while a vault is open. Hidy has no screenshot detection.
+
+- Forgotten pattern. Hidy cannot reset a forgotten pattern. Your 12-word recovery phrase is the way back in, so keep it on paper somewhere safe.
+
+- Deleting is final. Deleting a file inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own.
+
+- Sharing makes a copy. Sharing a file out of Hidy gives the recipient a readable copy.
+
+## Getting started on the free plan
+
+The free plan fits private photos that sit comfortably within 3 vaults of 100 photos and 10 videos each, such as ID scans, medical photos, reference shots or a few albums you would rather not keep in the camera roll.
+
+If you need more space, want sync across a second device, want to share a vault with someone, or want a decoy vault, Pro is the step up. Get Hidy Vault on the App Store and try the free plan first.
+
+FAQ:
+Q: Does a note or a PDF count against the 100 photos?
+A: No. The 100-photo and 10-video limits cover photos and videos only. Documents and notes are included on the free plan and do not count against those numbers.
+Q: Is the recovery phrase a paid feature?
+A: No. Each vault can have its own 12-word recovery phrase on the free plan, and iCloud backup and backup file export are free too. iCloud backup needs the recovery phrase first.
+Q: Can I use the camera on the free plan?
+A: Yes. Hidy's own camera is included free. Photos and videos taken with it save straight into the vault and count toward that vault's limits.
+
+---
+
 # Gallery lock photo locker: how to lock your photos on iPhone
 URL: https://hidyapp.com/guides/gallery-lock-photo-locker/
 Section: Guides
@@ -4835,7 +4923,7 @@ A: Hidy Vault is built for iPhone and needs iOS 16 or later. This page makes no 
 # Your first encrypted vault in Hidy
 URL: https://hidyapp.com/guides/get-started/
 Section: Guides
-Updated: 2026-12-03
+Updated: 2026-12-30
 
 A pattern opens a space. Files you add are encrypted inside it.
 
@@ -4866,6 +4954,8 @@ Tap Lock to end the session. Hidy also locks when backgrounded. Reopen with the 
 Create the vault's recovery phrase in Settings and keep it privately outside the app. Then make an encrypted backup. Your pattern is not a substitute for the phrase when restoring a backup onto another device.
 
 Continue to backups and recovery
+
+Before you add your first file, it helps to know what the free plan includes and what counts against its limits.
 
 ---
 
@@ -7812,7 +7902,7 @@ A: Yes. Setup needs Wi-Fi or cellular to activate and continue.
 # Share a vault with Hidy Vault Pro
 URL: https://hidyapp.com/guides/share-a-vault/
 Section: Guides
-Updated: 2026-10-22
+Updated: 2026-12-31
 
 Share one vault with someone you trust, using a private invitation.
 
