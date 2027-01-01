@@ -81,7 +81,7 @@ A: Yes, choose the default Hidy Vault icon in the same setting.
 # Decoy vault: what to draw if someone makes you unlock
 URL: https://hidyapp.com/features/decoy-vault/
 Section: Features
-Updated: 2026-12-26
+Updated: 2027-01-01
 
 Mark one vault as the decoy. If someone forces you to unlock Hidy, draw the decoy's pattern. Every other vault on that iPhone is permanently deleted, and the decoy opens as if nothing happened.
 
@@ -693,7 +693,7 @@ A: Yes. Open the vault, then change its pattern in Settings. If you forgot it, u
 # Auto-lock and privacy screen: nothing left open behind you
 URL: https://hidyapp.com/features/privacy-screen/
 Section: Features
-Updated: 2026-12-29
+Updated: 2026-12-31
 
 Hidy locks the vault the moment the app goes to the background. While it's inactive, a privacy screen covers its content, including the app switcher preview and any photo or document viewer that was open.
 
@@ -707,6 +707,8 @@ Quick answer:
 Most privacy slips happen in seconds: you switch to Messages, hand the phone over, and the last app you used is one swipe away. A vault that stays open after you leave is only as private as the next person to pick up the phone.
 
 When the app locks, temporary decrypted files are cleared on lock, and a privacy window covers open viewers.
+
+The privacy screen covers the app switcher and open viewers, but not an open vault on screen: what happened when a sibling picked up the phone.
 
 ## What Hidy does
 
@@ -2528,7 +2530,7 @@ A: Hidy locks when it goes to the background, so someone borrowing your phone se
 # My partner knows my iPhone passcode
 URL: https://hidyapp.com/scenarios/partner-knows-iphone-passcode/
 Section: Scenarios
-Updated: 2026-12-15
+Updated: 2027-01-01
 
 Sharing a passcode is normal in many relationships and families. It also means the Hidden album, locked apps and passcode-locked notes are all open to that person. Privacy here isn't about secrets; it's about having one space that the shared key doesn't open.
 
@@ -3130,10 +3132,86 @@ A: They'll see an app with one photo in it. Hidy locks as soon as you leave it, 
 
 ---
 
+# My sibling borrowed my iPhone while a vault was open
+URL: https://hidyapp.com/scenarios/sibling-borrowed-iphone-vault-open/
+Section: Scenarios
+Updated: 2026-12-31
+
+If the vault was open on screen, he could see whatever was displayed: photos, videos, file names, folders or notes. Hidy Vault has no screenshot blocking and no screenshot detection, so a screenshot would not alert you.
+
+Quick answer:
+- Open vault = visible. Anything on screen could be seen, and Hidy blocks and detects no screenshots.
+- Locked vault = encrypted. Contents, names, thumbnails, folders and notes are encrypted with AES-256-GCM.
+- Next time: lock Hidy before handing over the phone, or use Guided Access to keep the phone to one app.
+
+## What could he actually see?
+
+Whatever was on the screen. An open vault in Hidy is readable: photos, videos, file names, folders and notes all display normally.
+
+He could not read other vaults unless he knows that vault's pattern or its 12-word recovery phrase. Each valid pattern opens its own vault, and Hidy encrypts the contents of every vault with AES-256-GCM, including file names, thumbnails, folders and notes. A vault without its pattern can still be reopened with its recovery phrase, which then lets you choose a new pattern.
+
+## Could he have taken a screenshot?
+
+Yes, and you would not know. Hidy has no screenshot blocking and no screenshot detection. While a vault is open, what is on screen can be captured, and the app does not record that it happened.
+
+Treat any photo or video that was visible as possibly copied. If something sensitive was on screen, assume it left the phone.
+
+## What Hidy does and does not protect
+
+- Protects: vault contents at rest, encrypted with a key derived from your pattern plus a device secret in the iPhone Keychain.
+
+- Protects: the app switcher, covered when Hidy goes to the background, and open viewers, covered by a separate privacy window while inactive.
+
+- Protects: temporary decrypted files, cleared on lock.
+
+- Does not protect: an open vault on screen. If the app stays in front, it stays readable.
+
+- Does not protect: screenshots. There is no blocking and no detection.
+
+Someone examining the app's storage can see approximate file sizes and the number of vault folders, but not contents or names.
+
+## What to do now
+
+- Lock Hidy. Switch away from the app or lock the phone. Hidy locks as soon as it goes to the background.
+
+- Change the pattern if you think he saw you draw it. You can change a vault's pattern in its Settings. Hidy cannot reset a forgotten pattern.
+
+- Delete what was exposed if you no longer want it in the vault. Deleting a file inside Hidy cannot be undone; originals outside Hidy are not affected.
+
+- Check your recovery phrase. If the 12 words were visible or stored near the phone, treat them as exposed. Anyone with the words and that vault's backup can open it.
+
+## How to stop it next time
+
+Lock Hidy before you hand over the phone, or lean on the iOS controls below when you lend the phone often.
+
+OptionWhat it doesLimit
+Lock the app (iOS 18+)Touch and hold the Hidy icon, choose Require Face ID, authenticate. The app needs authentication to open.Does not hide the app; its name can still appear in Screen Time, Battery Usage and purchase history.
+Hide and Require Face ID (iOS 18+)Moves Hidy to a Hidden folder in App Library that needs authentication to open.Same visibility limits as locking.
+Guided AccessRestricts the iPhone to a single app and can disable hardware buttons, touch, motion and keyboards.You choose the one app; exit with a triple-click and authentication.
+Disguised icon (Hidy Pro)Calculator, Notes, Weather or Tasks icon.The name under the icon stays "Hidy Vault". Hidy is not a working fake calculator.
+
+Guided Access is the strongest fit for lending: turn it on in Settings > Accessibility > Guided Access, open the app you allow, triple-click the side button (or the Home button on an iPhone with a Home button), then tap Start. To exit, triple-click the side button or Home button again, authenticate with Face ID, Touch ID or the Guided Access passcode, then tap End.
+
+## Limits to be honest about
+
+Hidy has no independent cryptographic audit yet and no Face ID or Touch ID unlock of its own. If someone watched you draw the pattern, change it.
+
+Hidy is on the App Store. For a separate space with its own pattern, get Hidy Vault and set up a vault.
+
+FAQ:
+Q: Can I tell whether he took a screenshot?
+A: No. Hidy has no screenshot detection, so the app cannot tell you whether a screenshot was taken while the vault was open.
+Q: Does Hidy lock itself when the phone is handed over?
+A: Hidy locks as soon as the app goes to the background. If the vault stayed open on screen, it stayed readable.
+Q: What if he opened a different pattern?
+A: Each valid pattern opens its own vault. An unused pattern opens a new, empty vault that Hidy saves only once you add the first item.
+
+---
+
 # Someone wants to borrow your phone
 URL: https://hidyapp.com/scenarios/someone-borrows-your-phone/
 Section: Scenarios
-Updated: 2026-12-03
+Updated: 2026-12-31
 
 Lending a phone for a call or a map takes seconds. What they can open in those seconds is up to you. A few settings now make the next handover a non-event.
 
@@ -3153,6 +3231,8 @@ The same logic applies to screenshots of private chats: once captured, the image
 If you hand over an unlocked iPhone, AirDrop is not the only thing to think about; see AirDrop privacy on iPhone for the receiving side.
 
 If you hand over an unlocked iPhone, private Safari tabs are one of the first things a curious borrower can find.
+
+If the phone was already unlocked with a vault open, see what a sibling could have seen.
 
 ## Three layers
 
