@@ -145,7 +145,7 @@
 - [x] 2026-12-31 stocked guides/hidy-camera-photos-never-in-library (Do photos taken with Hidy's own camera ever appear in the iPhone Photos library, and where are they saved?) (topic signal: facts)
 - [!] 2027-01-01 needs-quality guides/app-switcher-cover-and-privacy-window (What does Hidy show in the app switcher and over open viewers when the app goes inactive?) (topic signal: facts)
 - [!] 2027-01-01 needs-quality guides/pbkdf2-310000-iterations-keychain-secret (How does Hidy combine your pattern with the iPhone Keychain secret to derive the vault key, and how many PBKDF2 iterations are used?) (topic signal: facts)
-- [ ] guides/invite-expires-48-hours-one-per-person (How long does a shared vault invite last, how many people can use one invite, and how does the recipient join?) (topic signal: facts)
+- [!] 2027-01-01 needs-facts guides/invite-expires-48-hours-one-per-person (How long does a shared vault invite last, how many people can use one invite, and how does the recipient join?) (topic signal: facts)
 - [ ] guides/disguised-icon-name-stays-hidy-vault (Which disguised icons does Pro offer, and what name still appears under the icon on the Home Screen?) (topic signal: facts)
 - [ ] scenarios/sibling-asks-why-two-vault-folders (A sibling looking at Hidy's storage sees two vault folders and asks what they are; what can they actually tell from that?) (topic signal: facts)
 - [ ] scenarios/parent-found-vault-folder-count (My parent looked through Hidy's storage and saw several folders — what did that reveal? Answered by storage inspection showing folder count and approximate sizes, not names or contents.) (topic signal: facts)
