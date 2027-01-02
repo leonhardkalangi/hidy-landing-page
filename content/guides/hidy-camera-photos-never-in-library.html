@@ -1,0 +1,98 @@
+---
+{
+ "title": "Hidy Camera Photos: Never in Your iPhone Photos Library",
+ "description": "Photos taken with Hidy Vault's own camera save straight into the encrypted vault. They never reach the Photos library, so nothing to hide later.",
+ "h1": "Hidy camera photos never appear in the iPhone Photos library",
+ "lead": "Photos and videos taken with Hidy Vault's own camera save straight into the encrypted vault. That save path never reaches the iPhone Photos library, so there is nothing in your camera roll to hide afterward.",
+ "card": "Hidy's camera saves straight into the encrypted vault. The Photos library does not receive the shot.",
+ "quick": [
+  "<strong>Take photo or video</strong> in Hidy's add menu opens Hidy's camera, not the iPhone Camera app.",
+  "The shot is saved <strong>inside the vault</strong> and encrypted with the rest of its files.",
+  "Hidy's camera save path does not write to the Photos library or iCloud Photos."
+ ],
+ "faq": [
+  [
+   "Can I move a Hidy camera photo into the Photos library later?",
+   "Sharing a file out of Hidy gives the recipient a readable copy. Hidy's camera save path itself does not write to the Photos library; once a copy leaves the vault through sharing, it is outside Hidy's protection."
+  ],
+  [
+   "Does a Hidy camera photo count toward my Free plan limits?",
+   "Yes. Free includes 100 photos and 10 videos per vault, and Hidy stores a photo taken with its camera as a photo in that vault."
+  ],
+  [
+   "What happens to Hidy camera photos if I delete the app?",
+   "Deleting an app removes the app and its data from the iPhone. Do not uninstall Hidy to troubleshoot: local vaults and the Keychain secret can be lost. Keep a recovery phrase and an encrypted backup if you want a way back to the vault."
+  ],
+  [
+   "Can I record video with Hidy's camera too?",
+   "Yes. The same add menu option takes a photo or records a video, and Hidy saves the video into the vault."
+  ],
+  [
+   "Do Hidy camera photos carry location metadata?",
+   "Hidy's verified facts make no location-removal claim for its own camera. The Optimized import quality setting, which removes location data from photos and videos, applies to imports from Photos."
+  ],
+  [
+   "Can a Hidy camera photo also exist in an encrypted backup or a synced copy?",
+   "Yes. A vault can have its own encrypted iCloud backup, updated after every change, and Pro sync keeps a copy on each device. Those are encrypted vault copies, not Photos library copies."
+  ]
+ ],
+ "related": [
+  "/features/secure-camera/",
+  "/guides/record-video-inside-vault-camera/",
+  "/guides/move-photos-to-vault-app/",
+  "/guides/hide-photos-iphone/"
+ ],
+ "sources": [
+  [
+   "Apple: Delete or hide photos and videos on iPhone",
+   "https://support.apple.com/guide/iphone/delete-or-hide-photos-and-videos-iphb4defbde9/ios"
+  ],
+  [
+   "Apple: iCloud Photos",
+   "https://support.apple.com/en-us/108782"
+  ]
+ ],
+ "order": 30,
+ "published": "2027-01-02",
+ "updated": "2027-01-02"
+}
+---
+<h2>Where does a photo taken with Hidy's camera go?</h2>
+<p>Straight into the vault you have open. In Hidy Vault, the add menu has a <strong>Take photo or video</strong> option. It opens Hidy's own camera, and Hidy saves the result as an item in that vault.</p>
+<p>From there Hidy treats it like any other vault file. It encrypts the contents, file name and thumbnail with AES-256-GCM, using a key derived from your pattern and a device secret in the iPhone Keychain.</p>
+<p>The iPhone Photos library is not involved in that save path. Hidy's camera writes no copy there, so there is nothing to hide, delete or explain later. This applies to Hidy's camera save; it does not prevent a copy you deliberately share out later from being saved elsewhere.</p>
+
+<h2>Why does that matter compared with the iPhone Camera app?</h2>
+<p>Apple's Camera app saves to the Photos library. Apple's documented way to keep such a shot out of your main grid is to hide it afterward: touch and hold the photo, tap Hide, and confirm. Hidden items move out of Library, other albums and the Photos widget.</p>
+<p>Hiding works, but the photo existed in your library first. With iCloud Photos on, Apple says changes on one device change on the others, so a hidden photo is still part of your iCloud Photos library.</p>
+<p>Hidy's camera avoids that step because the shot is saved inside the vault and the Photos library does not receive it.</p>
+
+<h2>How to take a photo that stays out of the library</h2>
+<ol>
+<li>Open <a href="{{app}}">Hidy Vault</a> and draw the pattern for the vault you want.</li>
+<li>Tap the add button and choose <strong>Take photo or video</strong>.</li>
+<li>Take the photo or record the video with Hidy's camera.</li>
+
+</ol>
+<p>There is no import step, no picker and no prompt about the Photos library.</p>
+
+<h2>What about photos you already have in Photos?</h2>
+<p>Those go through a different path. You import them from Photos, up to 50 photos or videos per import. After importing, Hidy offers to delete the originals. iOS asks you to confirm, and the originals stay in Recently Deleted for up to 30 days. You can turn that offer off in Settings.</p>
+<p>So two routes lead into a vault: Hidy's camera, whose save path does not touch the library, and the Photos import, which copies from the library and can then offer to remove the originals. Only the first one keeps the library out of the original save.</p>
+
+<h2>What Hidy's camera does not do</h2>
+<ul>
+<li><strong>No screenshot blocking.</strong> Hidy has no screenshot detection. While a vault is open, anyone can capture what is on screen.</li>
+<li><strong>No automatic library cleanup.</strong> Hidy's camera never writes to Photos, so there is nothing for it to clean up.</li>
+<li><strong>No location removal claim beyond import quality.</strong> Import quality settings apply to imports from Photos. Hidy's camera saves into the vault directly, and the verified facts make no location-removal claim for it.</li>
+</ul>
+
+<h2>Limits worth knowing</h2>
+<p>An open vault is readable on screen. If someone is holding your unlocked iPhone while a vault is open, they can see the photo you just took. Hidy locks as soon as the app goes to the background and covers the app switcher, but it cannot stop a person looking at the screen right now.</p>
+<p>Someone examining the app's storage can see approximate file sizes and the number of vault folders. They cannot see contents or names.</p>
+<p>No independent cryptographic audit of Hidy exists yet. The encryption is real and on-device, but no outside firm has reviewed it.</p>
+<p>Deleting a file inside Hidy cannot be undone, and Hidy has no Recently Deleted of its own. If you take a photo you want to keep, leave it in the vault and keep a recovery phrase and an encrypted backup. A vault's encrypted iCloud backup and Pro sync are encrypted vault copies, not Photos library copies.</p>
+
+<h2>When you do want a copy outside the vault</h2>
+<p>Sharing a file out of Hidy gives the recipient a readable copy. Once it leaves the vault, it is an ordinary file outside Hidy's protection, and it may be saved somewhere you choose. What the Photos library receives then is down to that recipient's own handling, not to Hidy's camera save path.</p>
+<p>For the full picture of how the camera fits into the app, see <a href="/features/secure-camera/">secure camera</a> and <a href="/guides/record-video-inside-vault-camera/">recording video inside the vault camera</a>.</p>
